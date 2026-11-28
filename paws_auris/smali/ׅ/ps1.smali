@@ -1,0 +1,139 @@
+.class public final synthetic Lׅ/ps1;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic A:Lׅ/qs1;
+
+.field public final synthetic B:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lׅ/qs1;I)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lׅ/ps1;->B:I
+
+    .line 2
+    .line 3
+    iput-object p1, p0, Lׅ/ps1;->A:Lׅ/qs1;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lׅ/ps1;->B:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lׅ/ps1;->A:Lׅ/qs1;
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Lׅ/js1;->X:Lcom/auris/audioplayer/preference/SettingsActivity;
+
+    .line 9
+    .line 10
+    const v1, 0x7f0d0034
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-static {v0, v1}, Lcom/auris/widget/MsgBusHelper;->fromContextOrThrow(Landroid/content/Context;I)Lcom/auris/widget/MsgBus;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    const/4 v1, 0x0
+
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    const v3, 0x7f0d048c
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-interface {v0, v3, v1, v1, v2}, Lcom/auris/widget/MsgBus;->post(IIILjava/lang/Object;)V
+
+    .line 23
+    .line 24
+    .line 25
+    return-void
+
+    .line 26
+    :pswitch_0
+    iget-object v0, p0, Lׅ/ps1;->A:Lׅ/qs1;
+
+    .line 27
+    .line 28
+    iget-object v0, v0, Lׅ/js1;->X:Lcom/auris/audioplayer/preference/SettingsActivity;
+
+    .line 29
+    .line 30
+    const v1, 0x7f0d0034
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {v0, v1}, Lcom/auris/widget/MsgBusHelper;->fromContextOrThrow(Landroid/content/Context;I)Lcom/auris/widget/MsgBus;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    const/4 v1, 0x0
+
+    .line 38
+    const/4 v2, 0x0
+
+    .line 39
+    const v3, 0x7f0d0508
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-interface {v0, v3, v1, v1, v2}, Lcom/auris/widget/MsgBus;->post(IIILjava/lang/Object;)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+
+    .line 46
+    nop
+
+    .line 47
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

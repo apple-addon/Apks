@@ -1,0 +1,17 @@
+.class public interface abstract annotation Lׅ/b01;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+
+# virtual methods
+.method public abstract value()Lׅ/ik0;
+.end method

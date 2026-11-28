@@ -1,0 +1,943 @@
+.class public Lׅ/sa0;
+.super Lׅ/hc;
+.source "_"
+
+# interfaces
+.implements Lׅ/v71;
+
+
+# instance fields
+.field public j:F
+
+.field public k:J
+
+.field public l:Lׅ/kw0;
+
+.field public m:Lׅ/h0;
+
+.field public final n:Lׅ/u70;
+
+
+# direct methods
+.method public constructor <init>(Lׅ/xp;Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Lׅ/hc;-><init>(Lׅ/xp;Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance p1, Lׅ/u70;
+
+    .line 5
+    .line 6
+    const/4 p2, 0x2
+
+    .line 7
+    invoke-direct {p1, p2, p0}, Lׅ/u70;-><init>(ILjava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    iput-object p1, p0, Lׅ/sa0;->n:Lׅ/u70;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public final O()V
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lׅ/hc;->y:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x5
+
+    .line 4
+    if-ne v0, v1, :cond_0
+
+    .line 5
+    .line 6
+    const/4 v0, 0x0
+
+    .line 7
+    invoke-virtual {p0, v0}, Lׅ/sa0;->Н(Z)V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    invoke-super {p0}, Lׅ/hc;->O()V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final o()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lׅ/hc;->K:Lׅ/qo1;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v1, p0, Lׅ/sa0;->n:Lׅ/u70;
+
+    .line 6
+    .line 7
+    invoke-interface {v0, v1}, Lׅ/o22;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    iget v0, p0, Lׅ/hc;->y:I
+
+    .line 11
+    .line 12
+    const/4 v1, 0x2
+
+    .line 13
+    if-ne v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    const/4 v0, 0x0
+
+    .line 16
+    iput-object v0, p0, Lׅ/sa0;->l:Lׅ/kw0;
+
+    .line 17
+    .line 18
+    iput-object v0, p0, Lׅ/sa0;->m:Lׅ/h0;
+
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    iput v0, p0, Lׅ/hc;->y:I
+
+    .line 22
+    .line 23
+    :cond_1
+    return-void
+.end method
+
+.method public final p()V
+    .locals 0
+
+    .line 1
+    invoke-super {p0}, Lׅ/hc;->p()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lׅ/sa0;->o()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final В(ILׅ/v61;)V
+    .locals 18
+
+    .line 1
+    move-object/from16 v0, p0
+
+    .line 2
+    .line 3
+    move/from16 v1, p1
+
+    .line 4
+    .line 5
+    move-object/from16 v2, p2
+
+    .line 6
+    .line 7
+    iget-object v3, v0, Lׅ/hc;->K:Lׅ/qo1;
+
+    .line 8
+    .line 9
+    instance-of v4, v3, Lׅ/u61;
+
+    .line 10
+    .line 11
+    if-nez v4, :cond_0
+
+    .line 12
+    .line 13
+    goto/16 :goto_8
+
+    .line 14
+    .line 15
+    :cond_0
+    check-cast v3, Lׅ/u61;
+
+    .line 16
+    .line 17
+    invoke-interface {v3}, Lׅ/o22;->u()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v4
+
+    .line 21
+    if-nez v4, :cond_1
+
+    .line 22
+    .line 23
+    goto/16 :goto_8
+
+    .line 24
+    .line 25
+    :cond_1
+    instance-of v4, v2, Lׅ/h0;
+
+    .line 26
+    .line 27
+    if-nez v4, :cond_2
+
+    .line 28
+    .line 29
+    goto/16 :goto_8
+
+    .line 30
+    .line 31
+    :cond_2
+    invoke-virtual {v0}, Lׅ/sa0;->p()V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-interface {v3, v2}, Lׅ/u61;->q0(Lׅ/v61;)I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v3
+
+    .line 38
+    const/4 v4, -0x1
+
+    .line 39
+    if-lt v1, v4, :cond_4
+
+    .line 40
+    .line 41
+    if-nez v3, :cond_3
+
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    :cond_3
+    if-lt v1, v3, :cond_5
+
+    .line 45
+    .line 46
+    add-int/lit8 v1, v3, -0x1
+
+    .line 47
+    .line 48
+    goto :goto_1
+
+    .line 49
+    :cond_4
+    :goto_0
+    const/4 v1, -0x1
+
+    .line 50
+    :cond_5
+    :goto_1
+    move-object v5, v2
+
+    .line 51
+    check-cast v5, Lׅ/rj0;
+
+    .line 52
+    .line 53
+    iget-object v6, v5, Lׅ/rj0;->B:Lׅ/u9;
+
+    .line 54
+    .line 55
+    invoke-virtual {v6}, Lׅ/u9;->B()I
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v6
+
+    .line 59
+    iget-object v7, v5, Lׅ/rj0;->B:Lׅ/u9;
+
+    .line 60
+    .line 61
+    invoke-virtual {v7}, Lׅ/u9;->А()I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v7
+
+    .line 65
+    check-cast v2, Lׅ/h0;
+
+    .line 66
+    .line 67
+    invoke-virtual {v2}, Lׅ/h0;->N()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v8
+
+    .line 71
+    invoke-virtual {v2}, Lׅ/h0;->G()I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v9
+
+    .line 75
+    iget v10, v2, Lׅ/h0;->d:I
+
+    .line 76
+    .line 77
+    iget-object v11, v5, Lׅ/rj0;->X:Landroid/graphics/Rect;
+
+    .line 78
+    .line 79
+    iget v11, v11, Landroid/graphics/Rect;->top:I
+
+    .line 80
+    .line 81
+    iget-object v5, v5, Lׅ/rj0;->K:Landroid/graphics/Point;
+
+    .line 82
+    .line 83
+    iget v5, v5, Landroid/graphics/Point;->y:I
+
+    .line 84
+    .line 85
+    if-ltz v6, :cond_15
+
+    .line 86
+    .line 87
+    if-ltz v7, :cond_15
+
+    .line 88
+    .line 89
+    if-gtz v9, :cond_6
+
+    .line 90
+    .line 91
+    goto/16 :goto_8
+
+    .line 92
+    .line 93
+    :cond_6
+    invoke-virtual {v2}, Lׅ/h0;->A()I
+
+    .line 94
+    .line 95
+    .line 96
+    move-result v12
+
+    .line 97
+    if-ltz v1, :cond_7
+
+    .line 98
+    .line 99
+    div-int v4, v1, v12
+
+    .line 100
+    .line 101
+    :cond_7
+    div-int v13, v6, v12
+
+    .line 102
+    .line 103
+    div-int v14, v7, v12
+
+    .line 104
+    .line 105
+    invoke-virtual {v2}, Lׅ/h0;->J()I
+
+    .line 106
+    .line 107
+    .line 108
+    move-result v15
+
+    .line 109
+    move/from16 p1, v9
+
+    .line 110
+    .line 111
+    int-to-float v9, v10
+
+    .line 112
+    move/from16 p2, v9
+
+    .line 113
+    .line 114
+    int-to-float v9, v15
+
+    .line 115
+    div-float v9, p2, v9
+
+    .line 116
+    .line 117
+    move/from16 p2, v10
+
+    .line 118
+    .line 119
+    float-to-double v9, v9
+
+    .line 120
+    invoke-static {v9, v10}, Ljava/lang/Math;->ceil(D)D
+
+    .line 121
+    .line 122
+    .line 123
+    move-result-wide v9
+
+    .line 124
+    double-to-int v9, v9
+
+    .line 125
+    const/4 v10, 0x1
+
+    .line 126
+    move/from16 v16, v9
+
+    .line 127
+    .line 128
+    if-le v1, v6, :cond_9
+
+    .line 129
+    .line 130
+    sub-int v9, v14, v16
+
+    .line 131
+    .line 132
+    if-ge v4, v9, :cond_9
+
+    .line 133
+    .line 134
+    if-ne v12, v10, :cond_8
+
+    .line 135
+    .line 136
+    goto/16 :goto_8
+
+    .line 137
+    .line 138
+    :cond_8
+    if-le v4, v13, :cond_9
+
+    .line 139
+    .line 140
+    if-ge v4, v9, :cond_9
+
+    .line 141
+    .line 142
+    goto/16 :goto_8
+
+    .line 143
+    .line 144
+    :cond_9
+    if-ne v4, v13, :cond_a
+
+    .line 145
+    .line 146
+    if-lez v3, :cond_a
+
+    .line 147
+    .line 148
+    div-int v9, v3, v12
+
+    .line 149
+    .line 150
+    if-gt v9, v10, :cond_a
+
+    .line 151
+    .line 152
+    if-lez p2, :cond_a
+
+    .line 153
+    .line 154
+    const/4 v9, 0x1
+
+    .line 155
+    goto :goto_2
+
+    .line 156
+    :cond_a
+    const/4 v9, 0x0
+
+    .line 157
+    :goto_2
+    if-gt v4, v13, :cond_e
+
+    .line 158
+    .line 159
+    if-nez v9, :cond_e
+
+    .line 160
+    .line 161
+    if-nez v13, :cond_b
+
+    .line 162
+    .line 163
+    if-nez v4, :cond_b
+
+    .line 164
+    .line 165
+    neg-int v7, v5
+
+    .line 166
+    if-ge v7, v8, :cond_b
+
+    .line 167
+    .line 168
+    goto :goto_4
+
+    .line 169
+    :cond_b
+    filled-new-array {v1, v6}, [I
+
+    .line 170
+    .line 171
+    .line 172
+    move-result-object v6
+
+    .line 173
+    const/4 v7, 0x0
+
+    .line 174
+    invoke-virtual {v2, v3, v7, v6}, Lׅ/h0;->D(IZ[I)V
+
+    .line 175
+    .line 176
+    .line 177
+    aget v2, v6, v7
+
+    .line 178
+    .line 179
+    aget v3, v6, v10
+
+    .line 180
+    .line 181
+    sub-int/2addr v2, v3
+
+    .line 182
+    neg-int v2, v2
+
+    .line 183
+    add-int/2addr v5, v8
+
+    .line 184
+    sub-int/2addr v2, v5
+
+    .line 185
+    if-ltz v1, :cond_c
+
+    .line 186
+    .line 187
+    move v1, v11
+
+    .line 188
+    goto :goto_3
+
+    .line 189
+    :cond_c
+    const/4 v1, 0x0
+
+    .line 190
+    :goto_3
+    add-int/2addr v1, v2
+
+    .line 191
+    if-nez v11, :cond_d
+
+    .line 192
+    .line 193
+    if-nez v8, :cond_d
+
+    .line 194
+    .line 195
+    if-lez v4, :cond_d
+
+    .line 196
+    .line 197
+    add-int/lit8 v1, v1, 0x1
+
+    .line 198
+    .line 199
+    :cond_d
+    move v7, v1
+
+    .line 200
+    goto :goto_5
+
+    .line 201
+    :cond_e
+    sub-int v11, v14, v16
+
+    .line 202
+    .line 203
+    if-lt v4, v11, :cond_10
+
+    .line 204
+    .line 205
+    filled-new-array {v1, v6, v7}, [I
+
+    .line 206
+    .line 207
+    .line 208
+    move-result-object v1
+
+    .line 209
+    invoke-virtual {v2, v3, v10, v1}, Lׅ/h0;->D(IZ[I)V
+
+    .line 210
+    .line 211
+    .line 212
+    const/16 v17, 0x0
+
+    .line 213
+    .line 214
+    aget v2, v1, v17
+
+    .line 215
+    .line 216
+    aget v6, v1, v10
+
+    .line 217
+    .line 218
+    const/4 v7, 0x2
+
+    .line 219
+    aget v1, v1, v7
+
+    .line 220
+    .line 221
+    sub-int v6, v1, v6
+
+    .line 222
+    .line 223
+    sub-int v6, p1, v6
+
+    .line 224
+    .line 225
+    add-int/2addr v5, v8
+
+    .line 226
+    sub-int/2addr v6, v5
+
+    .line 227
+    sub-int v6, v6, p2
+
+    .line 228
+    .line 229
+    sub-int v1, v2, v1
+
+    .line 230
+    .line 231
+    add-int/2addr v1, v15
+
+    .line 232
+    sub-int/2addr v6, v1
+
+    .line 233
+    if-nez v16, :cond_f
+
+    .line 234
+    .line 235
+    div-int/2addr v3, v12
+
+    .line 236
+    sub-int/2addr v3, v10
+
+    .line 237
+    if-ge v4, v3, :cond_f
+
+    .line 238
+    .line 239
+    add-int/lit8 v6, v6, -0x1
+
+    .line 240
+    .line 241
+    :cond_f
+    move v7, v6
+
+    .line 242
+    sub-int v1, p1, p2
+
+    .line 243
+    .line 244
+    if-gt v2, v1, :cond_11
+
+    .line 245
+    .line 246
+    if-nez v9, :cond_11
+
+    .line 247
+    .line 248
+    :cond_10
+    :goto_4
+    const/4 v7, 0x0
+
+    .line 249
+    goto :goto_5
+
+    .line 250
+    :cond_11
+    if-lez v7, :cond_12
+
+    .line 251
+    .line 252
+    goto :goto_4
+
+    .line 253
+    :cond_12
+    :goto_5
+    if-eqz v7, :cond_15
+
+    .line 254
+    .line 255
+    if-eq v4, v13, :cond_14
+
+    .line 256
+    .line 257
+    if-ne v4, v14, :cond_13
+
+    .line 258
+    .line 259
+    goto :goto_6
+
+    .line 260
+    :cond_13
+    const/16 v1, 0x12c
+
+    .line 261
+    .line 262
+    goto :goto_7
+
+    .line 263
+    :cond_14
+    :goto_6
+    const/16 v1, 0xc8
+
+    .line 264
+    .line 265
+    :goto_7
+    const/4 v2, 0x0
+
+    .line 266
+    int-to-float v3, v7
+
+    .line 267
+    const/4 v7, 0x0
+
+    .line 268
+    invoke-virtual {v0, v2, v3, v1, v7}, Lׅ/hc;->P(FFII)V
+
+    .line 269
+    .line 270
+    .line 271
+    :cond_15
+    :goto_8
+    return-void
+.end method
+
+.method public Н(Z)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lׅ/hc;->K:Lׅ/qo1;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Lׅ/zv0;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_0
+
+    .line 6
+    .line 7
+    check-cast v0, Lׅ/zv0;
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 12
+    .line 13
+    invoke-interface {v0, p1}, Lׅ/zv0;->x(Z)V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_1
+    return-void
+.end method
+
+.method public final о(ZFLׅ/kw0;Lׅ/h0;)V
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lׅ/hc;->y:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-eq v0, v1, :cond_1
+
+    .line 5
+    .line 6
+    const/4 v1, 0x3
+
+    .line 7
+    if-eq v0, v1, :cond_3
+
+    .line 8
+    .line 9
+    const/4 v1, 0x4
+
+    .line 10
+    if-eq v0, v1, :cond_3
+
+    .line 11
+    .line 12
+    const/4 v1, 0x5
+
+    .line 13
+    if-eq v0, v1, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    invoke-virtual {p0}, Lׅ/sa0;->O()V
+
+    .line 17
+    .line 18
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_1
+    invoke-virtual {p0}, Lׅ/hc;->x()V
+
+    .line 21
+    .line 22
+    .line 23
+    :goto_0
+    if-eqz p1, :cond_2
+
+    .line 24
+    .line 25
+    goto :goto_1
+
+    .line 26
+    :cond_2
+    neg-float p2, p2
+
+    .line 27
+    :goto_1
+    iput p2, p0, Lׅ/sa0;->j:F
+
+    .line 28
+    .line 29
+    iput-object p3, p0, Lׅ/sa0;->l:Lׅ/kw0;
+
+    .line 30
+    .line 31
+    iput-object p4, p0, Lׅ/sa0;->m:Lׅ/h0;
+
+    .line 32
+    .line 33
+    iget p1, p0, Lׅ/hc;->y:I
+
+    .line 34
+    .line 35
+    const/4 p2, 0x2
+
+    .line 36
+    if-eq p1, p2, :cond_3
+
+    .line 37
+    .line 38
+    invoke-static {}, Landroid/view/animation/AnimationUtils;->currentAnimationTimeMillis()J
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-wide p3
+
+    .line 42
+    iput-wide p3, p0, Lׅ/sa0;->k:J
+
+    .line 43
+    .line 44
+    iput p2, p0, Lׅ/hc;->y:I
+
+    .line 45
+    .line 46
+    iget-object p1, p0, Lׅ/hc;->K:Lׅ/qo1;
+
+    .line 47
+    .line 48
+    if-eqz p1, :cond_3
+
+    .line 49
+    .line 50
+    iget-object p2, p0, Lׅ/sa0;->n:Lׅ/u70;
+
+    .line 51
+    .line 52
+    invoke-interface {p1, p2}, Lׅ/o22;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-interface {p1, p2}, Lׅ/o22;->postOnAnimation(Ljava/lang/Runnable;)V
+
+    .line 56
+    .line 57
+    .line 58
+    :cond_3
+    return-void
+.end method

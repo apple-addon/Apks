@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.audioplayer.widget.VisPanelItemView style="?ItemVis"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.player.list.IconView android:id="@id/aa_image" style="?ItemVisImage" />
+    <com.auris.widget.base.FastCheckBoxOnly android:id="@id/like" w:tristate="true" style="?ItemVisLikeButton" />
+    <SceneParams android:visibility="visible" w:scene="@id/scene_vis_item_list" w:recalcChildren="on_end" />
+    <com.auris.widget.base.FastTextView android:id="@id/title" style="?ItemVisTitle" />
+    <SceneParams android:visibility="visible" w:scene="@id/scene_vis_item_list" w:recalcChildren="on_start" />
+    <com.auris.widget.base.FastTextView android:id="@id/line2" style="?ItemVisLine2" />
+    <SceneParams android:visibility="visible" w:scene="@id/scene_vis_item_list" w:recalcChildren="on_start" />
+    <com.auris.widget.base.FastTextView style="?ItemVisActivatedCheck" />
+    <SceneParams android:visibility="visible" w:scene="@id/scene_vis_item_list" />
+</com.auris.audioplayer.widget.VisPanelItemView>

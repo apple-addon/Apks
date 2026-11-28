@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:inset="20.000004%"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <layer-list>
+        <item>
+            <bitmap android:gravity="fill" android:src="@drawable/next_cat_core_rounded" android:tint="?colorPlayButtonsTint" />
+        </item>
+    </layer-list>
+</inset>

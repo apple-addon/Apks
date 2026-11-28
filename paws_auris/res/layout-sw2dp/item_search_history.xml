@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.SeparatorItemView style="@style/ItemSearchHistory"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastTextView android:id="@id/title" style="@style/ItemSearchHistoryTitle" />
+    <com.auris.widget.base.FastButton android:id="@id/line2" android:contentDescription="@string/clear" style="@style/ItemSearchHistoryButton" />
+</com.auris.widget.player.list.SeparatorItemView>

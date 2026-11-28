@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.Shim style="@style/SubAAButtonsEditShim" />
+    <com.auris.widget.base.SceneFastLayout android:id="@id/sub_aa_buttons_edit_top_container" style="@style/SubAAButtonsEditTopContainer">
+        <com.auris.widget.base.FastLayout android:id="@id/sub_aa_buttons_edit_panel" style="@style/SubAAButtonsEditPanel">
+            <com.auris.widget.base.BusActionButton android:contentDescription="@string/settings" w:busId="@id/bus_app_cmd" w:msgId="@id/cmd_app_open_settings" w:string="ui_player#edit_player_screen_buttons" style="@style/SubAAButtonsSettingsButton" />
+            <SceneParams w:scene="@id/scene_visible" />
+            <com.auris.widget.base.FastLayout android:id="@id/dialog_buttons" style="@style/SubAAButtonsEditDialogButtons">
+                <com.auris.widget.base.BusCheckBox android:id="@id/centered" android:text="@string/centered" w:stateBusId="@id/sub_aa_buttons" w:booleanStateId="@id/state_centered" w:stateMsgId="@id/state_centered" w:checkCmdId="@id/cmd_set_centered" w:uncheckCmdId="@id/cmd_set_compact" style="@style/SubAAButtonsEditCenteredCheckBox" />
+                <SceneParams w:scene="@id/scene_visible" />
+                <com.auris.widget.base.BusCheckBox android:id="@id/two_lines" android:text="@string/two_lines" w:stateBusId="@id/sub_aa_buttons" w:booleanStateId="@id/state_two_lines" w:stateMsgId="@id/state_two_lines" w:checkCmdId="@id/cmd_set_two_lines" w:uncheckCmdId="@id/cmd_set_two_lines" w:sendBooleanArg="checkedArg1" style="@style/SubAAButtonsEditTwoLinesCheckBox" />
+                <SceneParams w:scene="@id/scene_visible" />
+                <com.auris.widget.base.BusCheckBox android:id="@id/small" android:text="@string/small_buttons_short" w:stateBusId="@id/sub_aa_buttons" w:booleanStateId="@id/state_small_buttons" w:stateMsgId="@id/state_small_buttons" w:checkCmdId="@id/cmd_set_small_buttons" w:uncheckCmdId="@id/cmd_set_small_buttons" w:sendBooleanArg="checkedArg1" style="@style/SubAAButtonsEditSmallCheckBox" />
+                <SceneParams w:scene="@id/scene_visible" />
+            </com.auris.widget.base.FastLayout>
+            <SceneParams w:scene="@id/scene_visible" />
+            <com.auris.widget.base.FastLayout style="@style/SubAAButtonsEditScrollableCont">
+                <com.auris.widget.base.SceneFastLayout w:privateScene="true" style="@style/SubAAButtonsEditButtonsCont">
+                    <com.auris.widget.player.DraggableSourceBehavior w:draggableButtonContainerStyle="@style/EditableButtonContainer" w:draggableButtonLabelStyle="@style/EditableButtonLabel" w:draggableButtons="@array/sub_aa_buttons" w:draggingContainer="@id/top_container" w:draggingTarget="@id/sub_aa_buttons" />
+                </com.auris.widget.base.SceneFastLayout>
+                <com.auris.widget.base.ScrollingBehavior w:disallowParentScroll="true" w:noScrollbars="true" />
+            </com.auris.widget.base.FastLayout>
+            <SceneParams w:scene="@id/scene_visible" />
+            <TextView android:id="@id/hint" android:text="@string/hold_and_drag_buttons" style="@style/SubAAButtonsEditHint" />
+            <SceneParams w:scene="@id/scene_visible" />
+        </com.auris.widget.base.FastLayout>
+        <SceneParams w:scene="@id/scene_visible" style="@style/SubAAButtonsEditPanel_scene_visible" />
+        <SceneParams w:forId="parent" w:scene="defaultScene" w:scene_2="@id/scene_playing" w:scene_3="@id/scene_vis_temp_ui" w:scene_4="@id/scene_vis_w_ui" w:scene_5="@id/scene_vis" w:recalcChildren="dynamic" />
+    </com.auris.widget.base.SceneFastLayout>
+</merge>

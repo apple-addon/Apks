@@ -1,0 +1,61 @@
+.class public final Lׅ/n61;
+.super Lcom/auris/widget/base/BusActionButton;
+.source "_"
+
+# interfaces
+.implements Lׅ/ji;
+
+
+# instance fields
+.field public G0:Z
+
+.field public H0:I
+
+
+# virtual methods
+.method public final D(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lׅ/n61;->H0:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final i0()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lׅ/n61;->G0:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final m0()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lׅ/n61;->H0:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final v0()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput-boolean v0, p0, Lׅ/n61;->G0:Z
+
+    .line 3
+    .line 4
+    return-void
+.end method

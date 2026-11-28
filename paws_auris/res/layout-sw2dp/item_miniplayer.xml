@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.AAItemView style="?ItemMiniplayer"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.player.list.AAImageView android:id="@id/aa_image" style="?ItemMiniplayerAAImage" />
+    <com.auris.widget.base.MarqueeFastTextView android:id="@id/title" android:importantForAccessibility="yes" style="?ItemMiniplayerTitle" />
+    <com.auris.widget.base.MarqueeFastTextView android:id="@id/line2" android:importantForAccessibility="yes" style="?ItemMiniplayerLine2" />
+    <com.auris.widget.player.PlayPauseButton android:id="@id/button" android:importantForAccessibility="yes" style="?ItemMiniplayerPlayButton" />
+</com.auris.widget.player.list.AAItemView>

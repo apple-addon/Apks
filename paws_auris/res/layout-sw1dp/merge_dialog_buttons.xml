@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastLayout android:id="@id/buttons_layout" style="?DialogButtonBar">
+        <com.auris.widget.base.NonOverlappingView android:id="@id/separator3" style="?DialogNeutralSeparator" />
+        <com.auris.widget.base.FastButton android:id="@id/button3" style="?DialogNeutralButtonStyle" />
+        <com.auris.widget.base.Space android:id="@id/button_space" style="?DialogButtonSpace" />
+        <com.auris.widget.base.Space android:id="@id/separator2" style="?DialogNegativeSeparator" />
+        <com.auris.widget.base.FastButton android:id="@id/button2" style="?DialogNegativeButtonStyle" />
+        <com.auris.widget.base.NonOverlappingView android:id="@id/separator" style="?DialogPositiveSeparator" />
+        <com.auris.widget.base.FastButton android:id="@id/button1" style="?DialogPositiveButtonStyle" />
+    </com.auris.widget.base.FastLayout>
+</merge>

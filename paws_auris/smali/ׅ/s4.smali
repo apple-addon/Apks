@@ -1,0 +1,14 @@
+.class public interface abstract Lׅ/s4;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# virtual methods
+.method public abstract onError(ILjava/lang/String;)V
+.end method
+
+.method public abstract onSuccess()V
+.end method

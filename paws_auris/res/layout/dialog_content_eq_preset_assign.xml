@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.base.FastLayout android:scrollbarStyle="insideOverlay" android:scrollbars="vertical" style="?DialogContent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <include android:layout="@layout/merge_eq_preset_assign" />
+    <com.auris.widget.base.ScrollingBehavior w:disallowParentScroll="true" />
+</com.auris.widget.base.FastLayout>

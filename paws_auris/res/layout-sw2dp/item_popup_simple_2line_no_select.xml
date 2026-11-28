@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.TextItemView style="?ItemPopupListMorePaddingNoCheck"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.player.list.IconView android:id="@id/aa_image" style="?ItemPopupListImage" />
+    <com.auris.widget.base.FastCheckBoxOnly android:id="@id/select_box" style="?ItemPopupListSelectBox" />
+    <com.auris.widget.base.FastTextView android:id="@id/title" style="?ItemPopupSimpleTitle" />
+    <com.auris.widget.base.FastTextView android:id="@id/line2" style="?ItemPopupSimpleLine2" />
+</com.auris.widget.player.list.TextItemView>

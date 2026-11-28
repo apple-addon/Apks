@@ -1,0 +1,84 @@
+.class public final Lׅ/ca;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Lׅ/dz0;
+
+
+# static fields
+.field public static final B:Lׅ/g50;
+
+.field public static final В:Lׅ/ca;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lׅ/ca;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lׅ/ca;->В:Lׅ/ca;
+
+    .line 7
+    .line 8
+    const-string v0, "logRequest"
+
+    .line 9
+    .line 10
+    invoke-static {v0}, Lׅ/g50;->В(Ljava/lang/String;)Lׅ/g50;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    sput-object v0, Lׅ/ca;->B:Lׅ/g50;
+
+    .line 15
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final В(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    check-cast p1, Lׅ/hg;
+
+    .line 2
+    .line 3
+    check-cast p2, Lׅ/ez0;
+
+    .line 4
+    .line 5
+    check-cast p1, Lׅ/bb;
+
+    .line 6
+    .line 7
+    iget-object p1, p1, Lׅ/bb;->В:Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    sget-object v0, Lׅ/ca;->B:Lׅ/g50;
+
+    .line 10
+    .line 11
+    invoke-interface {p2, v0, p1}, Lׅ/ez0;->В(Lׅ/g50;Ljava/lang/Object;)Lׅ/ez0;
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method

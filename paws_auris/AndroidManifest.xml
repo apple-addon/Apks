@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="auto" android:sharedUserId="com.auris" android:sharedUserMaxSdkVersion="32" package="com.auris.audioplayer" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <uses-feature android:name="android.software.companion_device_setup" android:required="false"/>
+    <permission android:description="@string/desc_permission_access_milk_presets" android:label="@string/permission_access_milk_presets" android:name="com.auris.audioplayer.permission.ACCESS_MILK_PRESETS" android:protectionLevel="dangerous"/>
+    <queries>
+        <package android:name="com.genius.android"/>
+        <package android:name="com.geecko.QuickLyric.getLyrics"/>
+        <package android:name="com.musixmatch.android.lyrify"/>
+        <package android:name="com.studiosol.player.letras"/>
+        <package android:name="net.akihiro.walkmanlyricsextension"/>
+        <intent>
+            <action android:name="com.auris.audioplayer.SKIN_MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="com.auris.audioplayer.SKIN_VERIFICATION"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="com.auris.audioplayer.ACTION_NEED_LYRICS"/>
+        </intent>
+        <intent>
+            <action android:name="com.auris.audioplayer.API_COMMAND"/>
+        </intent>
+        <package android:name="com.google.android.gms.policy_cast_dynamite"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission-sdk-23 android:maxSdkVersion="27" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission-sdk-23 android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:maxSdkVersion="25" android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.sony.walkman.volumectrlpanel.PERM_MASTER_VOLUME"/>
+    <permission android:name="com.auris.audioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.auris.audioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="false" android:appCategory="audio" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true" android:hardwareAccelerated="true" android:hasFragileUserData="true" android:icon="@mipmap/app_icon_rounded" android:label="@string/app_name" android:largeHeap="@bool/app_large_heap" android:manageSpaceActivity="com.auris.audioplayer.preference.SettingsActivityManageSpace" android:name="com.auris.audioplayer.Application" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:usesCleartextTraffic="true">
+        <profileable android:shell="true"/>
+        <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc"/>
+        <meta-data android:name="com.google.android.gms.car.application.theme" android:resource="@style/AutoTheme"/>
+        <meta-data android:name="androidx.car.app.TintableAttributionIcon" android:resource="@drawable/auto_attribution_icon"/>
+        <meta-data android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME" android:value="com.auris.audioplayer.cast.CastOptionsProvider"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <receiver android:exported="false" android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"/>
+        <service android:exported="true" android:foregroundServiceType="mediaPlayback|connectedDevice" android:label="Player Service" android:name="com.auris.audioplayer.player.PlayerService">
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.API_COMMAND"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.API_COMMAND"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.API_COMMAND"/>
+                <data android:mimeType="vnd.android.cursor.item/vnd.auris.row" android:scheme="content"/>
+            </intent-filter>
+        </service>
+        <service android:label="Headset Micro Service" android:name="com.auris.audioplayer.player.HeadsetMicroService"/>
+        <service android:enabled="true" android:exported="true" android:label="AurAudio Scan Service" android:name="com.auris.audioplayer.scanner.ScanDispatcherService">
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_DIRS"/>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_TAGS"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:icon="@mipmap/app_icon_rounded_enlarged" android:label="@string/app_name" android:name="com.auris.audioplayer.data.external.BrowserService">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:icon="@drawable/play_24dp" android:label="@string/app_name" android:name="com.auris.audioplayer.TileService" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.ACTIVE_TILE" android:value="true"/>
+        </service>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/configure_widget" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x4Configure" android:taskAffinity="com.auris.audioplayer.widgetpackcommon" android:theme="@style/ActivityWidgetConfigure">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/configure_widget" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x1Configure" android:taskAffinity="com.auris.audioplayer.widgetpackcommon" android:theme="@style/ActivityWidgetConfigure">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/configure_widget" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x2Configure" android:taskAffinity="com.auris.audioplayer.widgetpackcommon" android:theme="@style/ActivityWidgetConfigure">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/configure_widget" android:name="com.auris.audioplayer.widgetpackcommon.Widget2x2Configure" android:taskAffinity="com.auris.audioplayer.widgetpackcommon" android:theme="@style/ActivityWidgetConfigure">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="true" android:label="@string/widget_4x1" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x1Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_4x1"/>
+        </receiver>
+        <receiver android:exported="true" android:label="@string/widget_4x2" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x2Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_4x2"/>
+        </receiver>
+        <receiver android:exported="true" android:label="@string/widget_2x2" android:name="com.auris.audioplayer.widgetpackcommon.Widget2x2Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_2x2"/>
+        </receiver>
+        <receiver android:exported="true" android:label="@string/widget_4x4" android:name="com.auris.audioplayer.widgetpackcommon.Widget4x4Provider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_4x4"/>
+        </receiver>
+        <provider android:authorities="com.auris.audioplayer.data" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.auris.audioplayer.rest.RestProvider"/>
+        <provider android:authorities="com.auris.audioplayer.aa" android:exported="true" android:multiprocess="false" android:name="com.auris.audioplayer.data.aa.AAContentProvider"/>
+        <provider android:authorities="com.auris.audioplayer.data.GenericFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.auris.audioplayer.data.GenericFileProvider"/>
+        <provider android:authorities="com.auris.audioplayer.milk_presets" android:exported="true" android:name="com.auris.audioplayer.data.MilkPresetsFileProvider" android:permission="com.auris.audioplayer.permission.ACCESS_MILK_PRESETS"/>
+        <receiver android:exported="true" android:label="StorageBroadcastReceiver" android:name="com.auris.audioplayer.scanner.StorageBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_MOUNTED"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_STATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:label="BTReceiver" android:name="com.auris.audioplayer.player.bt.BTReceiver">
+            <intent-filter android:priority="1000">
+                <action android:name="android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:label="ManifestHeadsetPlugReceiver" android:name="com.auris.audioplayer.player.ManifestHeadsetPlugReceiver">
+            <intent-filter>
+                <action android:name="com.sec.android.contextaware.HEADSET_PLUG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BALANCE_OUT_PLUG"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:label="auraudioAPIReceiver" android:name="com.auris.audioplayer.player.auraudioAPIReceiver">
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.API_COMMAND"/>
+                <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH"/>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_DIRS"/>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_TAGS"/>
+                <action android:name="com.auris.audioplayer.NATIVE_PLUGIN_COMMAND"/>
+                <action android:name="com.auris.audioplayer.ACTION_ASK_FOR_DATA_PERMISSION"/>
+                <action android:name="com.auris.audioplayer.ACTION_RELOAD_DATA"/>
+                <action android:name="com.auris.audioplayer.ACTION_EXPORT_SETTINGS"/>
+                <action android:name="com.auris.audioplayer.ACTION_IMPORT_SETTINGS"/>
+                <action android:name="com.auris.audioplayer.ACTION_UPDATE_LYRICS"/>
+                <action android:name="com.auris.milk.ACTION_SCAN"/>
+                <action android:name="com.auris.audioplayer.ACTION_NOTIFICATION_DELETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="InternalAPIReceiver" android:name="com.auris.audioplayer.player.InternalAPIReceiver">
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.SKIN_VERIFIED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:label="PSMediaButtonReceiver" android:name="com.auris.audioplayer.player.PSMediaButtonReceiver">
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|uiMode|screenSize|smallestScreenSize|layoutDirection|colorMode|fontScale" android:exported="true" android:icon="@mipmap/app_icon_rounded" android:label="@string/app_name" android:name="com.auris.audioplayer.StartupActivity" android:theme="@style/StartupActivity"/>
+        <activity android:allowTaskReparenting="false" android:clearTaskOnLaunch="true" android:configChanges="keyboard|keyboardHidden|uiMode" android:exported="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.auris.audioplayer.MainActivity" android:theme="@style/StartingTheme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MUSIC_PLAYER"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.APP_MUSIC"/>
+                <category android:name="android.intent.category.CATEGORY_APP_MUSIC"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.APP_MUSIC"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="application/ogg"/>
+                <data android:mimeType="application/x-ogg"/>
+                <data android:mimeType="application/wv"/>
+                <data android:mimeType="application/dff"/>
+                <data android:mimeType="application/dsf"/>
+                <data android:mimeType="application/x-wv"/>
+                <data android:mimeType="application/x-dff"/>
+                <data android:mimeType="application/x-dsf"/>
+                <data android:mimeType="audio/ogg"/>
+                <data android:mimeType="audio/flac"/>
+                <data android:mimeType="audio/x-flac"/>
+                <data android:mimeType="application/flac"/>
+                <data android:mimeType="application/x-flac"/>
+                <data android:mimeType="application/ape"/>
+                <data android:mimeType="application/x-ape"/>
+                <data android:mimeType="audio/x-matroska"/>
+                <data android:mimeType="audio/x-mpegurl"/>
+                <data android:mimeType="application/x-mpegurl"/>
+                <data android:mimeType="application/x-winamp-playlist"/>
+                <data android:mimeType="application/vnd.apple.mpegurl"/>
+                <data android:mimeType="chemical/x-mopac-input"/>
+                <data android:mimeType="audio/opus"/>
+                <data android:mimeType="application/x-opus"/>
+                <data android:mimeType="application/opus"/>
+                <data android:mimeType="audio/webm"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="video/mp4"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:host="*"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.dff"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.dsf"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.tta"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.wv"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\..*\\.wv"/>
+                <data android:mimeType="*/*" android:pathPattern=".*\\.tak"/>
+                <data android:mimeType="*/*" android:pathPattern=".*\\.mpc"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.ape"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.opus"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.it"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.mod"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.s3m"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.xm"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.mptm"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.xm"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.webm"/>
+                <data android:pathSuffix=".xm"/>
+                <data android:pathSuffix=".s3m"/>
+                <data android:pathSuffix=".it"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="file"/>
+                <data android:scheme="content"/>
+                <data android:host="*"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.m3u"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.M3U"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.m3u8"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.M3U8"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.pls"/>
+                <data android:mimeType="*/*" android:pathPattern="/.*\\.PLS"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.ACTION_OPEN_MAIN"/>
+                <action android:name="com.auris.audioplayer.ACTION_SHOW_CURRENT"/>
+                <action android:name="com.auris.audioplayer.ACTION_OPEN_EQ"/>
+                <action android:name="com.auris.audioplayer.ACTION_OPEN_LIBRARY"/>
+                <action android:name="com.auris.audioplayer.ACTION_SHOW_LIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.ACTION_OPEN_LIBRARY"/>
+                <action android:name="com.auris.audioplayer.ACTION_SHOW_LIST"/>
+                <data android:mimeType="vnd.android.cursor.item/vnd.auris.row" android:scheme="content"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <action android:name="android.intent.action.MEDIA_SEARCH"/>
+                <action android:name="com.auris.audioplayer.ACTION_OPEN_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="text/plain"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="application/json"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/>
+            </intent-filter>
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.auris.audioplayer.PlayListActivity" android:targetActivity="com.auris.audioplayer.MainActivity"/>
+        <activity-alias android:exported="true" android:name="com.auris.audioplayer.EqActivity" android:targetActivity="com.auris.audioplayer.MainActivity"/>
+        <activity-alias android:exported="true" android:name="com.auris.audioplayer.PlayerUIActivity" android:targetActivity="com.auris.audioplayer.MainActivity"/>
+        <activity-alias android:exported="true" android:name="com.auris.audioplayer.ListActivity" android:targetActivity="com.auris.audioplayer.MainActivity"/>
+        <activity-alias android:enabled="false" android:exported="true" android:name="com.auris.audioplayer.USBMainActivity" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/>
+            </intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@xml/usb_device_filter"/>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_rounded_play_inverted_mu" android:label="@string/app_name" android:name="com.auris.audioplayer.rounded_play_inverted_mu" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/white_play"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/mu_colors"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_rounded_inverted_mu" android:label="@string/app_name" android:name="com.auris.audioplayer.rounded_inverted_mu" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/skin_rounded_corners"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/mu_colors"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_rounded_play_mu" android:label="@string/app_name" android:name="com.auris.audioplayer.rounded_play_mu" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/white_play"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/mu_colors"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_rounded_mu" android:label="@string/app_name" android:name="com.auris.audioplayer.rounded_mu" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/skin_rounded_corners"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/mu_colors"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_mu" android:label="@string/app_name" android:name="com.auris.audioplayer.standard_mu" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/_default"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/mu_colors"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_white_play" android:label="@string/app_name" android:name="com.auris.audioplayer.white_play_adaptive" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/white_play"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/adaptive_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_black_play" android:label="@string/app_name" android:name="com.auris.audioplayer.black_play_adaptive" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/black_play"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/adaptive_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@drawable/app_icon_classic" android:label="@string/app_name" android:name="com.auris.audioplayer.classic" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/classic"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/round_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@drawable/app_icon_white_round" android:label="@string/app_name" android:name="com.auris.audioplayer.white_round" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/pref_white"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/round_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@drawable/app_icon_black_round" android:label="@string/app_name" android:name="com.auris.audioplayer.black_round" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/pref_black"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/round_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_zap_plain" android:label="@string/app_name" android:name="com.auris.audioplayer.zap_plain_adaptive" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/just_zap"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/adaptive_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_zap" android:label="@string/app_name" android:name="com.auris.audioplayer.zap_round" android:roundIcon="@mipmap/app_icon_zap" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/zap"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/round_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@mipmap/app_icon_zap" android:label="@string/app_name" android:name="com.auris.audioplayer.zap_adaptive" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/zap"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/adaptive_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="false" android:exported="true" android:icon="@drawable/app_icon_rounded" android:label="@string/app_name" android:name="com.auris.audioplayer.round" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/round"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/round_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="true" android:exported="true" android:icon="@mipmap/app_icon_rounded" android:label="@string/app_name" android:name="com.auris.audioplayer.standard_adaptive" android:targetActivity="com.auris.audioplayer.MainActivity">
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <meta-data android:name="_icon_name" android:resource="@string/_default"/>
+            <meta-data android:name="_icon_summary" android:resource="@string/adaptive_icon"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:exported="true" android:label="@string/pref_auris_settings" android:name="com.auris.audioplayer.preference.SettingsActivity" android:theme="@style/ActivityTheme_Settings" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.NOTIFICATION_PREFERENCES"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.auris.audioplayer.SettingsActivity" android:targetActivity="com.auris.audioplayer.preference.SettingsActivity"/>
+        <activity android:exported="true" android:label="@string/pref_manage_space" android:name="com.auris.audioplayer.preference.SettingsActivityManageSpace" android:theme="@style/ActivityTheme_Settings"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.WelcomeActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.InfoActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:excludeFromRecents="true" android:name="com.auris.audioplayer.dialogs.EditTagActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.ChangelogActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.EditNameActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.SelectAlbumArtActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:exported="false" android:name="com.auris.audioplayer.dialogs.GenericDialogActivity" android:theme="@style/Dialog"/>
+        <activity-alias android:configChanges="keyboardHidden" android:exported="true" android:icon="@drawable/app_shortcut_playlist" android:label="@string/playlist" android:name="com.auris.audioplayer.dialogs.PlaylistShortcutActivity" android:targetActivity="com.auris.audioplayer.dialogs.GenericDialogActivity" android:theme="@style/Dialog">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:label="@string/pref_folders_selection" android:name="com.auris.audioplayer.dialogs.MusicFoldersActivity" android:targetActivity="com.auris.audioplayer.dialogs.GenericDialogActivity"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.AutoFindDialogActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:label="@string/pref_open_source_licenses" android:name="com.auris.audioplayer.preference.SettingsLicenseActivity" android:theme="@style/ActivityTheme_Settings"/>
+        <activity android:configChanges="keyboardHidden" android:label="@string/pref_buffer_size" android:name="com.auris.audioplayer.dialogs.AudioBufferActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.EqPresetAssignActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.AddEqPresetActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.AddReverbPresetActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.ListOptsActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.PlaylistSortActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.LyricsActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.MediaRouteChooserActivity" android:noHistory="true" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.MediaRouteControllerActivity" android:noHistory="false" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.EqPresetsActivity" android:noHistory="false" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.widget.app.AlertDialogActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.PlaylistSelectActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.AudioInfoActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="keyboardHidden" android:name="com.auris.audioplayer.dialogs.PlaylistsExportActivity" android:theme="@style/Dialog"/>
+        <activity android:configChanges="orientation|screenSize" android:enabled="false" android:exported="true" android:launchMode="singleTop" android:name="com.auris.audioplayer.VoiceSearchHelperActivity" android:noHistory="true" android:showForAllUsers="true" android:showOnLockScreen="true" android:stateNotNeeded="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.speech.action.WEB_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.speech.action.VOICE_SEARCH_HANDS_FREE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.speech.action.VOICE_SEARCH_HANDS_FREE"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="com.sec.action.SVOICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="singleTop" android:name="com.auris.audioplayer.auraudioAPIActivity" android:noHistory="true" android:showForAllUsers="true" android:showOnLockScreen="true" android:stateNotNeeded="true" android:taskAffinity="" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="com.auris.audioplayer.API_COMMAND"/>
+                <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH"/>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_DIRS"/>
+                <action android:name="com.auris.audioplayer.ACTION_SCAN_TAGS"/>
+                <action android:name="com.auris.audioplayer.NATIVE_PLUGIN_COMMAND"/>
+                <action android:name="com.auris.audioplayer.ACTION_ASK_FOR_DATA_PERMISSION"/>
+                <action android:name="com.auris.audioplayer.ACTION_RELOAD_DATA"/>
+                <action android:name="com.auris.audioplayer.ACTION_EXPORT_SETTINGS"/>
+                <action android:name="com.auris.audioplayer.ACTION_IMPORT_SETTINGS"/>
+                <action android:name="com.auris.audioplayer.START_SKIN_VERIFICATION"/>
+                <action android:name="com.auris.milk.ACTION_SCAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.sec.android.support.multiwindow" android:value="true"/>
+        <meta-data android:name="com.sec.android.multiwindow.DEFAULT_SIZE_W" android:value="632dp"/>
+        <meta-data android:name="com.sec.android.multiwindow.DEFAULT_SIZE_H" android:value="598dp"/>
+        <meta-data android:name="com.sec.android.multiwindow.MINIMUM_SIZE_W" android:value="632dp"/>
+        <meta-data android:name="com.sec.android.multiwindow.MINIMUM_SIZE_H" android:value="598dp"/>
+        <meta-data android:name="android.max_aspect" android:value="2.9"/>
+        <uses-library android:name="android.test.base" android:required="false"/>
+        <provider android:authorities="com.auris.milk.data" android:exported="true" android:multiprocess="false" android:name="com.auris.milk.data.MilkRestProvider"/>
+        <service android:enabled="true" android:exported="true" android:label="Milk Presets Scan Service" android:name="com.auris.milk.scanner.MilkScanService">
+            <intent-filter>
+                <action android:name="com.auris.milk.ACTION_SCAN"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.google.android.gms.cast.framework.ReconnectionService"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.auris.audioplayer.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="okhttp3.internal.platform.PlatformInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="singleTop" android:name="com.auris.audioplayer.RstrActivity" android:noHistory="true" android:showForAllUsers="true" android:showOnLockScreen="true" android:stateNotNeeded="true" android:taskAffinity="com.auris.audioplayer" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="rstrauris"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="console_app_id_value" android:value="4097983"/>
+    </application>
+</manifest>

@@ -1,0 +1,100 @@
+.class public Lcom/auris/audioplayer/preference/PreferenceMilkViewWrapper;
+.super Landroid/widget/FrameLayout;
+.source "_"
+
+
+# instance fields
+.field public B:Lcom/auris/audioplayer/preference/auraudioLogoPreference;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAttachedToWindow()V
+    .locals 2
+
+    .line 1
+    invoke-super {p0}, Landroid/widget/FrameLayout;->onAttachedToWindow()V
+
+    .line 2
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    .line 5
+    .line 6
+    .line 7
+    move-result-object v0
+
+    .line 8
+    const-string v1, "layout_inflater"
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    check-cast v0, Landroid/view/LayoutInflater;
+
+    .line 15
+    .line 16
+    const v1, 0x7f040119
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-virtual {v0, v1, p0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    .line 20
+    .line 21
+    .line 22
+    const v0, 0x7f0d0018
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    check-cast v0, Lׅ/nv0;
+
+    .line 30
+    .line 31
+    iget-object v1, p0, Lcom/auris/audioplayer/preference/PreferenceMilkViewWrapper;->B:Lcom/auris/audioplayer/preference/auraudioLogoPreference;
+
+    .line 32
+    .line 33
+    if-eqz v1, :cond_0
+
+    .line 34
+    .line 35
+    invoke-interface {v1, p0, v0}, Lׅ/s81;->onWrapperAttached(Lcom/auris/audioplayer/preference/PreferenceMilkViewWrapper;Lׅ/nv0;)V
+
+    .line 36
+    .line 37
+    .line 38
+    :cond_0
+    return-void
+.end method

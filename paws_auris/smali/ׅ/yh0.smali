@@ -1,0 +1,11 @@
+.class public interface abstract Lׅ/yh0;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Lkotlin/coroutines/CoroutineContext$Element;
+
+
+# virtual methods
+.method public abstract В()Z
+.end method

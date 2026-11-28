@@ -1,0 +1,8 @@
+.class public interface abstract Lׅ/dw0;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# virtual methods
+.method public abstract getMsgBus(I)Lcom/auris/widget/MsgBus;
+.end method
