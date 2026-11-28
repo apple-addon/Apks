@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/apple/android/music/common/actionsheet/T$a;
+.super Ljava/lang/Object;
+.source "MusicApp"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/apple/android/music/common/actionsheet/T;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Lcom/apple/android/music/mediaapi/models/internals/Citation;)V
+.end method

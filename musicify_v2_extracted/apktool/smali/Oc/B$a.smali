@@ -1,0 +1,72 @@
+.class public final LOc/B$a;
+.super Ljava/lang/Object;
+.source "MusicApp"
+
+# interfaces
+.implements LOc/s;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LOc/B;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LOc/s<",
+        "Landroid/net/Uri;",
+        "Ljava/io/InputStream;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final c(LOc/v;)LOc/r;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LOc/v;",
+            ")",
+            "LOc/r<",
+            "Landroid/net/Uri;",
+            "Ljava/io/InputStream;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    new-instance p0, LOc/B;
+
+    .line 2
+    .line 3
+    const-class v0, LOc/j;
+
+    .line 4
+    .line 5
+    const-class v1, Ljava/io/InputStream;
+
+    .line 6
+    .line 7
+    invoke-virtual {p1, v0, v1}, LOc/v;->b(Ljava/lang/Class;Ljava/lang/Class;)LOc/r;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    invoke-direct {p0, p1}, LOc/B;-><init>(LOc/r;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p0
+.end method

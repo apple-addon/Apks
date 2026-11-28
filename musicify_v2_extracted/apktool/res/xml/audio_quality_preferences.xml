@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat android:title="@string/settings_lossless_preference_title" android:key="@string/KEY_LOSSLESS_AUDIO_SWITCH" android:summary="@string/settings_lossless_preference_description" android:defaultValue="false" android:iconSpaceReserved="false" app:iconSpaceReserved="false" />
+    <PreferenceCategory android:layout="@layout/divider_line" />
+    <Preference android:title="@string/settings_cellular_streaming_preference_title" android:key="@string/KEY_CELLULAR_STREAMING_PREFERENCE" />
+    <PreferenceCategory android:layout="@layout/divider_line" />
+    <Preference android:title="@string/settings_wifi_streaming_preference_title" android:key="@string/KEY_WIFI_STREAMING_PREFERENCE" app:isPreferenceVisible="false" />
+    <PreferenceCategory android:layout="@layout/divider_line" android:key="@string/KEY_WIFI_STREAMING_DIVIDER_PREFERENCE" app:isPreferenceVisible="false" />
+    <Preference android:title="@string/settings_downloads_preference_title" android:key="@string/KEY_DOWNLOADS_PREFERENCE" app:isPreferenceVisible="false" />
+    <PreferenceCategory android:layout="@layout/divider_line" android:key="@string/KEY_DOWNLOADS_DIVIDER_PREFERENCE" app:isPreferenceVisible="false" />
+</PreferenceScreen>

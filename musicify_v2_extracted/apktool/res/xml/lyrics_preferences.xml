@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference android:entries="@array/lyrics_larger_text_options" android:title="@string/settings_lyrics_larger_text_preference_title" android:key="@string/KEY_LYRICS_LARGER_TEXT_PREFERENCE" android:summary="@string/settings_lyrics_larger_text_preference_summary" android:dialogTitle="@string/settings_lyrics_larger_text_dialog_title" android:entryValues="@array/lyrics_larger_text_values" app:iconSpaceReserved="false" />
+</PreferenceScreen>

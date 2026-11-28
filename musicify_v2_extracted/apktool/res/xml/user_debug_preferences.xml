@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:title="Apple Support will ask you to send the file below to investigate your problem." android:selectable="false" />
+    <Preference android:title="@string/user_debug_settings_full_report_title" android:key="@string/KEY_USER_DEBUG_SETTINGS_FULL_REPORT" android:summary="This tool generates files that allow Apple to investigate issues with your music application and help improve your Apple Music experience. The files might contain personal information found on your device or associated with your Apple Music account including but not limited to crash reports, subscription information, and details for content that was recently played or is part of your library such as file size or song titles." />
+</PreferenceScreen>

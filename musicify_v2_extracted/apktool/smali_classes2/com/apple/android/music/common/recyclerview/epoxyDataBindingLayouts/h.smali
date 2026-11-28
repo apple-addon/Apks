@@ -1,0 +1,63 @@
+.class public final Lcom/apple/android/music/common/recyclerview/epoxyDataBindingLayouts/h;
+.super Lkotlin/jvm/internal/n;
+.source "MusicApp"
+
+# interfaces
+.implements Loi/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/n;",
+        "Loi/a<",
+        "Ls3/a;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/apple/android/music/common/MainActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/apple/android/music/common/MainActivity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/apple/android/music/common/recyclerview/epoxyDataBindingLayouts/h;->a:Lcom/apple/android/music/common/MainActivity;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/apple/android/music/common/recyclerview/epoxyDataBindingLayouts/h;->a:Lcom/apple/android/music/common/MainActivity;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Le/i;->getDefaultViewModelCreationExtras()Ls3/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method

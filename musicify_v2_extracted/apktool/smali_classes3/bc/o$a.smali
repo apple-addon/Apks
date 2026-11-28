@@ -1,0 +1,364 @@
+.class public final Lbc/o$a;
+.super Ljava/lang/Object;
+.source "MusicApp"
+
+# interfaces
+.implements Loi/q;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lbc/o;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lbc/o$a$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Loi/q<",
+        "LW8/c;",
+        "Lz0/n;",
+        "Ljava/lang/Integer;",
+        "LW8/b;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:Lbc/o$a;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lbc/o$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lbc/o$a;->a:Lbc/o$a;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    check-cast p1, LW8/c;
+
+    .line 2
+    .line 3
+    check-cast p2, Lz0/n;
+
+    .line 4
+    .line 5
+    check-cast p3, Ljava/lang/Number;
+
+    .line 6
+    .line 7
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
+
+    .line 8
+    .line 9
+    .line 10
+    const p0, -0x4b4f756d
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p2, p0}, Lz0/n;->P(I)V
+
+    .line 14
+    .line 15
+    .line 16
+    if-nez p1, :cond_0
+
+    .line 17
+    .line 18
+    sget-object p1, Lbc/l;->H:LW8/c;
+
+    .line 19
+    .line 20
+    :cond_0
+    sget-object p0, Lbc/o$a$a;->a:[I
+
+    .line 21
+    .line 22
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p3
+
+    .line 26
+    aget p0, p0, p3
+
+    .line 27
+    .line 28
+    const/high16 p3, 0x40a00000    # 5.0f
+
+    .line 29
+    .line 30
+    const/high16 v0, 0x40800000    # 4.0f
+
+    .line 31
+    .line 32
+    const/high16 v1, 0x40400000    # 3.0f
+
+    .line 33
+    .line 34
+    const/high16 v2, 0x40000000    # 2.0f
+
+    .line 35
+    .line 36
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    .line 37
+    .line 38
+    packed-switch p0, :pswitch_data_0
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p1}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
+    .line 42
+    .line 43
+    .line 44
+    new-instance p0, LW8/b;
+
+    .line 45
+    .line 46
+    invoke-direct {p0, v2, v3, v2}, LW8/b;-><init>(FFF)V
+
+    .line 47
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :pswitch_0
+    new-instance p0, LW8/b;
+
+    .line 51
+    .line 52
+    const/high16 p1, 0x40e00000    # 7.0f
+
+    .line 53
+    .line 54
+    invoke-direct {p0, p1, v3, p1}, LW8/b;-><init>(FFF)V
+
+    .line 55
+    .line 56
+    .line 57
+    goto :goto_0
+
+    .line 58
+    :pswitch_1
+    new-instance p0, LW8/b;
+
+    .line 59
+    .line 60
+    const/high16 p1, 0x40c00000    # 6.0f
+
+    .line 61
+    .line 62
+    invoke-direct {p0, p1, v3, p1}, LW8/b;-><init>(FFF)V
+
+    .line 63
+    .line 64
+    .line 65
+    goto :goto_0
+
+    .line 66
+    :pswitch_2
+    new-instance p0, LW8/b;
+
+    .line 67
+    .line 68
+    invoke-direct {p0, v2, v3, v2}, LW8/b;-><init>(FFF)V
+
+    .line 69
+    .line 70
+    .line 71
+    goto :goto_0
+
+    .line 72
+    :pswitch_3
+    new-instance p0, LW8/b;
+
+    .line 73
+    .line 74
+    invoke-direct {p0, v3, v3, v3}, LW8/b;-><init>(FFF)V
+
+    .line 75
+    .line 76
+    .line 77
+    goto :goto_0
+
+    .line 78
+    :pswitch_4
+    new-instance p0, LW8/b;
+
+    .line 79
+    .line 80
+    invoke-direct {p0, v0, v3, v0}, LW8/b;-><init>(FFF)V
+
+    .line 81
+    .line 82
+    .line 83
+    goto :goto_0
+
+    .line 84
+    :pswitch_5
+    new-instance p0, LW8/b;
+
+    .line 85
+    .line 86
+    invoke-direct {p0, p3, v2, v1}, LW8/b;-><init>(FFF)V
+
+    .line 87
+    .line 88
+    .line 89
+    goto :goto_0
+
+    .line 90
+    :pswitch_6
+    new-instance p0, LW8/b;
+
+    .line 91
+    .line 92
+    invoke-direct {p0, p3, v3, p3}, LW8/b;-><init>(FFF)V
+
+    .line 93
+    .line 94
+    .line 95
+    goto :goto_0
+
+    .line 96
+    :pswitch_7
+    new-instance p0, LW8/b;
+
+    .line 97
+    .line 98
+    invoke-direct {p0, v2, v3, v1}, LW8/b;-><init>(FFF)V
+
+    .line 99
+    .line 100
+    .line 101
+    goto :goto_0
+
+    .line 102
+    :pswitch_8
+    new-instance p0, LW8/b;
+
+    .line 103
+    .line 104
+    invoke-direct {p0, v2, v3, v2}, LW8/b;-><init>(FFF)V
+
+    .line 105
+    .line 106
+    .line 107
+    goto :goto_0
+
+    .line 108
+    :pswitch_9
+    new-instance p0, LW8/b;
+
+    .line 109
+    .line 110
+    invoke-direct {p0, v0, v3, v0}, LW8/b;-><init>(FFF)V
+
+    .line 111
+    .line 112
+    .line 113
+    goto :goto_0
+
+    .line 114
+    :pswitch_a
+    new-instance p0, LW8/b;
+
+    .line 115
+    .line 116
+    invoke-direct {p0, v1, v3, v1}, LW8/b;-><init>(FFF)V
+
+    .line 117
+    .line 118
+    .line 119
+    goto :goto_0
+
+    .line 120
+    :pswitch_b
+    new-instance p0, LW8/b;
+
+    .line 121
+    .line 122
+    invoke-direct {p0, v1, v2, v3}, LW8/b;-><init>(FFF)V
+
+    .line 123
+    .line 124
+    .line 125
+    goto :goto_0
+
+    .line 126
+    :pswitch_c
+    new-instance p0, LW8/b;
+
+    .line 127
+    .line 128
+    invoke-direct {p0, v1, v2, v3}, LW8/b;-><init>(FFF)V
+
+    .line 129
+    .line 130
+    .line 131
+    :goto_0
+    invoke-interface {p2}, Lz0/n;->J()V
+
+    .line 132
+    .line 133
+    .line 134
+    return-object p0
+
+    .line 135
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_1
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

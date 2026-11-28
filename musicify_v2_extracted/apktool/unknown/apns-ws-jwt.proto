@@ -1,0 +1,34 @@
+syntax = "proto3";
+package apns.websocket;
+
+// JWT Request message from client, this can be sent once the connection is established
+message WebJwtRequestMessage {
+  // This determines the allocated json web token expiry
+  // If the expiration duration is more than 5 min, it will be limited to 5 min
+  int32 expiration_duration_seconds = 1;
+}
+
+// JWT Response message when JWT is requested by client
+message WebJwtResponseMessage {
+  // Response Status for JWT Request
+  enum Status {
+    STATUS_UNSPECIFIED = 0;
+    // OK represents that the JWT was successfully vended
+    OK                 = 1;
+
+    // All other statuses represent failure
+    // Requests is not valid,
+    // i.e jwt expiry is invalid
+    BAD_REQUEST        = 2;
+
+    // JWT request was rate limited
+    RATE_LIMITED       = 3;
+
+    // Server error occurred
+    INTERNAL_ERROR     = 4;
+  }
+  // Json Web Token string
+  string jw_token = 1;
+  // Response Status for JWT Request
+  Status status   = 2;
+}

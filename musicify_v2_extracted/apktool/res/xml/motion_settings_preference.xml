@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:layout="@layout/preference" android:title="@string/disable_motion_setting" android:key="@string/KEY_DISABLE_MOTION" android:summary="@string/disable_motion_setting_message" android:widgetLayout="@layout/switch_preference_layout" android:defaultValue="true" />
+    <CheckBoxPreference android:layout="@layout/preference" android:title="@string/reduce_player_motion_setting" android:key="@string/KEY_REDUCE_PLAYER_MOTION" android:summary="@string/reduce_player_motion_setting_message" android:widgetLayout="@layout/switch_preference_layout" android:defaultValue="false" />
+</PreferenceScreen>

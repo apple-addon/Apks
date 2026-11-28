@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/settings_content_restrictions_category_title" android:key="@string/KEY_CATEGORY_ALLOWED_CONTENT">
+        <PreferenceScreen android:title="@string/settings_content_restrictions" android:key="@string/KEY_CONTENT_RESTRICTIONS" />
+        <PreferenceScreen android:layout="@layout/divider_line" />
+    </PreferenceCategory>
+</PreferenceScreen>

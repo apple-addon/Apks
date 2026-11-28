@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference android:layout="@layout/preference" android:title="@string/playback_use_cellular" android:key="@string/KEY_USE_CELLULAR_DATA" android:widgetLayout="@layout/switch_preference_layout" android:defaultValue="true" />
+    <CheckBoxPreference android:layout="@layout/preference" android:title="@string/setting_cellular_streaming" android:key="@string/KEY_ALLOW_STREAMING_ON_CELLULAR" android:widgetLayout="@layout/switch_preference_layout" android:dependency="@string/KEY_USE_CELLULAR_DATA" android:defaultValue="true" />
+    <CheckBoxPreference android:layout="@layout/preference" android:title="@string/downloads" android:key="@string/KEY_DOWNLOAD_ON_CELLULAR" android:widgetLayout="@layout/switch_preference_layout" android:dependency="@string/KEY_USE_CELLULAR_DATA" android:defaultValue="true" />
+</PreferenceScreen>

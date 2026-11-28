@@ -1,0 +1,49 @@
+.class public final LC9/b$b;
+.super Ljava/lang/Object;
+.source "MusicApp"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LC9/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final serializer()Lbk/c;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lbk/c<",
+            "LC9/b;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    sget-object p0, LC9/b$a;->a:LC9/b$a;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

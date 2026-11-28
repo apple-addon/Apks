@@ -1,0 +1,72 @@
+.class public final Lcom/apple/android/music/library3/LibraryComposeContentFragment$w;
+.super Lkotlin/jvm/internal/n;
+.source "MusicApp"
+
+# interfaces
+.implements Loi/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/apple/android/music/library3/LibraryComposeContentFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/n;",
+        "Loi/a<",
+        "Ls3/a;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Landroidx/fragment/app/t;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/fragment/app/t;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/apple/android/music/library3/LibraryComposeContentFragment$w;->a:Landroidx/fragment/app/t;
+
+    .line 2
+    .line 3
+    const/4 p1, 0x0
+
+    .line 4
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lcom/apple/android/music/library3/LibraryComposeContentFragment$w;->a:Landroidx/fragment/app/t;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Le/i;->getDefaultViewModelCreationExtras()Ls3/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    return-object p0
+.end method
