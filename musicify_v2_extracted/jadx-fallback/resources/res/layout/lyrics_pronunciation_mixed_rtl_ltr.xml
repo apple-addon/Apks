@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/mixed_rtl_ltr_container"
+    android:tag="layout/lyrics_pronunciation_mixed_rtl_ltr_0"
+    android:paddingTop="0dp"
+    android:paddingBottom="@dimen/lyrics_pronunciation_line_break_padding_vert"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="0dp"
+    android:baselineAligned="false"
+    android:paddingStart="0dp"
+    android:paddingEnd="0dp"
+    app:layout_wrapBefore="true">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/mixed_rtl_ltr_lyrics"
+        android:tag="binding_1"
+        android:padding="0dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="0dp"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/mixed_rtl_ltr_pronunciation"
+        android:tag="binding_2"
+        android:padding="0dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="0dp"/>
+</LinearLayout>

@@ -1,0 +1,145 @@
+package com.apple.android.music.typeadapter;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+public class TopChartRoomTypeAdapter extends com.google.gson.TypeAdapter<com.apple.android.music.model.PageModule> {
+    public TopChartRoomTypeAdapter() {
+            r0 = this;
+            r0.<init>()
+            return
+    }
+
+    private com.apple.android.music.model.PageModule readChartObject(com.google.gson.stream.JsonReader r4) throws java.io.IOException {
+            r3 = this;
+            com.apple.android.music.model.PageModule r0 = new com.apple.android.music.model.PageModule
+            r0.<init>()
+            com.google.gson.stream.JsonToken r1 = com.google.gson.stream.JsonToken.NULL
+            com.google.gson.stream.JsonToken r2 = r4.peek()
+            if (r1 != r2) goto L11
+            r4.nextNull()
+            return r0
+        L11:
+            r4.beginObject()
+        L14:
+            boolean r1 = r4.hasNext()
+            if (r1 == 0) goto L4e
+            java.lang.String r1 = r4.nextName()
+            java.lang.String r2 = "adamIds"
+            boolean r2 = r2.equals(r1)
+            if (r2 == 0) goto L2a
+            r3.readContentArray(r4, r0)
+            goto L14
+        L2a:
+            java.lang.String r2 = "seeAllUrl"
+            boolean r2 = r2.equals(r1)
+            if (r2 == 0) goto L3a
+            java.lang.String r1 = com.apple.android.music.typeadapter.TypeAdapterUtil.nextOptionalString(r4)
+            r0.setRoomUrl(r1)
+            goto L14
+        L3a:
+            java.lang.String r2 = "title"
+            boolean r1 = r2.equals(r1)
+            if (r1 == 0) goto L4a
+            java.lang.String r1 = com.apple.android.music.typeadapter.TypeAdapterUtil.nextOptionalString(r4)
+            r0.setTitle(r1)
+            goto L14
+        L4a:
+            r4.skipValue()
+            goto L14
+        L4e:
+            r4.endObject()
+            return r0
+    }
+
+    private void readContentArray(com.google.gson.stream.JsonReader r2, com.apple.android.music.model.PageModule r3) throws java.io.IOException {
+            r1 = this;
+            com.google.gson.stream.JsonToken r1 = com.google.gson.stream.JsonToken.NULL
+            com.google.gson.stream.JsonToken r0 = r2.peek()
+            if (r1 != r0) goto Lc
+            r2.nextNull()
+            return
+        Lc:
+            java.util.ArrayList r1 = Hd.a.d(r2)
+        L10:
+            boolean r0 = r2.hasNext()
+            if (r0 == 0) goto L20
+            java.lang.String r0 = com.apple.android.music.typeadapter.TypeAdapterUtil.nextOptionalString(r2)
+            if (r0 == 0) goto L10
+            r1.add(r0)
+            goto L10
+        L20:
+            r2.endArray()
+            boolean r2 = r1.isEmpty()
+            if (r2 != 0) goto L2f
+            r1.trimToSize()
+            r3.setContentIds(r1)
+        L2f:
+            return
+    }
+
+    private void readKind(com.google.gson.stream.JsonReader r3, com.apple.android.music.model.PageModule r4) throws java.io.IOException {
+            r2 = this;
+            r3.beginObject()
+            java.lang.String r2 = r3.nextName()
+            java.lang.String r0 = "song"
+            boolean r0 = r0.equals(r2)
+            if (r0 != 0) goto L3a
+            java.lang.String r0 = "uploadedAudio"
+            boolean r0 = r0.equals(r2)
+            if (r0 == 0) goto L18
+            goto L3a
+        L18:
+            java.lang.String r0 = "album"
+            boolean r0 = r0.equals(r2)
+            r1 = 326(0x146, float:4.57E-43)
+            if (r0 == 0) goto L26
+            r4.setKind(r1)
+            goto L3f
+        L26:
+            java.lang.String r0 = "musicVideo"
+            boolean r0 = r0.equals(r2)
+            if (r0 != 0) goto L36
+            java.lang.String r0 = "uploadedVideo"
+            boolean r2 = r0.equals(r2)
+            if (r2 == 0) goto L3f
+        L36:
+            r4.setKind(r1)
+            goto L3f
+        L3a:
+            r2 = 327(0x147, float:4.58E-43)
+            r4.setKind(r2)
+        L3f:
+            r3.skipValue()
+            r3.endObject()
+            return
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.google.gson.TypeAdapter
+    public com.apple.android.music.model.PageModule read(com.google.gson.stream.JsonReader r1) throws java.io.IOException {
+            r0 = this;
+            com.apple.android.music.model.PageModule r0 = r0.readChartObject(r1)
+            return r0
+    }
+
+    @Override // com.google.gson.TypeAdapter
+    public /* bridge */ /* synthetic */ com.apple.android.music.model.PageModule read(com.google.gson.stream.JsonReader r1) throws java.io.IOException {
+            r0 = this;
+            com.apple.android.music.model.PageModule r0 = r0.read(r1)
+            return r0
+    }
+
+    /* JADX INFO: renamed from: write, reason: avoid collision after fix types in other method */
+    public void write2(com.google.gson.stream.JsonWriter r1, com.apple.android.music.model.PageModule r2) throws java.io.IOException {
+            r0 = this;
+            return
+    }
+
+    @Override // com.google.gson.TypeAdapter
+    public /* bridge */ /* synthetic */ void write(com.google.gson.stream.JsonWriter r1, com.apple.android.music.model.PageModule r2) throws java.io.IOException {
+            r0 = this;
+            com.apple.android.music.model.PageModule r2 = (com.apple.android.music.model.PageModule) r2
+            r0.write2(r1, r2)
+            return
+    }
+}

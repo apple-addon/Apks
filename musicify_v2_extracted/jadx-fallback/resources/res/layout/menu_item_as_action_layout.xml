@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.apple.android.music.common.views.CustomTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textColor="@color/color_primary"
+    android:gravity="start"
+    android:id="@+id/menu_item_as_action_text"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="0dp"
+    android:paddingEnd="5dp"
+    style="@style/ToolBarStyleText"/>

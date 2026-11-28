@@ -1,0 +1,70 @@
+package com.apple.android.music.player;
+
+/* JADX INFO: renamed from: com.apple.android.music.player.k0, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@p150gi.e(c = "com.apple.android.music.player.MediaSessionManager$CastSessionManagerListener$onSessionStarted$1", f = "MediaSessionManager.kt", l = {}, m = "invokeSuspend")
+public final class C3942k0 extends p150gi.i implements p308oi.p<Nj.G, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ com.apple.android.music.player.C3946m0 f46972a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ java.lang.String f46973b;
+
+    public C3942k0(com.apple.android.music.player.C3946m0 r1, java.lang.String r2, kotlin.coroutines.Continuation<? super com.apple.android.music.player.C3942k0> r3) {
+            r0 = this;
+            r0.f46972a = r1
+            r0.f46973b = r2
+            r1 = 2
+            r0.<init>(r1, r3)
+            return
+    }
+
+    @Override // p150gi.a
+    public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object r2, kotlin.coroutines.Continuation<?> r3) {
+            r1 = this;
+            com.apple.android.music.player.k0 r2 = new com.apple.android.music.player.k0
+            com.apple.android.music.player.m0 r0 = r1.f46972a
+            java.lang.String r1 = r1.f46973b
+            r2.<init>(r0, r1, r3)
+            return r2
+    }
+
+    @Override // p308oi.p
+    public final java.lang.Object invoke(Nj.G r1, kotlin.coroutines.Continuation<? super kotlin.Unit> r2) {
+            r0 = this;
+            Nj.G r1 = (Nj.G) r1
+            kotlin.coroutines.Continuation r2 = (kotlin.coroutines.Continuation) r2
+            kotlin.coroutines.Continuation r0 = r0.create(r1, r2)
+            com.apple.android.music.player.k0 r0 = (com.apple.android.music.player.C3942k0) r0
+            kotlin.Unit r1 = kotlin.Unit.f62964a
+            java.lang.Object r0 = r0.invokeSuspend(r1)
+            return r0
+    }
+
+    @Override // p150gi.a
+    public final java.lang.Object invokeSuspend(java.lang.Object r3) {
+            r2 = this;
+            fi.a r0 = p129fi.a.COROUTINE_SUSPENDED
+            p020ai.r.b(r3)
+            com.apple.android.music.player.m0 r3 = r2.f46972a
+            J4.A1$b r3 = r3.f46986b
+            if (r3 == 0) goto L22
+            if (r3 == 0) goto L13
+            J4.G2 r0 = r3.f8937a
+            android.os.Bundle r0 = r0.f8076D
+            if (r0 != 0) goto L18
+        L13:
+            android.os.Bundle r0 = new android.os.Bundle
+            r0.<init>()
+        L18:
+            java.lang.String r2 = r2.f46973b
+            java.lang.String r1 = "com.apple.android.music.CAST_CONNECTION"
+            r0.putString(r1, r2)
+            r3.e(r0)
+        L22:
+            kotlin.Unit r2 = kotlin.Unit.f62964a
+            return r2
+    }
+}

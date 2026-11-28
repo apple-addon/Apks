@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/empty_queue_message_container"
+    android:tag="layout/empty_upnext_message_0"
+    android:background="@color/queue_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingStart="@dimen/queue_line_padding_horiz"
+    android:paddingEnd="@dimen/queue_line_padding_horiz">
+    <com.apple.android.music.common.views.CustomTextView
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/title"
+        android:tag="binding_1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:alpha="@dimen/player_vibrant_secondary_alpha"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/BodyEmphasized"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

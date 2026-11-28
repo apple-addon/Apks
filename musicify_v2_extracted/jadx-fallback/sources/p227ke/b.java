@@ -1,0 +1,37 @@
+package p227ke;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public class b extends java.lang.Exception {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    @java.lang.Deprecated
+    public final com.google.android.gms.common.api.Status f62858a;
+
+    public b(com.google.android.gms.common.api.Status r6) {
+            r5 = this;
+            int r0 = r6.f52827a
+            java.lang.String r1 = r6.f52828b
+            if (r1 == 0) goto L7
+            goto L9
+        L7:
+            java.lang.String r1 = ""
+        L9:
+            java.lang.String r2 = java.lang.String.valueOf(r0)
+            int r2 = r2.length()
+            java.lang.String r3 = java.lang.String.valueOf(r1)
+            int r2 = r2 + 2
+            int r3 = r3.length()
+            java.lang.StringBuilder r4 = new java.lang.StringBuilder
+            int r2 = r2 + r3
+            r4.<init>(r2)
+            r4.append(r0)
+            java.lang.String r0 = ": "
+            r4.append(r0)
+            r4.append(r1)
+            java.lang.String r0 = r4.toString()
+            r5.<init>(r0)
+            r5.f62858a = r6
+            return
+    }
+}

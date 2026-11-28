@@ -1,0 +1,68 @@
+package D1;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+@p287ni.b
+public final class o {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final int f2514a;
+
+    public /* synthetic */ o(int r1) {
+            r0 = this;
+            r0.<init>()
+            r0.f2514a = r1
+            return
+    }
+
+    public final boolean equals(java.lang.Object r2) {
+            r1 = this;
+            boolean r0 = r2 instanceof D1.o
+            if (r0 != 0) goto L5
+            goto Ld
+        L5:
+            D1.o r2 = (D1.o) r2
+            int r2 = r2.f2514a
+            int r1 = r1.f2514a
+            if (r1 == r2) goto Lf
+        Ld:
+            r1 = 0
+            return r1
+        Lf:
+            r1 = 1
+            return r1
+    }
+
+    public final int hashCode() {
+            r0 = this;
+            int r0 = r0.f2514a
+            int r0 = java.lang.Integer.hashCode(r0)
+            return r0
+    }
+
+    public final java.lang.String toString() {
+            r1 = this;
+            int r1 = r1.f2514a
+            if (r1 != 0) goto L7
+            java.lang.String r1 = "None"
+            return r1
+        L7:
+            r0 = 1
+            if (r1 != r0) goto Ld
+            java.lang.String r1 = "Weight"
+            return r1
+        Ld:
+            r0 = 2
+            if (r1 != r0) goto L13
+            java.lang.String r1 = "Style"
+            return r1
+        L13:
+            r0 = 65535(0xffff, float:9.1834E-41)
+            if (r1 != r0) goto L1b
+            java.lang.String r1 = "All"
+            return r1
+        L1b:
+            java.lang.String r1 = "Invalid"
+            return r1
+    }
+}

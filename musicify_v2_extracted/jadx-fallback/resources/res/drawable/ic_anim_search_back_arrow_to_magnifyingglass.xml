@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:drawable="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__0_res_0x7f08000a">
+    <target
+        android:name="_R_G_L_2_G"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__1_res_0x7f08000b"/>
+    <target
+        android:name="_R_G_L_2_G"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__16_res_0x7f08004e"/>
+    <target
+        android:name="_R_G_L_2_G"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__17_res_0x7f080059"/>
+    <target
+        android:name="_R_G_L_1_G_D_0_P_0"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__18_res_0x7f080064"/>
+    <target
+        android:name="_R_G_L_1_G_T_1"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__49_res_0x7f0800fa"/>
+    <target
+        android:name="_R_G_L_1_G_T_1"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__80_res_0x7f08011d"/>
+    <target
+        android:name="_R_G_L_1_G_T_1"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__141_res_0x7f08003a"/>
+    <target
+        android:name="_R_G_L_0_G_D_0_P_0"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__172_res_0x7f08005c"/>
+    <target
+        android:name="_R_G_L_0_G_T_1"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__203_res_0x7f08007f"/>
+    <target
+        android:name="_R_G_L_0_G_T_1"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__234_res_0x7f0800a1"/>
+    <target
+        android:name="time_group"
+        android:animation="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__295_res_0x7f0800e4"/>
+</animated-vector>

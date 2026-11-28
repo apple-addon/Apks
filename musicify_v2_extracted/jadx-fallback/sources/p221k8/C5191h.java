@@ -1,0 +1,12 @@
+package p221k8;
+
+/* JADX INFO: renamed from: k8.h, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C5191h implements p506z0.Q {
+    @Override // p506z0.Q
+    public final void dispose() {
+            r0 = this;
+            return
+    }
+}

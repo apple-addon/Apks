@@ -1,0 +1,35 @@
+package Hb;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@p150gi.e(c = "com.apple.android.music.storeapi.requests.private.FpdiInitRequestKt", f = "FpdiInitRequest.kt", l = {18, 28}, m = "fpdiInit")
+public final class j extends p150gi.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public java.lang.Object f6200a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public /* synthetic */ java.lang.Object f6201b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public int f6202c;
+
+    public j() {
+            r0 = this;
+            r0 = 0
+            throw r0
+    }
+
+    @Override // p150gi.a
+    public final java.lang.Object invokeSuspend(java.lang.Object r2) {
+            r1 = this;
+            r1.f6201b = r2
+            int r2 = r1.f6202c
+            r0 = -2147483648(0xffffffff80000000, float:-0.0)
+            r2 = r2 | r0
+            r1.f6202c = r2
+            r2 = 0
+            java.lang.Object r1 = Hb.k.a(r2, r1)
+            return r1
+    }
+}

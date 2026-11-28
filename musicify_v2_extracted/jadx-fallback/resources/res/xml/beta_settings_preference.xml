@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/beta_settings_title"
+        android:key="@string/KEY_CATEGORY_BETA">
+        <Preference
+            android:title="@string/beta_send_folder_structure"
+            android:key="@string/KEY_PREFERENCE_BETA_EMAIL_PRIVATE_FOLDER_STRUCTURE"
+            android:shouldDisableView="true"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_PREFERENCE_BETA_DIVIDER"/>
+</PreferenceScreen>

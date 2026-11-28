@@ -1,0 +1,113 @@
+package com.google.gson;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class JsonStreamParser implements java.util.Iterator<com.google.gson.JsonElement> {
+    private final java.lang.Object lock;
+    private final com.google.gson.stream.JsonReader parser;
+
+    public JsonStreamParser(java.io.Reader r2) {
+            r1 = this;
+            r1.<init>()
+            com.google.gson.stream.JsonReader r0 = new com.google.gson.stream.JsonReader
+            r0.<init>(r2)
+            r1.parser = r0
+            r2 = 1
+            r0.setLenient(r2)
+            java.lang.Object r2 = new java.lang.Object
+            r2.<init>()
+            r1.lock = r2
+            return
+    }
+
+    public JsonStreamParser(java.lang.String r2) {
+            r1 = this;
+            java.io.StringReader r0 = new java.io.StringReader
+            r0.<init>(r2)
+            r1.<init>(r0)
+            return
+    }
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+            r2 = this;
+            java.lang.Object r0 = r2.lock
+            monitor-enter(r0)
+            com.google.gson.stream.JsonReader r2 = r2.parser     // Catch: java.lang.Throwable -> L12 java.io.IOException -> L14 com.google.gson.stream.MalformedJsonException -> L16
+            com.google.gson.stream.JsonToken r2 = r2.peek()     // Catch: java.lang.Throwable -> L12 java.io.IOException -> L14 com.google.gson.stream.MalformedJsonException -> L16
+            com.google.gson.stream.JsonToken r1 = com.google.gson.stream.JsonToken.END_DOCUMENT     // Catch: java.lang.Throwable -> L12 java.io.IOException -> L14 com.google.gson.stream.MalformedJsonException -> L16
+            if (r2 == r1) goto Lf
+            r2 = 1
+            goto L10
+        Lf:
+            r2 = 0
+        L10:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+            return r2
+        L12:
+            r2 = move-exception
+            goto L24
+        L14:
+            r2 = move-exception
+            goto L18
+        L16:
+            r2 = move-exception
+            goto L1e
+        L18:
+            com.google.gson.JsonIOException r1 = new com.google.gson.JsonIOException     // Catch: java.lang.Throwable -> L12
+            r1.<init>(r2)     // Catch: java.lang.Throwable -> L12
+            throw r1     // Catch: java.lang.Throwable -> L12
+        L1e:
+            com.google.gson.JsonSyntaxException r1 = new com.google.gson.JsonSyntaxException     // Catch: java.lang.Throwable -> L12
+            r1.<init>(r2)     // Catch: java.lang.Throwable -> L12
+            throw r1     // Catch: java.lang.Throwable -> L12
+        L24:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+            throw r2
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // java.util.Iterator
+    public com.google.gson.JsonElement next() throws com.google.gson.JsonParseException {
+            r2 = this;
+            java.lang.String r0 = "Failed parsing JSON source to Json"
+            boolean r1 = r2.hasNext()
+            if (r1 == 0) goto L1f
+            com.google.gson.stream.JsonReader r2 = r2.parser     // Catch: java.lang.OutOfMemoryError -> Lf java.lang.StackOverflowError -> L11
+            com.google.gson.JsonElement r2 = com.google.gson.internal.Streams.parse(r2)     // Catch: java.lang.OutOfMemoryError -> Lf java.lang.StackOverflowError -> L11
+            return r2
+        Lf:
+            r2 = move-exception
+            goto L13
+        L11:
+            r2 = move-exception
+            goto L19
+        L13:
+            com.google.gson.JsonParseException r1 = new com.google.gson.JsonParseException
+            r1.<init>(r0, r2)
+            throw r1
+        L19:
+            com.google.gson.JsonParseException r1 = new com.google.gson.JsonParseException
+            r1.<init>(r0, r2)
+            throw r1
+        L1f:
+            java.util.NoSuchElementException r2 = new java.util.NoSuchElementException
+            r2.<init>()
+            throw r2
+    }
+
+    @Override // java.util.Iterator
+    public /* bridge */ /* synthetic */ com.google.gson.JsonElement next() {
+            r0 = this;
+            com.google.gson.JsonElement r0 = r0.next()
+            return r0
+    }
+
+    @Override // java.util.Iterator
+    public void remove() {
+            r0 = this;
+            java.lang.UnsupportedOperationException r0 = new java.lang.UnsupportedOperationException
+            r0.<init>()
+            throw r0
+    }
+}

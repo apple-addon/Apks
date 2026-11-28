@@ -1,0 +1,58 @@
+package com.apple.mediaservices.amskit.bindings;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@org.bytedeco.javacpp.annotation.Name({"AMSCore::Expected<AMSCore::AuthContext::Organic, AMSCore::Error>"})
+@org.bytedeco.javacpp.annotation.NoOffset
+@org.bytedeco.javacpp.annotation.Properties(inherit = {com.apple.mediaservices.amskit.bindings.NativeLibraryConfig.class})
+public class ExpectedAuthContextOrganic extends com.apple.mediaservices.amskit.bindings.NativeExpected<com.apple.mediaservices.amskit.bindings.AuthContext.Organic> {
+    public ExpectedAuthContextOrganic(com.apple.mediaservices.amskit.bindings.AuthContext.Organic r1) {
+            r0 = this;
+            r0.<init>()
+            r0.allocate(r1)
+            return
+    }
+
+    public ExpectedAuthContextOrganic(com.apple.mediaservices.amskit.bindings.Error r1) {
+            r0 = this;
+            r0.<init>()
+            r0.allocate(r1)
+            return
+    }
+
+    @org.bytedeco.javacpp.annotation.Name({"AMSCore::createSharedExpected<AMSCore::AuthContext::Organic, AMSCore::Error>"})
+    @org.bytedeco.javacpp.annotation.SharedPtr
+    private native void allocate(@org.bytedeco.javacpp.annotation.ByRef(true) com.apple.mediaservices.amskit.bindings.AuthContext.Organic r1);
+
+    @org.bytedeco.javacpp.annotation.Name({"AMSCore::createSharedExpectedError<AMSCore::AuthContext::Organic, AMSCore::Error>"})
+    @org.bytedeco.javacpp.annotation.SharedPtr
+    private native void allocate(@org.bytedeco.javacpp.annotation.ByRef(true) com.apple.mediaservices.amskit.bindings.Error r1);
+
+    @org.bytedeco.javacpp.annotation.ByVal
+    @org.bytedeco.javacpp.annotation.Name({"AMSCore::moveValue<AMSCore::AuthContext::Organic, AMSCore::Error>"})
+    @org.bytedeco.javacpp.annotation.Namespace("")
+    public static native com.apple.mediaservices.amskit.bindings.AuthContext.Organic takeValue(@org.bytedeco.javacpp.annotation.ByRef(true) com.apple.mediaservices.amskit.bindings.ExpectedAuthContextOrganic r0);
+
+    @Override // com.apple.mediaservices.amskit.bindings.NativeExpected
+    @org.bytedeco.javacpp.annotation.ByVal
+    public native com.apple.mediaservices.amskit.bindings.Error error();
+
+    @Override // com.apple.mediaservices.amskit.bindings.NativeExpected
+    @org.bytedeco.javacpp.annotation.Name({"has_value"})
+    public native boolean hasValue();
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.apple.mediaservices.amskit.bindings.NativeExpected
+    public com.apple.mediaservices.amskit.bindings.AuthContext.Organic value() {
+            r0 = this;
+            com.apple.mediaservices.amskit.bindings.AuthContext$Organic r0 = takeValue(r0)
+            return r0
+    }
+
+    @Override // com.apple.mediaservices.amskit.bindings.NativeExpected
+    public /* bridge */ /* synthetic */ com.apple.mediaservices.amskit.bindings.AuthContext.Organic value() {
+            r0 = this;
+            com.apple.mediaservices.amskit.bindings.AuthContext$Organic r0 = r0.value()
+            return r0
+    }
+}

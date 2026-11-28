@@ -1,0 +1,53 @@
+package com.apple.android.music.remoteclient.generated;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+public final class MRNotificationMessageProto {
+    private static com.google.protobuf.C4908q.h descriptor;
+    static final com.google.protobuf.C4908q.b internal_static_NotificationMessageProtobuf_descriptor = null;
+    static final com.google.protobuf.I.f internal_static_NotificationMessageProtobuf_fieldAccessorTable = null;
+
+    static {
+            java.lang.String r0 = "\n\u001bMRNotificationMessage.proto\u001a\u001cMRNowPlayingPlayerPath.proto\"x\n\u001bNotificationMessageProtobuf\u0012\u0014\n\fnotification\u0018\u0001 \u0003(\t\u0012\u0010\n\buserInfo\u0018\u0002 \u0003(\f\u00121\n\nplayerPath\u0018\u0003 \u0003(\u000b2\u001d.NowPlayingPlayerPathProtobufBN\n.com.apple.android.music.remoteclient.generatedB\u001aMRNotificationMessageProtoP\u0001"
+            java.lang.String[] r0 = new java.lang.String[]{r0}
+            com.google.protobuf.q$h r1 = com.apple.android.music.remoteclient.generated.MRNowPlayingPlayerPathProto.getDescriptor()
+            com.google.protobuf.q$h[] r1 = new com.google.protobuf.C4908q.h[]{r1}
+            com.google.protobuf.q$h r0 = com.google.protobuf.C4908q.h.s(r0, r1)
+            com.apple.android.music.remoteclient.generated.MRNotificationMessageProto.descriptor = r0
+            com.google.protobuf.q$h r0 = getDescriptor()
+            java.util.List r0 = r0.q()
+            r1 = 0
+            java.lang.Object r0 = r0.get(r1)
+            com.google.protobuf.q$b r0 = (com.google.protobuf.C4908q.b) r0
+            com.apple.android.music.remoteclient.generated.MRNotificationMessageProto.internal_static_NotificationMessageProtobuf_descriptor = r0
+            com.google.protobuf.I$f r1 = new com.google.protobuf.I$f
+            java.lang.String r2 = "UserInfo"
+            java.lang.String r3 = "PlayerPath"
+            java.lang.String r4 = "Notification"
+            java.lang.String[] r2 = new java.lang.String[]{r4, r2, r3}
+            r1.<init>(r0, r2)
+            com.apple.android.music.remoteclient.generated.MRNotificationMessageProto.internal_static_NotificationMessageProtobuf_fieldAccessorTable = r1
+            com.apple.android.music.remoteclient.generated.MRNowPlayingPlayerPathProto.getDescriptor()
+            return
+    }
+
+    private MRNotificationMessageProto() {
+            r0 = this;
+            r0.<init>()
+            return
+    }
+
+    public static com.google.protobuf.C4908q.h getDescriptor() {
+            com.google.protobuf.q$h r0 = com.apple.android.music.remoteclient.generated.MRNotificationMessageProto.descriptor
+            return r0
+    }
+
+    public static void registerAllExtensions(com.google.protobuf.C4917v r0) {
+            registerAllExtensions(r0)
+            return
+    }
+
+    public static void registerAllExtensions(com.google.protobuf.C4919x r0) {
+            return
+    }
+}

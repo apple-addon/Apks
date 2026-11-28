@@ -1,0 +1,32 @@
+package p338q8;
+
+/* JADX INFO: renamed from: q8.b3, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class AbstractC5819b3 extends androidx.databinding.ViewDataBinding {
+
+    /* JADX INFO: renamed from: X, reason: collision with root package name */
+    public com.apple.android.music.model.BaseContentItem f71889X;
+
+    /* JADX INFO: renamed from: Y, reason: collision with root package name */
+    public com.apple.android.music.common.R0 f71890Y;
+
+    /* JADX INFO: renamed from: Z, reason: collision with root package name */
+    public boolean f71891Z;
+
+    /* JADX INFO: renamed from: a0, reason: collision with root package name */
+    public boolean f71892a0;
+
+    /* JADX INFO: renamed from: b0, reason: collision with root package name */
+    public float f71893b0;
+
+    public abstract void o0(boolean r1);
+
+    public abstract void p0(com.apple.android.music.common.R0 r1);
+
+    public abstract void q0(boolean r1);
+
+    public abstract void r0(com.apple.android.music.model.BaseContentItem r1);
+
+    public abstract void setProgress(float r1);
+}

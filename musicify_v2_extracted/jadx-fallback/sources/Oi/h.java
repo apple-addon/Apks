@@ -1,0 +1,56 @@
+package Oi;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class h extends Oi.c {
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public static final /* synthetic */ p445vi.l<java.lang.Object>[] f15178h = null;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final p408tj.i f15179g;
+
+    static {
+            kotlin.jvm.internal.x r0 = new kotlin.jvm.internal.x
+            java.lang.Class<Oi.h> r1 = Oi.h.class
+            java.lang.String r2 = "allValueArguments"
+            java.lang.String r3 = "getAllValueArguments()Ljava/util/Map;"
+            r4 = 0
+            r0.<init>(r1, r2, r3, r4)
+            kotlin.jvm.internal.H r1 = kotlin.jvm.internal.G.f62970a
+            vi.n r0 = r1.g(r0)
+            r1 = 1
+            vi.l[] r1 = new p445vi.l[r1]
+            r1[r4] = r0
+            Oi.h.f15178h = r1
+            return
+    }
+
+    public h(Ui.InterfaceC2500a r2, Qi.i r3) {
+            r1 = this;
+            java.lang.String r0 = "c"
+            kotlin.jvm.internal.l.g(r3, r0)
+            dj.c r0 = Bi.s.a.f1534m
+            r1.<init>(r3, r2, r0)
+            Qi.c r2 = r3.f15907a
+            tj.c r2 = r2.f15874a
+            Oi.g r3 = Oi.g.f15177a
+            r2.getClass()
+            tj.c$h r0 = new tj.c$h
+            r0.<init>(r2, r3)
+            r1.f15179g = r0
+            return
+    }
+
+    @Override // Oi.c, Fi.b
+    public final java.util.Map<p087dj.f, p190ij.g<?>> a() {
+            r2 = this;
+            vi.l<java.lang.Object>[] r0 = Oi.h.f15178h
+            r1 = 0
+            r0 = r0[r1]
+            tj.i r2 = r2.f15179g
+            java.lang.Object r2 = D1.v.f(r2, r0)
+            java.util.Map r2 = (java.util.Map) r2
+            return r2
+    }
+}

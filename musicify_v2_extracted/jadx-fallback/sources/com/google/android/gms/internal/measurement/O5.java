@@ -1,0 +1,11 @@
+package com.google.android.gms.internal.measurement;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class O5 extends com.google.android.gms.internal.measurement.AbstractC4643m {
+    @Override // com.google.android.gms.internal.measurement.AbstractC4643m
+    public final com.google.android.gms.internal.measurement.InterfaceC4671q a(com.google.android.gms.internal.measurement.C4646m2 r1, java.util.List<com.google.android.gms.internal.measurement.InterfaceC4671q> r2) {
+            r0 = this;
+            return r0
+    }
+}

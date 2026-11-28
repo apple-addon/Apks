@@ -1,0 +1,44 @@
+package com.apple.android.music;
+
+/* JADX INFO: renamed from: com.apple.android.music.k, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@p150gi.e(c = "com.apple.android.music.AMApplicationObserver$startDiagnostics$allowDiagnostics$1", f = "AMApplicationObserver.kt", l = {}, m = "invokeSuspend")
+public final class C3612k extends p150gi.i implements p308oi.p<Nj.G, kotlin.coroutines.Continuation<? super java.lang.Boolean>, java.lang.Object> {
+    public C3612k() {
+            r0 = this;
+            r0 = 0
+            throw r0
+    }
+
+    @Override // p150gi.a
+    public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object r1, kotlin.coroutines.Continuation<?> r2) {
+            r0 = this;
+            com.apple.android.music.k r0 = new com.apple.android.music.k
+            r1 = 2
+            r0.<init>(r1, r2)
+            return r0
+    }
+
+    @Override // p308oi.p
+    public final java.lang.Object invoke(Nj.G r1, kotlin.coroutines.Continuation<? super java.lang.Boolean> r2) {
+            r0 = this;
+            Nj.G r1 = (Nj.G) r1
+            kotlin.coroutines.Continuation r2 = (kotlin.coroutines.Continuation) r2
+            kotlin.coroutines.Continuation r0 = r0.create(r1, r2)
+            com.apple.android.music.k r0 = (com.apple.android.music.C3612k) r0
+            kotlin.Unit r1 = kotlin.Unit.f62964a
+            java.lang.Object r0 = r0.invokeSuspend(r1)
+            return r0
+    }
+
+    @Override // p150gi.a
+    public final java.lang.Object invokeSuspend(java.lang.Object r1) {
+            r0 = this;
+            fi.a r0 = p129fi.a.COROUTINE_SUSPENDED
+            p020ai.r.b(r1)
+            boolean r0 = p202ja.C5107c.g()
+            java.lang.Boolean r0 = java.lang.Boolean.valueOf(r0)
+            return r0
+    }
+}

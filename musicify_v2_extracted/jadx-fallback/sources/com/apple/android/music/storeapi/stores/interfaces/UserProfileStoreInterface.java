@@ -1,0 +1,16 @@
+package com.apple.android.music.storeapi.stores.interfaces;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@kotlin.Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\t\n\u0000\n\u0002\u0010\u0002\n\u0002\b\u0004\bf\u0018\u00002\u00020\u0001J\u000e\u0010\u0002\u001a\b\u0012\u0004\u0012\u00020\u00040\u0003H&J\u0012\u0010\u0005\u001a\u0004\u0018\u00010\u00042\u0006\u0010\u0006\u001a\u00020\u0007H&J\u0010\u0010\b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0004H&J\u0010\u0010\u000b\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u0004H&J\b\u0010\f\u001a\u00020\tH&¨\u0006\r"}, d2 = {"Lcom/apple/android/music/storeapi/stores/interfaces/UserProfileStoreInterface;", "", "userProfiles", "", "Lcom/apple/android/music/storeapi/model/UserProfile;", "userProfile", "dsid", "", "addProfile", "", "profile", "removeProfile", "clear", "StoreApi_musicRelease"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public interface UserProfileStoreInterface {
+    void addProfile(com.apple.android.music.storeapi.model.UserProfile r1);
+
+    void clear();
+
+    void removeProfile(com.apple.android.music.storeapi.model.UserProfile r1);
+
+    com.apple.android.music.storeapi.model.UserProfile userProfile(long r1);
+
+    java.util.List<com.apple.android.music.storeapi.model.UserProfile> userProfiles();
+}

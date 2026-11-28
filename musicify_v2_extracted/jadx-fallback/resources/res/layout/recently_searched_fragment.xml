@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:tag="layout/recently_searched_fragment_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.apple.android.music.common.recyclerview.ExclusiveViewPoolEpoxyRecyclerView
+        android:id="@+id/search_recently_searched_recyclerview"
+        android:paddingBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

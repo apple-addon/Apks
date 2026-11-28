@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/parent"
+    android:tag="layout/offer_item_0"
+    android:background="@drawable/offer_button_background"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="20dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp">
+    <com.apple.android.music.common.views.CustomTextView
+        android:textColor="@drawable/selector_stroke_offers"
+        android:layout_gravity="center"
+        android:id="@+id/offer_title"
+        android:tag="binding_1"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginBottom="2dp"
+        android:textDirection="anyRtl"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Title2Emphasized"/>
+    <com.apple.android.music.common.views.CustomTextView
+        android:textColor="@drawable/selector_stroke_offers"
+        android:layout_gravity="center"
+        android:id="@+id/offer_description"
+        android:tag="binding_2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:textDirection="anyRtl"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/offer_title"
+        style="@style/Body"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

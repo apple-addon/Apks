@@ -1,0 +1,12 @@
+package com.apple.android.music.playback.renderer;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy.SOURCE)
+public @interface SVAudioCodecState {
+    public static final int ERROR = -1;
+    public static final int IDLE = 0;
+    public static final int INITIALIZED = 1;
+    public static final int STARTED = 2;
+    public static final int STOPPED = 4;
+}
