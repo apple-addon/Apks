@@ -1,0 +1,52 @@
+package androidx.car.app.model.signin;
+
+import androidx.car.app.model.Action;
+import androidx.car.app.model.l;
+import java.util.Objects;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public final class ProviderSignInMethod implements SignInTemplate.b {
+    private final Action mAction;
+
+    public ProviderSignInMethod(Action action) {
+        Objects.requireNonNull(action);
+        if (action.getType() != 1) {
+            throw new IllegalArgumentException("The action must not be a standard action");
+        }
+        l onClickDelegate = action.getOnClickDelegate();
+        Objects.requireNonNull(onClickDelegate);
+        if (!onClickDelegate.isParkedOnly()) {
+            throw new IllegalArgumentException("The action must use a ParkedOnlyOnClickListener");
+        }
+        this.mAction = action;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof ProviderSignInMethod) {
+            return Objects.equals(this.mAction, ((ProviderSignInMethod) obj).mAction);
+        }
+        return false;
+    }
+
+    public Action getAction() {
+        Action action = this.mAction;
+        Objects.requireNonNull(action);
+        return action;
+    }
+
+    public int hashCode() {
+        return Objects.hash(this.mAction);
+    }
+
+    public String toString() {
+        return "[action:" + this.mAction + "]";
+    }
+
+    private ProviderSignInMethod() {
+        this.mAction = null;
+    }
+}

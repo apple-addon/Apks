@@ -1,0 +1,19 @@
+package com.google.android.exoplayer2.source;
+
+import com.google.android.exoplayer2.FormatHolder;
+import com.google.android.exoplayer2.decoder.DecoderInputBuffer;
+import java.io.IOException;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public interface SampleStream {
+    int getTrack();
+
+    boolean isReady();
+
+    void maybeThrowError() throws IOException;
+
+    int readData(FormatHolder formatHolder, DecoderInputBuffer decoderInputBuffer, boolean z10);
+
+    int skipData(long j10);
+}

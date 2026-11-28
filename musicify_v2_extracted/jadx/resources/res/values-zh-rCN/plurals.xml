@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abreviated_duration_hr">
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="abreviated_duration_min">
+        <item quantity="one">%d 分钟</item>
+        <item quantity="two">%d 分钟</item>
+        <item quantity="few">%d 分钟</item>
+        <item quantity="many">%d 分钟</item>
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="abreviated_duration_sec">
+        <item quantity="one">%d 秒钟</item>
+        <item quantity="two">%d 秒钟</item>
+        <item quantity="few">%d 秒钟</item>
+        <item quantity="many">%d 秒钟</item>
+        <item quantity="other">%d 秒钟</item>
+    </plurals>
+    <plurals name="account_settings_sdk_apps_summary">
+        <item quantity="one">已和 %d 个 App 关联</item>
+        <item quantity="two">已和 %d 个 App 关联</item>
+        <item quantity="few">已和 %d 个 App 关联</item>
+        <item quantity="many">已和 %d 个 App 关联</item>
+        <item quantity="other">已和 %d 个 App 关联</item>
+    </plurals>
+    <plurals name="album_number">
+        <item quantity="one">%d 张专辑</item>
+        <item quantity="two">%d 张专辑</item>
+        <item quantity="few">%d 张专辑</item>
+        <item quantity="many">%d 张专辑</item>
+        <item quantity="other">%d 张专辑</item>
+    </plurals>
+    <plurals name="appwidget_released_days_ago">
+        <item quantity="one">%d 天前</item>
+        <item quantity="two">%d 天前</item>
+        <item quantity="few">%d 天前</item>
+        <item quantity="many">%d 天前</item>
+        <item quantity="other">%d 天前</item>
+    </plurals>
+    <plurals name="appwidget_released_hours_ago">
+        <item quantity="one">%d 小时前</item>
+        <item quantity="two">%d 小时前</item>
+        <item quantity="few">%d 小时前</item>
+        <item quantity="many">%d 小时前</item>
+        <item quantity="other">%d 小时前</item>
+    </plurals>
+    <plurals name="appwidget_released_weeks_ago">
+        <item quantity="one">%d 周前</item>
+        <item quantity="two">%d 周前</item>
+        <item quantity="few">%d 周前</item>
+        <item quantity="many">%d 周前</item>
+        <item quantity="other">%d 周前</item>
+    </plurals>
+    <plurals name="ax_song_duration_hours">
+        <item quantity="zero">%d 小时</item>
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="ax_song_duration_minutes">
+        <item quantity="zero">%d 分钟</item>
+        <item quantity="one">%d 分钟</item>
+        <item quantity="two">%d 分钟</item>
+        <item quantity="few">%d 分钟</item>
+        <item quantity="many">%d 分钟</item>
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="ax_song_duration_seconds">
+        <item quantity="zero">%d 秒钟</item>
+        <item quantity="one">%d 秒钟</item>
+        <item quantity="two">%d 秒钟</item>
+        <item quantity="few">%d 秒钟</item>
+        <item quantity="many">%d 秒钟</item>
+        <item quantity="other">%d 秒钟</item>
+    </plurals>
+    <plurals name="cancel_downloads">
+        <item quantity="one">取消 %d 项</item>
+        <item quantity="two">取消 %d 项</item>
+        <item quantity="few">取消 %d 项</item>
+        <item quantity="many">取消 %d 项</item>
+        <item quantity="other">取消 %d 项</item>
+    </plurals>
+    <plurals name="collab_link_expiry">
+        <item quantity="zero">链接已过期。</item>
+        <item quantity="one">链接今天过期。</item>
+        <item quantity="two">链接 %1$d 天后过期。</item>
+        <item quantity="few">链接 %1$d 天后过期。</item>
+        <item quantity="many">链接 %1$d 天后过期。</item>
+        <item quantity="other">链接 %1$d 天后过期。</item>
+    </plurals>
+    <plurals name="concerts">
+        <item quantity="one">%d 场音乐会</item>
+        <item quantity="two">%d 场音乐会</item>
+        <item quantity="few">%d 场音乐会</item>
+        <item quantity="many">%d 场音乐会</item>
+        <item quantity="other">%d 场音乐会</item>
+    </plurals>
+    <plurals name="countdown_days">
+        <item quantity="one">%d 天</item>
+        <item quantity="two">%d 天</item>
+        <item quantity="few">%d 天</item>
+        <item quantity="many">%d 天</item>
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="countdown_hours">
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="crossfade_seconds">
+        <item quantity="zero">%d 秒钟</item>
+        <item quantity="one">%d 秒钟</item>
+        <item quantity="two">%d 秒钟</item>
+        <item quantity="few">%d 秒钟</item>
+        <item quantity="many">%d 秒钟</item>
+        <item quantity="other">%d 秒钟</item>
+    </plurals>
+    <plurals name="download_notification_desc_progress">
+        <item quantity="one">%d 项</item>
+        <item quantity="two">%d 项</item>
+        <item quantity="few">%d 项</item>
+        <item quantity="many">%d 项</item>
+        <item quantity="other">%d 项</item>
+    </plurals>
+    <plurals name="duration_in_hours">
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="duration_in_minutes">
+        <item quantity="one">%d 分钟</item>
+        <item quantity="two">%d 分钟</item>
+        <item quantity="few">%d 分钟</item>
+        <item quantity="many">%d 分钟</item>
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="duration_in_minutes_with_comma">
+        <item quantity="one">%,d 分钟</item>
+        <item quantity="two">%,d 分钟</item>
+        <item quantity="few">%,d 分钟</item>
+        <item quantity="many">%,d 分钟</item>
+        <item quantity="other">%,d 分钟</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">快进 %d 秒</item>
+        <item quantity="other">快进 %d 秒</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">快退 %d 秒</item>
+        <item quantity="other">快退 %d 秒</item>
+    </plurals>
+    <plurals name="hour">
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="hour_string">
+        <item quantity="one">小时</item>
+        <item quantity="two">小时</item>
+        <item quantity="few">小时</item>
+        <item quantity="many">小时</item>
+        <item quantity="other">小时</item>
+    </plurals>
+    <plurals name="library_new_songs">
+        <item quantity="one">%d 首新歌曲</item>
+        <item quantity="two">%d 首新歌曲</item>
+        <item quantity="few">%d 首新歌曲</item>
+        <item quantity="many">%d 首新歌曲</item>
+        <item quantity="other">%d 首新歌曲</item>
+    </plurals>
+    <plurals name="minute">
+        <item quantity="one">%d 分钟</item>
+        <item quantity="two">%d 分钟</item>
+        <item quantity="few">%d 分钟</item>
+        <item quantity="many">%d 分钟</item>
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="minute_string">
+        <item quantity="one">分钟</item>
+        <item quantity="two">分钟</item>
+        <item quantity="few">分钟</item>
+        <item quantity="many">分钟</item>
+        <item quantity="other">分钟</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 条新通知</item>
+        <item quantity="other">%d 条新通知</item>
+    </plurals>
+    <plurals name="music_video_number">
+        <item quantity="one">%d 个音乐视频</item>
+        <item quantity="two">%d 个音乐视频</item>
+        <item quantity="few">%d 个音乐视频</item>
+        <item quantity="many">%d 个音乐视频</item>
+        <item quantity="other">%d 个音乐视频</item>
+    </plurals>
+    <plurals name="number_of_more_songs">
+        <item quantity="zero">其他 %d 首歌曲</item>
+        <item quantity="one">其他 %d 首歌曲</item>
+        <item quantity="two">其他 %d 首歌曲</item>
+        <item quantity="few">其他 %d 首歌曲</item>
+        <item quantity="many">其他 %d 首歌曲</item>
+        <item quantity="other">其他 %d 首歌曲</item>
+    </plurals>
+    <plurals name="play_count">
+        <item quantity="one">播放 %d 次</item>
+        <item quantity="two">播放 %d 次</item>
+        <item quantity="few">播放 %d 次</item>
+        <item quantity="many">播放 %d 次</item>
+        <item quantity="other">播放 %d 次</item>
+    </plurals>
+    <plurals name="playlist_edit_add_music_feedback">
+        <item quantity="one">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="two">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="few">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="many">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="other">%1$d 首歌曲已添加到“%2$s”</item>
+    </plurals>
+    <plurals name="playlist_edit_add_music_feedback_newplaylist">
+        <item quantity="one">%1$d 首歌曲已添加到新播放列表</item>
+        <item quantity="two">%1$d 首歌曲已添加到新播放列表</item>
+        <item quantity="few">%1$d 首歌曲已添加到新播放列表</item>
+        <item quantity="many">%1$d 首歌曲已添加到新播放列表</item>
+        <item quantity="other">%1$d 首歌曲已添加到新播放列表</item>
+    </plurals>
+    <plurals name="playlist_header_collab_details">
+        <item quantity="zero">%1$s</item>
+        <item quantity="one">%1$s与其他 %2$d 人</item>
+        <item quantity="two">%1$s与其他 %2$d 人</item>
+        <item quantity="few">%1$s与其他 %2$d 人</item>
+        <item quantity="many">%1$s与其他 %2$d 人</item>
+        <item quantity="other">%1$s与其他 %2$d 人</item>
+    </plurals>
+    <plurals name="playlist_selected_song_feedback">
+        <item quantity="one">已选择 %1$d 首歌曲</item>
+        <item quantity="two">已选择 %1$d 首歌曲</item>
+        <item quantity="few">已选择 %1$d 首歌曲</item>
+        <item quantity="many">已选择 %1$d 首歌曲</item>
+        <item quantity="other">已选择 %1$d 首歌曲</item>
+    </plurals>
+    <plurals name="recordlabel">
+        <item quantity="one">唱片公司</item>
+        <item quantity="many">唱片公司</item>
+        <item quantity="other">唱片公司</item>
+    </plurals>
+    <plurals name="remove_songs_confirmation_title">
+        <item quantity="one">移除 %1$d 首歌曲？</item>
+        <item quantity="two">移除 %1$d 首歌曲？</item>
+        <item quantity="few">移除 %1$d 首歌曲？</item>
+        <item quantity="many">移除 %1$d 首歌曲？</item>
+        <item quantity="other">移除 %1$d 首歌曲？</item>
+    </plurals>
+    <plurals name="revoke_permissions_selected_apps_feedback">
+        <item quantity="one">%d 个 App</item>
+        <item quantity="two">%d 个 App</item>
+        <item quantity="few">%d 个 App</item>
+        <item quantity="many">%d 个 App</item>
+        <item quantity="other">%d 个 App</item>
+    </plurals>
+    <plurals name="second">
+        <item quantity="zero">%d 秒钟</item>
+        <item quantity="one">%d 秒钟</item>
+        <item quantity="two">%d 秒钟</item>
+        <item quantity="few">%d 秒钟</item>
+        <item quantity="many">%d 秒钟</item>
+        <item quantity="other">%d 秒钟</item>
+    </plurals>
+    <plurals name="second_string">
+        <item quantity="zero">秒</item>
+        <item quantity="one">秒</item>
+        <item quantity="two">秒</item>
+        <item quantity="few">秒</item>
+        <item quantity="many">秒</item>
+        <item quantity="other">秒</item>
+    </plurals>
+    <plurals name="settings_family_add_members_subtitle_count">
+        <item quantity="one">你可以再将 1 人添加到家人共享。</item>
+        <item quantity="two">你最多可以再将 %s 人添加到家人共享。</item>
+        <item quantity="few">你最多可以再将 %s 人添加到家人共享。</item>
+        <item quantity="many">你最多可以再将 %s 人添加到家人共享。</item>
+        <item quantity="other">你最多可以再将 %s 人添加到家人共享。</item>
+    </plurals>
+    <plurals name="share_lyrics_lines_selected">
+        <item quantity="zero">未选择行</item>
+        <item quantity="one">已选择 %d 行</item>
+        <item quantity="two">已选择 %d 行</item>
+        <item quantity="few">已选择 %d 行</item>
+        <item quantity="many">已选择 %d 行</item>
+        <item quantity="other">已选择 %d 行</item>
+    </plurals>
+    <plurals name="shareplay_active_number">
+        <item quantity="one">%d 人在线</item>
+        <item quantity="two">%d 人在线</item>
+        <item quantity="few">%d 人在线</item>
+        <item quantity="many">%d 人在线</item>
+        <item quantity="other">%d 人在线</item>
+    </plurals>
+    <plurals name="show_episodes">
+        <item quantity="one">%d 集</item>
+        <item quantity="two">%d 集</item>
+        <item quantity="few">%d 集</item>
+        <item quantity="many">%d 集</item>
+        <item quantity="other">%d 集</item>
+    </plurals>
+    <plurals name="sleep_timer_turn_off_tracks">
+        <item quantity="one">还剩 %1$d 首歌</item>
+        <item quantity="two">还剩 %1$d 首歌</item>
+        <item quantity="few">还剩 %1$d 首歌</item>
+        <item quantity="many">还剩 %1$d 首歌</item>
+        <item quantity="other">还剩 %1$d 首歌</item>
+    </plurals>
+    <plurals name="snackbar_added_to_playlist">
+        <item quantity="one">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="two">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="few">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="many">%1$d 首歌曲已添加到“%2$s”</item>
+        <item quantity="other">%1$d 首歌曲已添加到“%2$s”</item>
+    </plurals>
+    <plurals name="snackbar_removed_from_device_plural">
+        <item quantity="one">已移除 %d 个项目</item>
+        <item quantity="two">已移除 %d 个项目</item>
+        <item quantity="few">已移除 %d 个项目</item>
+        <item quantity="many">已移除 %d 个项目</item>
+        <item quantity="other">已移除 %d 个项目</item>
+    </plurals>
+    <plurals name="song_number">
+        <item quantity="one">%d 首歌曲</item>
+        <item quantity="two">%d 首歌曲</item>
+        <item quantity="few">%d 首歌曲</item>
+        <item quantity="many">%d 首歌曲</item>
+        <item quantity="other">%d 首歌曲</item>
+    </plurals>
+    <plurals name="song_number_available">
+        <item quantity="one">%d 首歌可用</item>
+        <item quantity="two">%d 首歌可用</item>
+        <item quantity="few">%d 首歌可用</item>
+        <item quantity="many">%d 首歌可用</item>
+        <item quantity="other">%d 首歌可用</item>
+    </plurals>
+    <plurals name="song_number_header_capitalized">
+        <item quantity="one">%d 首歌曲</item>
+        <item quantity="two">%d 首歌曲</item>
+        <item quantity="few">%d 首歌曲</item>
+        <item quantity="many">%d 首歌曲</item>
+        <item quantity="other">%d 首歌曲</item>
+    </plurals>
+    <plurals name="student_reverification_title">
+        <item quantity="one">将在 %1$d 天后验证你的学生身份。</item>
+        <item quantity="two">将在 %1$d 天后验证你的学生身份。</item>
+        <item quantity="few">将在 %1$d 天后验证你的学生身份。</item>
+        <item quantity="many">将在 %1$d 天后验证你的学生身份。</item>
+        <item quantity="other">将在 %1$d 天后验证你的学生身份。</item>
+    </plurals>
+    <plurals name="subtext_pending_invitee">
+        <item quantity="zero">%1$d 位协作者</item>
+        <item quantity="one">%1$d 位协作者</item>
+        <item quantity="two">%1$d 位协作者</item>
+        <item quantity="few">%1$d 位协作者</item>
+        <item quantity="many">%1$d 位协作者</item>
+        <item quantity="other">%1$d 位协作者</item>
+    </plurals>
+    <plurals name="time_since_days">
+        <item quantity="one">%d 天</item>
+        <item quantity="two">%d 天</item>
+        <item quantity="few">%d 天</item>
+        <item quantity="many">%d 天</item>
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="time_since_hours">
+        <item quantity="one">%d 小时</item>
+        <item quantity="two">%d 小时</item>
+        <item quantity="few">%d 小时</item>
+        <item quantity="many">%d 小时</item>
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="time_since_minutes">
+        <item quantity="one">%d 分钟</item>
+        <item quantity="two">%d 分钟</item>
+        <item quantity="few">%d 分钟</item>
+        <item quantity="many">%d 分钟</item>
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="time_since_months">
+        <item quantity="one">%d 个月</item>
+        <item quantity="two">%d 个月</item>
+        <item quantity="few">%d 个月</item>
+        <item quantity="many">%d 个月</item>
+        <item quantity="other">%d 个月</item>
+    </plurals>
+    <plurals name="time_since_seconds">
+        <item quantity="one">%d 秒钟</item>
+        <item quantity="two">%d 秒钟</item>
+        <item quantity="few">%d 秒钟</item>
+        <item quantity="many">%d 秒钟</item>
+        <item quantity="other">%d 秒钟</item>
+    </plurals>
+    <plurals name="time_since_weeks">
+        <item quantity="one">%d 周</item>
+        <item quantity="two">%d 周</item>
+        <item quantity="few">%d 周</item>
+        <item quantity="many">%d 周</item>
+        <item quantity="other">%d 周</item>
+    </plurals>
+    <plurals name="time_since_years">
+        <item quantity="one">%d 年</item>
+        <item quantity="two">%d 年</item>
+        <item quantity="few">%d 年</item>
+        <item quantity="many">%d 年</item>
+        <item quantity="other">%d 年</item>
+    </plurals>
+    <plurals name="track_added_days_ago">
+        <item quantity="one">%d 天前</item>
+        <item quantity="two">%d 天前</item>
+        <item quantity="few">%d 天前</item>
+        <item quantity="many">%d 天前</item>
+        <item quantity="other">%d 天前</item>
+    </plurals>
+    <plurals name="track_added_hours_ago">
+        <item quantity="one">%d 小时前</item>
+        <item quantity="two">%d 小时前</item>
+        <item quantity="few">%d 小时前</item>
+        <item quantity="many">%d 小时前</item>
+        <item quantity="other">%d 小时前</item>
+    </plurals>
+    <plurals name="track_added_minutes_ago">
+        <item quantity="one">%d 分钟前</item>
+        <item quantity="two">%d 分钟前</item>
+        <item quantity="few">%d 分钟前</item>
+        <item quantity="many">%d 分钟前</item>
+        <item quantity="other">%d 分钟前</item>
+    </plurals>
+    <plurals name="up_next_clear_dialog_message">
+        <item quantity="one">这首歌播放结束后，你要继续播放，还是要清除之前加入队列的 %d 首歌曲？</item>
+        <item quantity="two">这首歌播放结束后，你要继续播放，还是要清除之前加入队列的 %d 首歌曲？</item>
+        <item quantity="few">这首歌播放结束后，你要继续播放，还是要清除之前加入队列的 %d 首歌曲？</item>
+        <item quantity="many">这首歌播放结束后，你要继续播放，还是要清除之前加入队列的 %d 首歌曲？</item>
+        <item quantity="other">这首歌播放结束后，你要继续播放，还是要清除之前加入队列的 %d 首歌曲？</item>
+    </plurals>
+    <plurals name="updated_days_ago">
+        <item quantity="zero">%d 天前更新</item>
+        <item quantity="one">%d 天前更新</item>
+        <item quantity="two">%d 天前更新</item>
+        <item quantity="few">%d 天前更新</item>
+        <item quantity="many">%d 天前更新</item>
+        <item quantity="other">%d 天前更新</item>
+    </plurals>
+    <plurals name="updated_hours_ago">
+        <item quantity="one">%d 小时前更新</item>
+        <item quantity="two">%d 小时前更新</item>
+        <item quantity="few">%d 小时前更新</item>
+        <item quantity="many">%d 小时前更新</item>
+        <item quantity="other">%d 小时前更新</item>
+    </plurals>
+    <plurals name="updated_minutes_ago">
+        <item quantity="one">%d 分钟前更新</item>
+        <item quantity="two">%d 分钟前更新</item>
+        <item quantity="few">%d 分钟前更新</item>
+        <item quantity="many">%d 分钟前更新</item>
+        <item quantity="other">%d 分钟前更新</item>
+    </plurals>
+    <plurals name="updated_weeks_ago">
+        <item quantity="one">%d 周前更新</item>
+        <item quantity="two">%d 周前更新</item>
+        <item quantity="few">%d 周前更新</item>
+        <item quantity="many">%d 周前更新</item>
+        <item quantity="other">%d 周前更新</item>
+    </plurals>
+</resources>

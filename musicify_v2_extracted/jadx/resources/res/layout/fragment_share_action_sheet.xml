@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/action_sheet_coordinator"
+    android:tag="layout/fragment_share_action_sheet_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:importantForAccessibility="no">
+    <View
+        android:id="@+id/action_sheet_outside"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:soundEffectsEnabled="false"
+        android:importantForAccessibility="no"/>
+    <com.apple.android.music.common.recyclerview.ScrollInterceptingEpoxyRecyclerView
+        android:id="@+id/action_sheet_list"
+        android:background="@color/background_color_layer1"
+        android:scrollbars="none"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_behavior="@string/bottom_sheet_behavior"
+        style="@style/Animation.Design.BottomSheetDialog"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

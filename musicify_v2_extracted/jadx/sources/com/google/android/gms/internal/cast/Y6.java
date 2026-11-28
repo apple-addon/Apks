@@ -1,0 +1,13 @@
+package com.google.android.gms.internal.cast;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class Y6 {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final /* synthetic */ int f53036a = 0;
+
+    static {
+        int i10 = C4455m6.f53209a;
+    }
+}

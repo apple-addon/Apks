@@ -1,0 +1,205 @@
+package com.google.android.exoplayer2.util;
+
+import C3.C0993k;
+import com.apple.android.music.playback.player.AudioVariantThreshold;
+import com.google.android.exoplayer2.C;
+import com.google.android.exoplayer2.Format;
+import com.google.android.exoplayer2.metadata.Metadata;
+import com.google.android.exoplayer2.metadata.flac.PictureFrame;
+import com.google.android.exoplayer2.metadata.flac.VorbisComment;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class FlacStreamMetadata {
+    public static final int NOT_IN_LOOKUP_TABLE = -1;
+    private static final String SEPARATOR = "=";
+    private static final String TAG = "FlacStreamMetadata";
+    public final int bitsPerSample;
+    public final int bitsPerSampleLookupKey;
+    public final int channels;
+    public final int maxBlockSizeSamples;
+    public final int maxFrameSize;
+    private final Metadata metadata;
+    public final int minBlockSizeSamples;
+    public final int minFrameSize;
+    public final int sampleRate;
+    public final int sampleRateLookupKey;
+    public final SeekTable seekTable;
+    public final long totalSamples;
+
+    /* JADX INFO: compiled from: MusicApp */
+    public static class SeekTable {
+        public final long[] pointOffsets;
+        public final long[] pointSampleNumbers;
+
+        public SeekTable(long[] jArr, long[] jArr2) {
+            this.pointSampleNumbers = jArr;
+            this.pointOffsets = jArr2;
+        }
+    }
+
+    public FlacStreamMetadata(byte[] bArr, int i10) {
+        ParsableBitArray parsableBitArray = new ParsableBitArray(bArr);
+        parsableBitArray.setPosition(i10 * 8);
+        this.minBlockSizeSamples = parsableBitArray.readBits(16);
+        this.maxBlockSizeSamples = parsableBitArray.readBits(16);
+        this.minFrameSize = parsableBitArray.readBits(24);
+        this.maxFrameSize = parsableBitArray.readBits(24);
+        int bits = parsableBitArray.readBits(20);
+        this.sampleRate = bits;
+        this.sampleRateLookupKey = getSampleRateLookupKey(bits);
+        this.channels = parsableBitArray.readBits(3) + 1;
+        int bits2 = parsableBitArray.readBits(5) + 1;
+        this.bitsPerSample = bits2;
+        this.bitsPerSampleLookupKey = getBitsPerSampleLookupKey(bits2);
+        this.totalSamples = parsableBitArray.readBitsToLong(36);
+        this.seekTable = null;
+        this.metadata = null;
+    }
+
+    private static Metadata buildMetadata(List<String> list, List<PictureFrame> list2) {
+        if (list.isEmpty() && list2.isEmpty()) {
+            return null;
+        }
+        ArrayList arrayList = new ArrayList();
+        for (int i10 = 0; i10 < list.size(); i10++) {
+            String str = list.get(i10);
+            String[] strArrSplitAtFirst = Util.splitAtFirst(str, SEPARATOR);
+            if (strArrSplitAtFirst.length != 2) {
+                C0993k.i("Failed to parse Vorbis comment: ", str, TAG);
+            } else {
+                arrayList.add(new VorbisComment(strArrSplitAtFirst[0], strArrSplitAtFirst[1]));
+            }
+        }
+        arrayList.addAll(list2);
+        if (arrayList.isEmpty()) {
+            return null;
+        }
+        return new Metadata(arrayList);
+    }
+
+    private static int getBitsPerSampleLookupKey(int i10) {
+        if (i10 == 8) {
+            return 1;
+        }
+        if (i10 == 12) {
+            return 2;
+        }
+        if (i10 == 16) {
+            return 4;
+        }
+        if (i10 != 20) {
+            return i10 != 24 ? -1 : 6;
+        }
+        return 5;
+    }
+
+    private static int getSampleRateLookupKey(int i10) {
+        switch (i10) {
+            case 8000:
+                return 4;
+            case 16000:
+                return 5;
+            case 22050:
+                return 6;
+            case 24000:
+                return 7;
+            case 32000:
+                return 8;
+            case AudioVariantThreshold.TRACK_SAMPLE_THRESHOLD_LOSSLESS /* 44100 */:
+                return 9;
+            case AudioVariantThreshold.TRACK_SAMPLE_THRESHOLD_HI_RES_LOSSLESS /* 48000 */:
+                return 10;
+            case 88200:
+                return 1;
+            case 96000:
+                return 11;
+            case 176400:
+                return 2;
+            case 192000:
+                return 3;
+            default:
+                return -1;
+        }
+    }
+
+    public FlacStreamMetadata copyWithPictureFrames(List<PictureFrame> list) {
+        return new FlacStreamMetadata(this.minBlockSizeSamples, this.maxBlockSizeSamples, this.minFrameSize, this.maxFrameSize, this.sampleRate, this.channels, this.bitsPerSample, this.totalSamples, this.seekTable, getMetadataCopyWithAppendedEntriesFrom(buildMetadata(Collections.EMPTY_LIST, list)));
+    }
+
+    public FlacStreamMetadata copyWithSeekTable(SeekTable seekTable) {
+        return new FlacStreamMetadata(this.minBlockSizeSamples, this.maxBlockSizeSamples, this.minFrameSize, this.maxFrameSize, this.sampleRate, this.channels, this.bitsPerSample, this.totalSamples, seekTable, this.metadata);
+    }
+
+    public FlacStreamMetadata copyWithVorbisComments(List<String> list) {
+        return new FlacStreamMetadata(this.minBlockSizeSamples, this.maxBlockSizeSamples, this.minFrameSize, this.maxFrameSize, this.sampleRate, this.channels, this.bitsPerSample, this.totalSamples, this.seekTable, getMetadataCopyWithAppendedEntriesFrom(buildMetadata(list, Collections.EMPTY_LIST)));
+    }
+
+    public long getApproxBytesPerFrame() {
+        long j10;
+        long j11;
+        int i10 = this.maxFrameSize;
+        if (i10 > 0) {
+            j10 = (((long) i10) + ((long) this.minFrameSize)) / 2;
+            j11 = 1;
+        } else {
+            int i11 = this.minBlockSizeSamples;
+            j10 = ((((i11 != this.maxBlockSizeSamples || i11 <= 0) ? 4096L : i11) * ((long) this.channels)) * ((long) this.bitsPerSample)) / 8;
+            j11 = 64;
+        }
+        return j10 + j11;
+    }
+
+    public int getBitRate() {
+        return this.bitsPerSample * this.sampleRate * this.channels;
+    }
+
+    public long getDurationUs() {
+        long j10 = this.totalSamples;
+        return j10 == 0 ? C.TIME_UNSET : (j10 * 1000000) / ((long) this.sampleRate);
+    }
+
+    public Format getFormat(byte[] bArr, Metadata metadata) {
+        bArr[4] = -128;
+        int i10 = this.maxFrameSize;
+        if (i10 <= 0) {
+            i10 = -1;
+        }
+        return Format.createAudioSampleFormat(null, MimeTypes.AUDIO_FLAC, null, getBitRate(), i10, this.channels, this.sampleRate, -1, 0, 0, Collections.singletonList(bArr), null, 0, null, getMetadataCopyWithAppendedEntriesFrom(metadata));
+    }
+
+    public int getMaxDecodedFrameSize() {
+        return (this.bitsPerSample / 8) * this.maxBlockSizeSamples * this.channels;
+    }
+
+    public Metadata getMetadataCopyWithAppendedEntriesFrom(Metadata metadata) {
+        Metadata metadata2 = this.metadata;
+        return metadata2 == null ? metadata : metadata2.copyWithAppendedEntriesFrom(metadata);
+    }
+
+    public long getSampleNumber(long j10) {
+        return Util.constrainValue((j10 * ((long) this.sampleRate)) / 1000000, 0L, this.totalSamples - 1);
+    }
+
+    public FlacStreamMetadata(int i10, int i11, int i12, int i13, int i14, int i15, int i16, long j10, ArrayList<String> arrayList, ArrayList<PictureFrame> arrayList2) {
+        this(i10, i11, i12, i13, i14, i15, i16, j10, (SeekTable) null, buildMetadata(arrayList, arrayList2));
+    }
+
+    private FlacStreamMetadata(int i10, int i11, int i12, int i13, int i14, int i15, int i16, long j10, SeekTable seekTable, Metadata metadata) {
+        this.minBlockSizeSamples = i10;
+        this.maxBlockSizeSamples = i11;
+        this.minFrameSize = i12;
+        this.maxFrameSize = i13;
+        this.sampleRate = i14;
+        this.sampleRateLookupKey = getSampleRateLookupKey(i14);
+        this.channels = i15;
+        this.bitsPerSample = i16;
+        this.bitsPerSampleLookupKey = getBitsPerSampleLookupKey(i16);
+        this.totalSamples = j10;
+        this.seekTable = seekTable;
+        this.metadata = metadata;
+    }
+}

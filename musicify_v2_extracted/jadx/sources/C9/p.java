@@ -1,0 +1,24 @@
+package C9;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@p150gi.e(c = "com.apple.android.music.mediaapi.utils.MergeUtilsKt", f = "MergeUtils.kt", l = {704}, m = "mergeLibraryAttributesForCurator")
+public final class p extends p150gi.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public /* synthetic */ Object f2038a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public int f2039b;
+
+    public p() {
+        throw null;
+    }
+
+    @Override // p150gi.a
+    public final Object invokeSuspend(Object obj) {
+        this.f2038a = obj;
+        this.f2039b |= Integer.MIN_VALUE;
+        return E.g(null, this);
+    }
+}

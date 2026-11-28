@@ -1,0 +1,6 @@
+package Te;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public abstract class e extends Ge.b {
+}

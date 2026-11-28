@@ -1,0 +1,133 @@
+package com.apple.android.music.mediaapi.models;
+
+import android.os.Bundle;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.BPM;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.Beats;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.Fades;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.Key;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.Loudness;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.LoudnessCurve;
+import com.apple.android.music.mediaapi.models.audioanalysis.attributes.MainBegEnding;
+import com.apple.android.music.mediaapi.models.internals.AiTrait;
+import com.apple.android.music.mediaapi.models.internals.AirTime;
+import com.apple.android.music.mediaapi.models.internals.Artwork;
+import com.apple.android.music.mediaapi.models.internals.Attributes;
+import com.apple.android.music.mediaapi.models.internals.Description;
+import com.apple.android.music.mediaapi.models.internals.Display;
+import com.apple.android.music.mediaapi.models.internals.EditorialNotes;
+import com.apple.android.music.mediaapi.models.internals.GenreLibraryAttributes;
+import com.apple.android.music.mediaapi.models.internals.LibraryAttributes;
+import com.apple.android.music.mediaapi.models.internals.Meta;
+import com.apple.android.music.mediaapi.models.internals.MovieClip;
+import com.apple.android.music.mediaapi.models.internals.PlayParams;
+import com.apple.android.music.mediaapi.models.internals.Reason;
+import com.apple.android.music.mediaapi.models.internals.Relationship;
+import com.apple.android.music.mediaapi.models.internals.StructuredAddress;
+import com.apple.android.music.mediaapi.models.internals.Title;
+import com.apple.android.music.model.CollectionItemView;
+import fk.k0;
+import java.util.Date;
+import java.util.List;
+import java.util.Map;
+import kotlin.Metadata;
+import kotlin.jvm.internal.C5263g;
+import kotlin.jvm.internal.l;
+import p044bk.c;
+import p044bk.h;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000v\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010$\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\t\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0002\b\b\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\b\u0007\u0018\u0000 ;2\u00020\u0001:\u0002<;B\u0007¢\u0006\u0004\b\u0002\u0010\u0003B\u0011\b\u0016\u0012\u0006\u0010\u0005\u001a\u00020\u0004¢\u0006\u0004\b\u0002\u0010\u0006B\u0011\b\u0016\u0012\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\u0002\u0010\tBµ\u0001\b\u0010\u0012\u0006\u0010\u000b\u001a\u00020\n\u0012\b\u0010\b\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\f\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\r\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\u000e\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\u0010\u001a\u0004\u0018\u00010\u000f\u0012\u0014\u0010\u0013\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0012\u0018\u00010\u0011\u0012\u0014\u0010\u0014\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0012\u0018\u00010\u0011\u0012\b\u0010\u0016\u001a\u0004\u0018\u00010\u0015\u0012\b\u0010\u0018\u001a\u0004\u0018\u00010\u0017\u0012\b\u0010\u001a\u001a\u0004\u0018\u00010\u0019\u0012\b\u0010\u001b\u001a\u0004\u0018\u00010\u0019\u0012\b\u0010\u001c\u001a\u0004\u0018\u00010\u0007\u0012\b\u0010\u001d\u001a\u0004\u0018\u00010\n\u0012\b\u0010\u001f\u001a\u0004\u0018\u00010\u001e¢\u0006\u0004\b\u0002\u0010 J\u0017\u0010!\u001a\u00020\u000f2\u0006\u0010\u0005\u001a\u00020\u0004H\u0002¢\u0006\u0004\b!\u0010\"J%\u0010#\u001a\u0010\u0012\u0004\u0012\u00020\u0007\u0012\u0004\u0012\u00020\u0012\u0018\u00010\u00112\u0006\u0010\u0005\u001a\u00020\u0004H\u0002¢\u0006\u0004\b#\u0010$J\u0017\u0010%\u001a\u00020\u00172\u0006\u0010\u0005\u001a\u00020\u0004H\u0002¢\u0006\u0004\b%\u0010&J'\u0010/\u001a\u00020,2\u0006\u0010'\u001a\u00020\u00002\u0006\u0010)\u001a\u00020(2\u0006\u0010+\u001a\u00020*H\u0001¢\u0006\u0004\b-\u0010.J\u0011\u00100\u001a\u0004\u0018\u00010\u0007H\u0016¢\u0006\u0004\b0\u00101J\u0011\u00102\u001a\u0004\u0018\u00010\u0007H\u0016¢\u0006\u0004\b2\u00101J\u000f\u00103\u001a\u00020\nH\u0016¢\u0006\u0004\b3\u00104J#\u00109\u001a\u0004\u0018\u0001082\b\u00106\u001a\u0004\u0018\u0001052\u0006\u00107\u001a\u00020\u0019H\u0016¢\u0006\u0004\b9\u0010:¨\u0006="}, d2 = {"Lcom/apple/android/music/mediaapi/models/Genre;", "Lcom/apple/android/music/mediaapi/models/MediaEntity;", "<init>", "()V", "Lcom/apple/android/music/model/Genre;", "genre", "(Lcom/apple/android/music/model/Genre;)V", "", "id", "(Ljava/lang/String;)V", "", "seen0", "type", "href", "next", "Lcom/apple/android/music/mediaapi/models/internals/Attributes;", "attributes", "", "Lcom/apple/android/music/mediaapi/models/internals/Relationship;", "relationships", "views", "Lcom/apple/android/music/mediaapi/models/internals/Meta;", "meta", "Lcom/apple/android/music/mediaapi/models/internals/LibraryAttributes;", "libraryAttributes", "", "continuousPlayback", "isFromLibrary", "searchPrefix", "associatedMonth", "Lfk/k0;", "serializationConstructorMarker", "(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/apple/android/music/mediaapi/models/internals/Attributes;Ljava/util/Map;Ljava/util/Map;Lcom/apple/android/music/mediaapi/models/internals/Meta;Lcom/apple/android/music/mediaapi/models/internals/LibraryAttributes;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/Integer;Lfk/k0;)V", "createAttributes", "(Lcom/apple/android/music/model/Genre;)Lcom/apple/android/music/mediaapi/models/internals/Attributes;", "createRelationships", "(Lcom/apple/android/music/model/Genre;)Ljava/util/Map;", "createLibraryAttributes", "(Lcom/apple/android/music/model/Genre;)Lcom/apple/android/music/mediaapi/models/internals/LibraryAttributes;", "self", "Lek/b;", "output", "Ldk/e;", "serialDesc", "", "write$Self$SV_MediaApi_release", "(Lcom/apple/android/music/mediaapi/models/Genre;Lek/b;Ldk/e;)V", "write$Self", "getSubtitle", "()Ljava/lang/String;", "getDescription", "getContentType", "()I", "Landroid/os/Bundle;", "extras", "shouldMapRelationship", "Lcom/apple/android/music/model/CollectionItemView;", "toCollectionItemView", "(Landroid/os/Bundle;Z)Lcom/apple/android/music/model/CollectionItemView;", "Companion", "$serializer", "SV_MediaApi_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+@h
+public final class Genre extends MediaEntity {
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+
+    /* JADX INFO: compiled from: MusicApp */
+    @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0013\u0010\u0006\u001a\b\u0012\u0004\u0012\u00020\u00050\u0004¢\u0006\u0004\b\u0006\u0010\u0007¨\u0006\b"}, d2 = {"Lcom/apple/android/music/mediaapi/models/Genre$Companion;", "", "<init>", "()V", "Lbk/c;", "Lcom/apple/android/music/mediaapi/models/Genre;", "serializer", "()Lbk/c;", "SV_MediaApi_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public final c<Genre> serializer() {
+            return Genre$$serializer.INSTANCE;
+        }
+
+        public /* synthetic */ Companion(C5263g c5263g) {
+            this();
+        }
+    }
+
+    public /* synthetic */ Genre(int i10, String str, String str2, String str3, String str4, Attributes attributes, Map map, Map map2, Meta meta, LibraryAttributes libraryAttributes, Boolean bool, Boolean bool2, String str5, Integer num, k0 k0Var) {
+        super(i10, str, str2, str3, str4, attributes, map, map2, meta, libraryAttributes, bool, bool2, str5, num, k0Var);
+    }
+
+    private final Attributes createAttributes(com.apple.android.music.model.Genre genre) {
+        Attributes attributes = new Attributes((String) null, (String) null, (Date) null, (String) null, (String[]) null, (String) null, (Artwork) null, (PlayParams) null, (Integer) null, (Boolean) null, (EditorialNotes) null, (String) null, (String) null, (Boolean) null, (Boolean) null, (String) null, (String) null, (String) null, (Description) null, (String) null, (String) null, (Integer) null, (Boolean) null, (Boolean) null, (Integer) null, (Boolean) null, (String) null, (String) null, (Boolean) null, (Boolean) null, (Boolean) null, (Boolean) null, (Boolean) null, (Boolean) null, (String) null, (Integer) null, (Boolean) null, (String) null, (String) null, (AirTime) null, (Boolean) null, (String) null, (String[]) null, (String) null, (Boolean) null, (Boolean) null, (Integer) null, (Long) null, (String) null, (Boolean) null, (Boolean) null, (String) null, (Integer) null, (String) null, (String) null, (List) null, (Map) null, (Float) null, (Integer) null, (Integer) null, (String) null, (String) null, (String) null, (Boolean) null, (Boolean) null, (Display) null, (Title) null, (Boolean) null, (Boolean) null, (String) null, (String[]) null, (String) null, (String) null, (Map) null, (Boolean) null, (Reason) null, (Title) null, (String) null, (Link) null, (Map) null, (Map) null, (String) null, (String) null, (Map) null, (Map) null, (String) null, (String) null, (Boolean) null, (String) null, (Boolean) null, (Boolean) null, (Boolean) null, (String) null, (Integer) null, (String[]) null, (Boolean) null, (Boolean) null, (Boolean) null, (String) null, (String) null, (Long) null, (Map) null, (Boolean) null, (Float) null, (Boolean) null, (Float) null, (String) null, (String) null, (Map) null, (String) null, (String) null, (String) null, (MainBegEnding) null, (MainBegEnding) null, (Loudness) null, (BPM) null, (MainBegEnding) null, (MainBegEnding) null, (MainBegEnding) null, (Beats) null, (Key) null, (LoudnessCurve) null, (Fades) null, (MovieClip[]) null, (Artwork) null, (String) null, (String) null, (Boolean) null, (String) null, (Boolean) null, (Artwork) null, (String) null, (String) null, (Boolean) null, (Link[]) null, (Boolean) null, (String) null, (String) null, (Artwork) null, (String) null, (String) null, (Boolean) null, (String) null, (String) null, (String) null, (String) null, (String[]) null, (Boolean) null, (Boolean) null, (Boolean) null, (String) null, (String[]) null, (String) null, (Integer) null, (Integer) null, (String) null, (Integer) null, (Integer) null, (String) null, (String) null, (String) null, (String) null, (Integer) null, (String) null, (String) null, (Artwork) null, (String) null, false, (Integer) null, (Integer) null, (Integer) null, (Integer) null, (Integer) null, (String) null, (String) null, (String) null, (Ticket[]) null, (DataProvider[]) null, (StructuredAddress) null, (GeoLocation) null, (String) null, (String) null, (String) null, (AiTrait[]) null, -1, -1, -1, -1, -1, 16777215, (C5263g) null);
+        attributes.setDescription(new Description(genre.getDescription(), null, 2, null));
+        attributes.setName(genre.getTitle());
+        return attributes;
+    }
+
+    private final LibraryAttributes createLibraryAttributes(com.apple.android.music.model.Genre genre) {
+        return new GenreLibraryAttributes(genre);
+    }
+
+    private final Map<String, Relationship> createRelationships(com.apple.android.music.model.Genre genre) {
+        return null;
+    }
+
+    @Override // com.apple.android.music.mediaapi.models.MediaEntity, com.apple.android.music.model.ContentTypeAware
+    public int getContentType() {
+        return 8;
+    }
+
+    @Override // com.apple.android.music.mediaapi.models.MediaEntity
+    public String getDescription() {
+        return null;
+    }
+
+    @Override // com.apple.android.music.mediaapi.models.MediaEntity
+    public String getSubtitle() {
+        EditorialNotes editorialNotes;
+        Attributes attributes = getAttributes();
+        if (attributes == null || (editorialNotes = attributes.getEditorialNotes()) == null) {
+            return null;
+        }
+        return editorialNotes.getShort();
+    }
+
+    @Override // com.apple.android.music.mediaapi.models.MediaEntity
+    public CollectionItemView toCollectionItemView(Bundle extras, boolean shouldMapRelationship) {
+        com.apple.android.music.model.Genre genre = new com.apple.android.music.model.Genre();
+        Long persistentId = getPersistentId();
+        genre.setPersistentId(persistentId != null ? persistentId.longValue() : 0L);
+        genre.setLabel(getTitle());
+        genre.setUrl(getUrl());
+        genre.setRecommendationId(extras != null ? extras.getString(MediaEntity.KEY_RECOMMENDATION_ID) : null);
+        return genre;
+    }
+
+    public Genre() {
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public Genre(com.apple.android.music.model.Genre genre) {
+        this();
+        l.g(genre, "genre");
+        setId(genre.getId());
+        setType(Type.GENRES.getType());
+        setAttributes(createAttributes(genre));
+        setLibraryAttributes(createLibraryAttributes(genre));
+        setRelationships(createRelationships(genre));
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public Genre(String id2) {
+        this();
+        l.g(id2, "id");
+        setId(id2);
+        setType(Type.GENRES.getType());
+    }
+}

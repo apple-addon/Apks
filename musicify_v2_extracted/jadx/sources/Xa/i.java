@@ -1,0 +1,58 @@
+package Xa;
+
+import java.util.List;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import p455w9.InterfaceC6589a;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@p150gi.e(c = "com.apple.android.music.social.SocialProfileActions$blockProfile$1", f = "SocialProfileActions.kt", l = {46}, m = "invokeSuspend")
+public final class i extends p150gi.i implements p308oi.p<InterfaceC6589a, Continuation<? super Object>, Object> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public int f26132a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public /* synthetic */ Object f26133b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ String f26134c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public i(String str, Continuation<? super i> continuation) {
+        super(2, continuation);
+        this.f26134c = str;
+    }
+
+    @Override // p150gi.a
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        i iVar = new i(this.f26134c, continuation);
+        iVar.f26133b = obj;
+        return iVar;
+    }
+
+    @Override // p308oi.p
+    public final Object invoke(InterfaceC6589a interfaceC6589a, Continuation<? super Object> continuation) {
+        return ((i) create(interfaceC6589a, continuation)).invokeSuspend(Unit.f62964a);
+    }
+
+    @Override // p150gi.a
+    public final Object invokeSuspend(Object obj) {
+        p129fi.a aVar = p129fi.a.COROUTINE_SUSPENDED;
+        int i10 = this.f26132a;
+        if (i10 != 0) {
+            if (i10 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            p020ai.r.b(obj);
+            return obj;
+        }
+        p020ai.r.b(obj);
+        InterfaceC6589a interfaceC6589a = (InterfaceC6589a) this.f26133b;
+        List listL = Bd.c.l(this.f26134c);
+        this.f26132a = 1;
+        Object objC = interfaceC6589a.C(listL, this);
+        return objC == aVar ? aVar : objC;
+    }
+}

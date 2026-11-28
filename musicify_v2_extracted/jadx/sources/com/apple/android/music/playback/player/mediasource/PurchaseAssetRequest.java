@@ -1,0 +1,143 @@
+package com.apple.android.music.playback.player.mediasource;
+
+import A6.m;
+import J3.B;
+import android.os.Looper;
+import com.apple.android.music.playback.configurations.PlaybackStoreConfiguration;
+import com.apple.android.music.playback.model.MediaAssetInfo;
+import com.apple.android.music.playback.model.MediaAssetNotFoundException;
+import com.apple.android.music.playback.model.NetworkConnectionDeniedException;
+import com.apple.android.music.playback.model.PlayerMediaItem;
+import com.apple.android.music.playback.model.UnhandledDialogException;
+import com.apple.android.music.playback.player.MediaPlayerContext;
+import java.io.IOException;
+import java.util.Arrays;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+final class PurchaseAssetRequest extends BaseAssetRequest {
+    private static final String BAG_KEY = "redownloadProduct";
+    private static final String TAG = "PurchaseAssetRequest";
+
+    public PurchaseAssetRequest(PlayerMediaItem playerMediaItem, MediaPlayerContext mediaPlayerContext, PlaybackLeaseManager playbackLeaseManager, AssetFlavorSelector assetFlavorSelector, Looper looper, AssetRequestCallback assetRequestCallback) {
+        super(playerMediaItem, mediaPlayerContext, playbackLeaseManager, assetFlavorSelector, looper, assetRequestCallback);
+    }
+
+    private MediaAssetInfo assetInfoFromCacheByOtherProtectionType(long j10, String[] strArr) {
+        MediaAssetInfo mediaAssetInfoAssetInfoFromCache = assetInfoFromCache(j10, strArr, 2);
+        if (mediaAssetInfoAssetInfoFromCache != null) {
+            String playbackStoreId = this.mediaItem.getPlaybackStoreId();
+            String title = this.mediaItem.getTitle();
+            StringBuilder sb2 = new StringBuilder("Using asset info from cache with MediaAssetProtectionType.PROTECTION_TYPE_PURCHASE_DP_INFO. id = ");
+            sb2.append(playbackStoreId);
+            sb2.append(", title = ");
+            sb2.append(title);
+            return mediaAssetInfoAssetInfoFromCache;
+        }
+        MediaAssetInfo mediaAssetInfoAssetInfoFromCache2 = assetInfoFromCache(j10, strArr, 6);
+        if (mediaAssetInfoAssetInfoFromCache2 == null) {
+            return null;
+        }
+        String playbackStoreId2 = this.mediaItem.getPlaybackStoreId();
+        String title2 = this.mediaItem.getTitle();
+        StringBuilder sb3 = new StringBuilder("Using asset info from cache with MediaAssetProtectionType.PROTECTION_TYPE_PURCHASE_SINF. id = ");
+        sb3.append(playbackStoreId2);
+        sb3.append(", title = ");
+        sb3.append(title2);
+        return mediaAssetInfoAssetInfoFromCache2;
+    }
+
+    private MediaAssetInfo assetInfoFromCacheByPastisProtectionType(long j10, String[] strArr) throws IOException {
+        MediaAssetInfo mediaAssetInfoAssetInfoFromCache = assetInfoFromCache(j10, strArr, 7);
+        if (mediaAssetInfoAssetInfoFromCache == null) {
+            String[] preferredFlavors = getPreferredFlavors();
+            if (preferredFlavors == null || preferredFlavors.length == 0) {
+                throw new IOException(new IllegalStateException("No asset flavors specified"));
+            }
+            return assetInfoFromCacheByOtherProtectionType(j10, preferredFlavors);
+        }
+        String playbackStoreId = this.mediaItem.getPlaybackStoreId();
+        String title = this.mediaItem.getTitle();
+        StringBuilder sb2 = new StringBuilder("Using asset info from cache with MediaAssetProtectionType.PROTECTION_TYPE_PASTIS_FMP4. id = ");
+        sb2.append(playbackStoreId);
+        sb2.append(", title = ");
+        sb2.append(title);
+        return mediaAssetInfoAssetInfoFromCache;
+    }
+
+    private MediaAssetInfo assetInfoFromNetwork(long j10, String str, String[] strArr, int i10) throws UnhandledDialogException {
+        try {
+            return assetInfoFromPurchasePlaybackRequest(j10, str, strArr);
+        } catch (RuntimeException e10) {
+            e10.getMessage();
+            Oc.c.h().a();
+            throw e10;
+        }
+    }
+
+    private MediaAssetInfo assetInfoFromPurchasePlaybackRequest(long j10, String str, String[] strArr) {
+        return PurchaseAssetUtils.INSTANCE.requestPlaybackAsset(j10, BAG_KEY, str, strArr, 1);
+    }
+
+    private MediaAssetInfo assetInfoFromWebPlaybackRequest(long j10, int i10) {
+        WebPlaybackRequest webPlaybackRequest = new WebPlaybackRequest(this.playerContext.getApplicationContext(), j10, B.b("clientType", "3"));
+        webPlaybackRequest.run();
+        return webPlaybackRequest.assetInfoForFlavor(j10, this.mediaItem.getSubscriptionStoreId(), i10);
+    }
+
+    @Override // com.apple.android.music.playback.player.mediasource.BaseAssetRequest
+    public MediaAssetInfo requestAsset() throws IOException {
+        long playbackStoreId = getPlaybackStoreId(this.mediaItem);
+        PlaybackStoreConfiguration playbackStoreConfiguration = this.playerContext.getPlaybackStoreConfiguration();
+        boolean z10 = this.playerContext.isHlsStreamingEnabled() && playbackStoreConfiguration.isHlsConfigurationValid() && this.mediaItem.getType() == 1;
+        String[] preferredFlavors = getPreferredFlavors();
+        if (preferredFlavors == null || preferredFlavors.length == 0) {
+            throw new IOException(new IllegalStateException("No asset flavors specified"));
+        }
+        String playbackStoreId2 = this.mediaItem.getPlaybackStoreId();
+        String title = this.mediaItem.getTitle();
+        int type = this.mediaItem.getType();
+        boolean zIsHlsStreamingEnabled = this.playerContext.isHlsStreamingEnabled();
+        boolean zIsHlsConfigurationValid = playbackStoreConfiguration.isHlsConfigurationValid();
+        String string = Arrays.toString(preferredFlavors);
+        StringBuilder sbB = m.b("requestAsset() playbackStoreId: ", playbackStoreId2, ", title: ", title, ", itemType:");
+        sbB.append(type);
+        sbB.append(", isHlsStreamingEnabled: ");
+        sbB.append(zIsHlsStreamingEnabled);
+        sbB.append(", isHlsConfigurationValid: ");
+        sbB.append(zIsHlsConfigurationValid);
+        sbB.append(", preferredFlavors: ");
+        sbB.append(string);
+        sbB.append(", endpointType: 1");
+        MediaAssetInfo mediaAssetInfoAssetInfoFromDownload = assetInfoFromDownload(this.mediaItem, 1, 1);
+        if (mediaAssetInfoAssetInfoFromDownload != null) {
+            requestLease(shouldWaitForLease(true, false));
+            m.b("Using asset info from download: id = ", this.mediaItem.getPlaybackStoreId(), ", title = ", this.mediaItem.getTitle(), ", assetInfo: ").append(mediaAssetInfoAssetInfoFromDownload);
+            throwIfAgeVerificationNeeded();
+            return mediaAssetInfoAssetInfoFromDownload;
+        }
+        MediaAssetInfo mediaAssetInfoAssetInfoFromCacheByPastisProtectionType = z10 ? assetInfoFromCacheByPastisProtectionType(playbackStoreId, preferredFlavors) : assetInfoFromCacheByOtherProtectionType(playbackStoreId, preferredFlavors);
+        if (mediaAssetInfoAssetInfoFromCacheByPastisProtectionType != null) {
+            requestLease(shouldWaitForLease(false, true));
+            m.b("Using asset info from cache: id = ", this.mediaItem.getPlaybackStoreId(), ", title = ", this.mediaItem.getTitle(), ", assetInfo: ").append(mediaAssetInfoAssetInfoFromCacheByPastisProtectionType);
+            throwIfAgeVerificationNeeded();
+            return mediaAssetInfoAssetInfoFromCacheByPastisProtectionType;
+        }
+        if (!this.playerContext.canMakeNetworkRequestWithCurrentConditions()) {
+            throw new NetworkConnectionDeniedException("Network is unreachable with current settings");
+        }
+        checkCaptivePortal();
+        String playbackEndpointParams = this.mediaItem.getPlaybackEndpointParams();
+        if (playbackEndpointParams == null || playbackEndpointParams.isEmpty()) {
+            throw new IOException(new IllegalArgumentException("Invalid request parameters specified"));
+        }
+        MediaAssetInfo mediaAssetInfoAssetInfoFromNetwork = assetInfoFromNetwork(playbackStoreId, playbackEndpointParams, preferredFlavors, 1);
+        if (mediaAssetInfoAssetInfoFromNetwork != null) {
+            requestLease(shouldWaitForLease(false, false));
+            return mediaAssetInfoAssetInfoFromNetwork;
+        }
+        MediaAssetNotFoundException mediaAssetNotFoundException = new MediaAssetNotFoundException(this.mediaItem);
+        p080dc.c.c(mediaAssetNotFoundException);
+        throw mediaAssetNotFoundException;
+    }
+}

@@ -1,0 +1,11 @@
+package com.google.android.exoplayer2.extractor;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public interface ExtractorOutput {
+    void endTracks();
+
+    void seekMap(SeekMap seekMap);
+
+    TrackOutput track(int i10, int i11);
+}

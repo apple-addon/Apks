@@ -1,0 +1,160 @@
+package com.apple.mediaservices.amskit.bindings.marketing;
+
+import Fj.k;
+import com.apple.android.music.library3.librarypin.q;
+import com.apple.mediaservices.amskit.bindings.MediaArtwork;
+import com.google.android.exoplayer2.text.ttml.TtmlNode;
+import kotlin.Metadata;
+import kotlin.Pair;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import org.bytedeco.javacpp.Pointer;
+import org.bytedeco.javacpp.annotation.ByRef;
+import org.bytedeco.javacpp.annotation.ByVal;
+import org.bytedeco.javacpp.annotation.MemberGetter;
+import org.bytedeco.javacpp.annotation.Name;
+import org.bytedeco.javacpp.annotation.Namespace;
+import org.bytedeco.javacpp.annotation.NoOffset;
+import org.bytedeco.javacpp.annotation.Platform;
+import org.bytedeco.javacpp.annotation.StdString;
+import p150gi.e;
+import p150gi.h;
+import p308oi.p;
+import p328pi.a;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@Platform(include = {"AMSKit/Core/Marketing/MarketingItem.hpp"})
+@Namespace("AMSCore::MarketingItem")
+@Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010(\n\u0002\b\u0002\b\u0001\u0018\u00002\u00020\u00012\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u00030\u0002:\u0001\rB\u0007¢\u0006\u0004\b\u0006\u0010\u0007J\t\u0010\b\u001a\u00020\tH\u0087 J\t\u0010\n\u001a\u00020\tH\u0087 J\u001b\u0010\u000b\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0004\u0012\u0004\u0012\u00020\u00050\u00030\fH\u0096\u0002¨\u0006\u000e"}, d2 = {"Lcom/apple/mediaservices/amskit/bindings/marketing/MediaArtworkMap;", "Lorg/bytedeco/javacpp/Pointer;", "", "Lkotlin/Pair;", "", "Lcom/apple/mediaservices/amskit/bindings/MediaArtwork;", "<init>", "()V", "begin", "Lcom/apple/mediaservices/amskit/bindings/marketing/MediaArtworkMap$Iterator;", TtmlNode.END, "iterator", "", "Iterator", "AMSKit_fullRelease"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public final class MediaArtworkMap extends Pointer implements Iterable<Pair<? extends String, ? extends MediaArtwork>>, a {
+
+    /* JADX INFO: compiled from: MusicApp */
+    @NoOffset
+    @Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\t\u0010\u0004\u001a\u00020\u0000H\u0087 J\u0013\u0010\u0005\u001a\u00020\u00062\b\b\u0001\u0010\u0007\u001a\u00020\u0000H\u0087 J\t\u0010\b\u001a\u00020\tH\u0087 J\t\u0010\n\u001a\u00020\u000bH\u0087 ¨\u0006\f"}, d2 = {"Lcom/apple/mediaservices/amskit/bindings/marketing/MediaArtworkMap$Iterator;", "Lorg/bytedeco/javacpp/Pointer;", "<init>", "()V", "increment", "equalTo", "", "it", "first", "", "second", "Lcom/apple/mediaservices/amskit/bindings/MediaArtwork;", "AMSKit_fullRelease"}, k = 1, mv = {2, 1, 0}, xi = 48)
+    @Name({"iterator"})
+    public static final class Iterator extends Pointer {
+        @Name({"operator =="})
+        public final native boolean equalTo(@ByRef Iterator it);
+
+        @ByVal
+        @MemberGetter
+        @Name({"operator*().first"})
+        @StdString
+        public final native String first();
+
+        @ByRef
+        @Name({"operator ++"})
+        public final native Iterator increment();
+
+        @ByVal
+        @MemberGetter
+        @Name({"operator*().second"})
+        public final native MediaArtwork second();
+    }
+
+    /* JADX INFO: renamed from: com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$iterator$1, reason: invalid class name */
+    /* JADX INFO: compiled from: MusicApp */
+    @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u0010\u0005\u001a\u00020\u0004*\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u00010\u0000H\n¢\u0006\u0004\b\u0005\u0010\u0006"}, d2 = {"LFj/k;", "Lkotlin/Pair;", "", "Lcom/apple/mediaservices/amskit/bindings/MediaArtwork;", "", "<anonymous>", "(LFj/k;)V"}, k = 3, mv = {2, 1, 0})
+    @e(c = "com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$iterator$1", f = "MediaArtworkMap.kt", l = {40}, m = "invokeSuspend")
+    public static final class AnonymousClass1 extends h implements p<k<? super Pair<? extends String, ? extends MediaArtwork>>, Continuation<? super Unit>, Object> {
+        final /* synthetic */ Iterator $end;
+        final /* synthetic */ Iterator $it;
+        private /* synthetic */ Object L$0;
+        int label;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public AnonymousClass1(Iterator iterator, Iterator iterator2, Continuation<? super AnonymousClass1> continuation) {
+            super(2, continuation);
+            this.$it = iterator;
+            this.$end = iterator2;
+        }
+
+        @Override // p150gi.a
+        public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+            AnonymousClass1 anonymousClass1 = new AnonymousClass1(this.$it, this.$end, continuation);
+            anonymousClass1.L$0 = obj;
+            return anonymousClass1;
+        }
+
+        @Override // p308oi.p
+        public /* bridge */ /* synthetic */ Object invoke(k<? super Pair<? extends String, ? extends MediaArtwork>> kVar, Continuation<? super Unit> continuation) {
+            return invoke2((k<? super Pair<String, ? extends MediaArtwork>>) kVar, continuation);
+        }
+
+        /* JADX WARN: Code duplicated, block: B:11:0x002b  */
+        /* JADX WARN: Code duplicated, block: B:13:0x0046 A[RETURN] */
+        /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:12:0x0044 -> B:14:0x0047). Please report as a decompilation issue!!! */
+        /*  JADX ERROR: JadxOverflowException in pass: RegionMakerVisitor
+            jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
+            	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+            	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+            	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+            */
+        @Override // p150gi.a
+        public final java.lang.Object invokeSuspend(java.lang.Object r6) {
+            /*
+                r5 = this;
+                fi.a r0 = p129fi.a.COROUTINE_SUSPENDED
+                int r1 = r5.label
+                r2 = 1
+                if (r1 == 0) goto L19
+                if (r1 != r2) goto L11
+                java.lang.Object r1 = r5.L$0
+                Fj.k r1 = (Fj.k) r1
+                p020ai.r.b(r6)
+                goto L47
+            L11:
+                java.lang.IllegalStateException r5 = new java.lang.IllegalStateException
+                java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
+                r5.<init>(r6)
+                throw r5
+            L19:
+                p020ai.r.b(r6)
+                java.lang.Object r6 = r5.L$0
+                Fj.k r6 = (Fj.k) r6
+                r1 = r6
+            L21:
+                com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$Iterator r6 = r5.$it
+                com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$Iterator r3 = r5.$end
+                boolean r6 = r6.equalTo(r3)
+                if (r6 != 0) goto L4d
+                kotlin.Pair r6 = new kotlin.Pair
+                com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$Iterator r3 = r5.$it
+                java.lang.String r3 = r3.first()
+                com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$Iterator r4 = r5.$it
+                com.apple.mediaservices.amskit.bindings.MediaArtwork r4 = r4.second()
+                r6.<init>(r3, r4)
+                r5.L$0 = r1
+                r5.label = r2
+                fi.a r6 = r1.a(r6, r5)
+                if (r6 != r0) goto L47
+                return r0
+            L47:
+                com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap$Iterator r6 = r5.$it
+                r6.increment()
+                goto L21
+            L4d:
+                kotlin.Unit r5 = kotlin.Unit.f62964a
+                return r5
+            */
+            throw new UnsupportedOperationException("Method not decompiled: com.apple.mediaservices.amskit.bindings.marketing.MediaArtworkMap.AnonymousClass1.invokeSuspend(java.lang.Object):java.lang.Object");
+        }
+
+        /* JADX INFO: renamed from: invoke, reason: avoid collision after fix types in other method */
+        public final Object invoke2(k<? super Pair<String, ? extends MediaArtwork>> kVar, Continuation<? super Unit> continuation) {
+            return ((AnonymousClass1) create(kVar, continuation)).invokeSuspend(Unit.f62964a);
+        }
+    }
+
+    @ByVal
+    public final native Iterator begin();
+
+    @ByVal
+    public final native Iterator end();
+
+    @Override // java.lang.Iterable
+    public java.util.Iterator<Pair<? extends String, ? extends MediaArtwork>> iterator() {
+        return q.l(new AnonymousClass1(begin(), end(), null));
+    }
+}

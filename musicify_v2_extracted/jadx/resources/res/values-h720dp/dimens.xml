@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_alert_dialog_button_bar_height">54dp</dimen>
+    <dimen name="player_play_button_height">66dp</dimen>
+    <dimen name="player_play_button_width">66dp</dimen>
+    <dimen name="player_skip_button_height">61dp</dimen>
+    <dimen name="player_skip_button_width">68dp</dimen>
+</resources>

@@ -1,0 +1,9 @@
+package T0;
+
+import p291o1.InterfaceC5569j;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public interface z extends InterfaceC5569j {
+    void x1(v vVar);
+}

@@ -1,0 +1,14 @@
+package p020ai;
+
+import java.lang.annotation.Documented;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+@Target({})
+@Documented
+@Retention(RetentionPolicy.CLASS)
+public @interface p {
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/room_large_list_d2_station_param_basic_types_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include layout="@layout/large_list_d2_station_param_basic_types"/>
+</FrameLayout>

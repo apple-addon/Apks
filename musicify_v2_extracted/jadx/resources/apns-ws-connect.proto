@@ -1,0 +1,105 @@
+syntax = "proto3";
+package apns.websocket;
+
+// Once the browser has the push token, it will connect to APNs using the different urls
+// Prod: wss://websocket.push.apple.com:443/v2/<hex encoded protobuf>
+// Sandbox: wss://websocket.sandbox.push.apple.com:443/v2/<hex encoded protobuf>
+
+// Protobuf messages that would be used while establishing connection for user
+message WebClientConnectionMessage {
+  message ConnectionMessageV1{
+    // required
+    // Public key used to verify signature
+    // Private/Public key generated using P256 algorithm
+    // Encoding: X963 (04 || X || Y)
+    bytes public_key = 1;
+
+    // required
+    // Time based nonce, client timestamp in milliseconds
+    // length= 17, version(1) + timestamp in Millis(8) + noise(8)
+    // Would be used to reduce the possibility of replay attack
+    // Current valid version: 0
+    bytes nonce = 2;
+
+    // required
+    // Signature over nonce using private key
+    // Signature Format: Version(1) || Signature Type(2) || Signature
+    // Current valid version: 1
+    // Current valid signature type: 3
+    // Signature is expected in DER format
+    bytes signature = 3;
+
+    message ConnectWithPushToken {
+      // required
+      // Base64 encoded string
+      string push_token = 1;
+    }
+
+    message NewConnectionRequest {
+      // required
+      // This determines the allocated push token expiry
+      // If the expiration duration is more than 7 days, the new push token would have expiration of 7 days
+      uint32 token_expiration_seconds = 1;
+    }
+
+    // required
+    oneof RequestType {
+      // optional
+      // Establish connection with web courier based on the push token specified in the request
+      ConnectWithPushToken connect_with_push_token = 4;
+
+      // optional
+      // Establish a new connection with the web courier
+      // A new push token would be generated and would be included in the Connection Response Message
+      NewConnectionRequest new_connection_request = 5;
+    }
+  }
+
+  // protobuf encapsulating different accepted connection messages
+  oneof message {
+    ConnectionMessageV1 connection_message_v1 = 1;
+  }
+}
+
+// Sent from server -> client in response to connection attempt
+message WebConnectionResponseMessage {
+  // Status for the connection
+  enum Status {
+    // OK represents that the connection was successfully established
+    OK = 0;
+
+    // All other statuses represent failure
+
+    // Requests is not well formed, i.e all required fields are not present
+    BAD_REQUEST = 1;
+
+    // Time based nonce included in ClientConnectionMessage is invalid,
+    // Client should use server_timestamp_seconds as reference for next nonce and sign it when sending new request
+    INVALID_NONCE = 2;
+
+    // Authentication failed for connection request
+    AUTH_FAILED = 3;
+
+    // Connection request was rate limited
+    RATE_LIMITED = 4;
+
+    // Internal error status
+    INTERNAL_ERROR = 5;
+
+    // Expired push token. Client should send new request without a push token to receive a new push token
+    EXPIRED_PUSH_TOKEN = 6;
+  }
+
+  // Optional
+  // Present when status = OK, Empty when status != OK
+  // PushToken in base64 encoding
+  string push_token = 1;
+
+  // Required
+  // Status for the connection request
+  Status status = 2;
+
+  // Required
+  // Server timestamp in seconds the client should use as nonce on invalid nonce status
+  uint64 server_timestamp_seconds = 3;
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:title="@string/settings_crossfade_automatic_preference_title"
+        android:key="@string/KEY_CROSSFADE_AUTOMATIC_PREFERENCE"
+        android:summary="@string/settings_crossfade_automatic_preference_summary"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="true"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:title="@string/settings_crossfade_manual_preference_title"
+        android:key="@string/KEY_ENABLE_CROSSFADE"
+        android:summary="@string/settings_crossfade_manual_preference_summary"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <com.apple.android.music.settings.view.CustomSeekBarPreference
+        android:layout="@layout/preference_widget_vertical_aligned"
+        android:max="12"
+        android:key="@string/KEY_CROSSFADE_DURATION"
+        android:widgetLayout="@layout/preference_slider"
+        android:singleLineTitle="false"
+        app:iconSpaceReserved="false"
+        app:isPreferenceVisible="false"
+        app:min="1"
+        app:seekBarIncrement="1"
+        app:selectable="false"
+        app:showSeekBarValue="true"
+        app:updatesContinuously="true"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:title="@string/settings_crossfade_off_preference_title"
+        android:key="@string/KEY_CROSSFADE_OFF_PREFERENCE"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+</PreferenceScreen>

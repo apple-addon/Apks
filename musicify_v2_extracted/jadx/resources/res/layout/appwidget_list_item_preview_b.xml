@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="top|center_horizontal"
+    android:orientation="vertical"
+    android:visibility="invisible"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.apple.android.music.common.CustomImageView
+        android:id="@+id/appwidget_list_item_imageview"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"
+        android:importantForAccessibility="no"
+        android:elevation="2dp"/>
+    <TextView
+        android:ellipsize="end"
+        android:gravity="top|center_horizontal"
+        android:id="@+id/appwidget_item_title"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:maxLines="2"
+        style="@style/AppWidgetCaption1MediumTight"/>
+</LinearLayout>

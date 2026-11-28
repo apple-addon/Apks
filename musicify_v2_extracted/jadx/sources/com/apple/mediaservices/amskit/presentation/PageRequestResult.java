@@ -1,0 +1,25 @@
+package com.apple.mediaservices.amskit.presentation;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0006\u0018\u00002\u00020\u0001B\u0011\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003¢\u0006\u0004\b\u0004\u0010\u0005B\t\b\u0016¢\u0006\u0004\b\u0004\u0010\u0006R\u0014\u0010\u0002\u001a\u00020\u0003X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\b¨\u0006\t"}, d2 = {"Lcom/apple/mediaservices/amskit/presentation/PageRequestResult;", "", "internal", "Lcom/apple/mediaservices/amskit/bindings/PageRequestResult;", "<init>", "(Lcom/apple/mediaservices/amskit/bindings/PageRequestResult;)V", "()V", "getInternal$AMSKit_fullRelease", "()Lcom/apple/mediaservices/amskit/bindings/PageRequestResult;", "AMSKit_fullRelease"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public final class PageRequestResult {
+    private final com.apple.mediaservices.amskit.bindings.PageRequestResult internal;
+
+    public PageRequestResult(com.apple.mediaservices.amskit.bindings.PageRequestResult internal) {
+        l.g(internal, "internal");
+        this.internal = internal;
+    }
+
+    /* JADX INFO: renamed from: getInternal$AMSKit_fullRelease, reason: from getter */
+    public final com.apple.mediaservices.amskit.bindings.PageRequestResult getInternal() {
+        return this.internal;
+    }
+
+    public PageRequestResult() {
+        this(new com.apple.mediaservices.amskit.bindings.PageRequestResult());
+    }
+}

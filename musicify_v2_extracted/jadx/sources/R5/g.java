@@ -1,0 +1,38 @@
+package R5;
+
+import M5.s;
+import U5.z;
+import kotlin.jvm.internal.l;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public final class g extends c<Q5.f> {
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final int f16939b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public g(S5.i<Q5.f> tracker) {
+        super(tracker);
+        l.g(tracker, "tracker");
+        this.f16939b = 7;
+    }
+
+    @Override // R5.f
+    public final boolean a(z workSpec) {
+        l.g(workSpec, "workSpec");
+        return workSpec.f22178j.f12255a == s.CONNECTED;
+    }
+
+    @Override // R5.c
+    public final int c() {
+        return this.f16939b;
+    }
+
+    @Override // R5.c
+    public final boolean d(Q5.f fVar) {
+        Q5.f value = fVar;
+        l.g(value, "value");
+        return (!value.f15675e && value.f15671a && value.f15672b) ? false : true;
+    }
+}

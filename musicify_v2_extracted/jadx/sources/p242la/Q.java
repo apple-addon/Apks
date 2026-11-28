@@ -1,0 +1,36 @@
+package p242la;
+
+import E1.M;
+import O0.i;
+import S.C2062f1;
+import U.InterfaceC2404d;
+import kotlin.Unit;
+import kotlin.jvm.internal.l;
+import p308oi.q;
+import p506z0.InterfaceC6988n;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public final class Q implements q<InterfaceC2404d, InterfaceC6988n, Integer, Unit> {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ float f63713a;
+
+    public Q(float f10) {
+        this.f63713a = f10;
+    }
+
+    @Override // p308oi.q
+    public final Unit invoke(InterfaceC2404d interfaceC2404d, InterfaceC6988n interfaceC6988n, Integer num) {
+        InterfaceC2404d item = interfaceC2404d;
+        InterfaceC6988n interfaceC6988n2 = interfaceC6988n;
+        int iIntValue = num.intValue();
+        l.g(item, "$this$item");
+        if ((iIntValue & 17) == 16 && interfaceC6988n2.j()) {
+            interfaceC6988n2.I();
+        } else {
+            M.c(C2062f1.f(i.a.f14365a, this.f63713a), interfaceC6988n2);
+        }
+        return Unit.f62964a;
+    }
+}

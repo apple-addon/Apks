@@ -1,0 +1,10 @@
+package p005a3;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public final class p implements o {
+    @Override // p005a3.o
+    public final boolean b() {
+        return false;
+    }
+}

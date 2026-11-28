@@ -1,0 +1,52 @@
+package com.google.android.gms.internal.cast;
+
+/* JADX INFO: renamed from: com.google.android.gms.internal.cast.o3, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class C4468o3 extends K6 implements j7 {
+    private static final C4468o3 zzf;
+    private int zzb;
+    private int zzd;
+    private int zze;
+
+    static {
+        C4468o3 c4468o3 = new C4468o3();
+        zzf = c4468o3;
+        K6.j(C4468o3.class, c4468o3);
+    }
+
+    public static C4460n3 p() {
+        return (C4460n3) zzf.f();
+    }
+
+    @Override // com.google.android.gms.internal.cast.K6
+    public final Object l(int i10, K6 k10) {
+        int i11 = i10 - 1;
+        if (i11 == 0) {
+            return (byte) 1;
+        }
+        if (i11 == 2) {
+            return new q7(zzf, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001᠌\u0000\u0002င\u0001", new Object[]{"zzb", "zzd", A2.f52866a, "zze"});
+        }
+        if (i11 == 3) {
+            return new C4468o3();
+        }
+        if (i11 == 4) {
+            return new C4460n3(zzf);
+        }
+        if (i11 == 5) {
+            return zzf;
+        }
+        throw null;
+    }
+
+    public final /* synthetic */ void q(int i10) {
+        this.zzb |= 2;
+        this.zze = i10;
+    }
+
+    public final /* synthetic */ void r(int i10) {
+        this.zzd = i10 - 1;
+        this.zzb |= 1;
+    }
+}

@@ -1,0 +1,36 @@
+package com.google.android.gms.internal.cast;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public final class I4 extends K6 implements j7 {
+    private static final I4 zze;
+    private int zzb;
+    private int zzd;
+
+    static {
+        I4 i10 = new I4();
+        zze = i10;
+        K6.j(I4.class, i10);
+    }
+
+    @Override // com.google.android.gms.internal.cast.K6
+    public final Object l(int i10, K6 k10) {
+        int i11 = i10 - 1;
+        if (i11 == 0) {
+            return (byte) 1;
+        }
+        if (i11 == 2) {
+            return new q7(zze, "\u0001\u0001\u0000\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0001᠌\u0000", new Object[]{"zzb", "zzd", C4514u2.f53327b});
+        }
+        if (i11 == 3) {
+            return new I4();
+        }
+        if (i11 == 4) {
+            return new H4(zze);
+        }
+        if (i11 == 5) {
+            return zze;
+        }
+        throw null;
+    }
+}

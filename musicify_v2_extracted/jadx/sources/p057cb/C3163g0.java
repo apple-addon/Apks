@@ -1,0 +1,39 @@
+package p057cb;
+
+import com.apple.android.music.R;
+import com.apple.android.music.common.views.MenuItemC3531b0;
+import com.apple.android.music.lyrics.StaticLyricsFragment;
+import kotlin.Unit;
+import p308oi.a;
+import p506z0.InterfaceC7000t0;
+
+/* JADX INFO: renamed from: cb.g0, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+public final /* synthetic */ class C3163g0 implements a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ int f36997a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ InterfaceC7000t0 f36998b;
+
+    public /* synthetic */ C3163g0(InterfaceC7000t0 interfaceC7000t0, int i10) {
+        this.f36997a = i10;
+        this.f36998b = interfaceC7000t0;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p308oi.a
+    public final Object invoke() {
+        switch (this.f36997a) {
+            case 0:
+                this.f36998b.setValue(Boolean.FALSE);
+                break;
+            default:
+                ((StaticLyricsFragment) this.f36998b.getValue()).onOptionsItemSelected(new MenuItemC3531b0(R.id.translations_menu_item));
+                break;
+        }
+        return Unit.f62964a;
+    }
+}

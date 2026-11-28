@@ -1,0 +1,54 @@
+package androidx.car.app.media;
+
+import android.annotation.SuppressLint;
+import android.os.RemoteException;
+import java.util.Objects;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public class CarAudioCallbackDelegate {
+    private final ICarAudioCallback mCallback;
+
+    private CarAudioCallbackDelegate(a aVar) {
+        this.mCallback = new CarAudioCallbackStub(aVar);
+    }
+
+    @SuppressLint({"ExecutorRegistration"})
+    public static CarAudioCallbackDelegate create(a aVar) {
+        return new CarAudioCallbackDelegate(aVar);
+    }
+
+    public void onStopRecording() {
+        try {
+            ICarAudioCallback iCarAudioCallback = this.mCallback;
+            Objects.requireNonNull(iCarAudioCallback);
+            iCarAudioCallback.onStopRecording();
+        } catch (RemoteException e10) {
+            throw new RuntimeException(e10);
+        }
+    }
+
+    /* JADX INFO: compiled from: MusicApp */
+    public static class CarAudioCallbackStub extends ICarAudioCallback.Stub {
+        private final a mCarAudioCallback;
+
+        public CarAudioCallbackStub(a aVar) {
+            this.mCarAudioCallback = aVar;
+        }
+
+        @Override // androidx.car.app.media.ICarAudioCallback
+        public void onStopRecording() {
+            a aVar = this.mCarAudioCallback;
+            Objects.requireNonNull(aVar);
+            aVar.onStopRecording();
+        }
+
+        public CarAudioCallbackStub() {
+            this.mCarAudioCallback = null;
+        }
+    }
+
+    private CarAudioCallbackDelegate() {
+        this.mCallback = null;
+    }
+}

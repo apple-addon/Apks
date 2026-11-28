@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/errorView"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true">
+    <com.apple.android.music.common.views.CustomTextView
+        android:textSize="12sp"
+        android:textColor="#656565"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/errorview_library"
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/DefaultFont"/>
+    <com.apple.android.music.common.views.Loader
+        android:gravity="center"
+        android:id="@+id/fuse_progress_indicator"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="30dp"/>
+</LinearLayout>

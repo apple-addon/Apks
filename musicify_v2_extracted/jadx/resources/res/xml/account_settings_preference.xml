@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" android:key="settings_screen">
+    <com.apple.android.music.settings.view.ProfilePreference
+        android:layout="@layout/profile_preference"
+        android:selectable="true"
+        android:key="@string/KEY_USER_PROFILE"/>
+    <PreferenceScreen android:layout="@layout/divider_line"/>
+    <PreferenceCategory
+        android:layout="@layout/preference_category_custom"
+        android:key="@string/KEY_AS_CATEGORY_SOCIAL">
+        <PreferenceScreen
+            android:title="@string/account_settings_social_onboarding"
+            android:key="@string/KEY_AS_SOCIAL_ONBOARDING"
+            android:summary="@string/account_settings_social_onboarding_summary"/>
+        <PreferenceScreen android:layout="@layout/divider_line"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout="@layout/preference_category_custom"
+        android:title="@string/account_settings_category_subscription"
+        android:key="@string/KEY_AS_CATEGORY_SUBSCRIPTION">
+        <PreferenceScreen
+            android:title="@string/account_settings_subscription_active_individual_upgrade"
+            android:key="@string/KEY_AS_SUBSCRIPTION_OFFER"
+            android:summary=""/>
+        <PreferenceScreen
+            android:title="@string/account_settings_subscription_manage"
+            android:key="@string/KEY_AS_SUBSCRIPTION_MANAGE"/>
+        <PreferenceScreen
+            android:title="@string/account_settings_subscription_active_family_setup"
+            android:key="@string/KEY_AS_SUBSCRIPTION_FAMILY"/>
+        <PreferenceScreen
+            android:title="@string/account_payment_information"
+            android:key="@string/KEY_AS_SUBSCRIPTION_PAYMENT"/>
+        <PreferenceScreen
+            android:title="@string/account_country_region"
+            android:key="@string/KEY_AS_SUBSCRIPTION_COUNTRY"/>
+        <PreferenceScreen
+            android:title="@string/account_settings_subscription_redeem_code"
+            android:key="@string/KEY_AS_SUBSCRIPTION_REDEEM"/>
+        <PreferenceScreen
+            android:title="@string/account_payment_history"
+            android:key="@string/KEY_AS_PAYMENT_HISTORY"/>
+        <PreferenceScreen android:layout="@layout/divider_line"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout="@layout/preference_category_summary"
+        android:title="@string/account_settings_category_notifications"
+        android:key="@string/KEY_AS_CATEGORY_NOTIFICATIONS"
+        android:summary="@string/account_settings_category_notifications_summary">
+        <Preference
+            android:title="@string/account_settings_notifications_manage"
+            android:key="@string/KEY_AS_NOTIFICATIONS_MANAGE"/>
+        <PreferenceScreen android:layout="@layout/divider_line"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout="@layout/preference_category_custom"
+        android:title="@string/account_settings_social_find_friends"
+        android:key="@string/KEY_AS_CATEGORY_FRIENDS">
+        <CheckBoxPreference
+            android:title="@string/account_settings_social_find_friends_contacts_title"
+            android:key="@string/KEY_AS_FRIENDS_CONTACTS"
+            android:summary="@string/account_settings_social_find_friends_contacts_summary"
+            android:widgetLayout="@layout/switch_preference_layout"
+            android:defaultValue="false"/>
+        <CheckBoxPreference
+            android:title="@string/account_settings_social_find_friends_allow_find_title"
+            android:key="@string/KEY_AS_FRIENDS_ALLOW"
+            android:summary="@string/account_settings_social_find_friends_allow_find_summary"
+            android:widgetLayout="@layout/switch_preference_layout"
+            android:defaultValue="false"/>
+        <PreferenceScreen android:layout="@layout/divider_line"/>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:layout="@layout/preference_category_custom"
+        android:key="@string/KEY_AS_CATEGORY_OTHERS">
+        <PreferenceScreen
+            android:title="@string/account_settings_sdk_apps_title"
+            android:key="@string/KEY_AS_SDK_APPS"/>
+        <PreferenceScreen
+            android:title="@string/account_sign_out"
+            android:key="@string/KEY_AS_SIGN_OUT"/>
+    </PreferenceCategory>
+</PreferenceScreen>

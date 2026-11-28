@@ -1,0 +1,23 @@
+package com.airbnb.epoxy;
+
+import android.os.Handler;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class AsyncEpoxyController extends r {
+    public AsyncEpoxyController() {
+        this(true);
+    }
+
+    private static Handler getHandler(boolean z10) {
+        return z10 ? C3240q.a() : C3240q.f37519a;
+    }
+
+    public AsyncEpoxyController(boolean z10) {
+        this(z10, z10);
+    }
+
+    public AsyncEpoxyController(boolean z10, boolean z11) {
+        super(getHandler(z10), getHandler(z11));
+    }
+}

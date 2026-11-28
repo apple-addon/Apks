@@ -1,0 +1,97 @@
+package com.apple.android.music;
+
+import androidx.databinding.ViewDataBinding;
+import com.airbnb.epoxy.AbstractC3235l;
+import com.airbnb.epoxy.AbstractC3243u;
+import com.airbnb.epoxy.AbstractC3245w;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public final class J1 extends AbstractC3235l implements com.airbnb.epoxy.N<AbstractC3235l.a> {
+    @Override // com.airbnb.epoxy.AbstractC3235l, com.airbnb.epoxy.D, com.airbnb.epoxy.AbstractC3245w
+    public final void A(Object obj) {
+        super.A((AbstractC3235l.a) obj);
+    }
+
+    @Override // com.airbnb.epoxy.D
+    /* JADX INFO: renamed from: G */
+    public final /* bridge */ /* synthetic */ void w(float f10, float f11, int i10, int i11, AbstractC3243u abstractC3243u) {
+    }
+
+    @Override // com.airbnb.epoxy.D
+    /* JADX INFO: renamed from: H */
+    public final /* bridge */ /* synthetic */ void x(int i10, AbstractC3243u abstractC3243u) {
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3235l, com.airbnb.epoxy.D
+    /* JADX INFO: renamed from: I */
+    public final void A(AbstractC3243u abstractC3243u) {
+        super.A((AbstractC3235l.a) abstractC3243u);
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3235l
+    public final void L(AbstractC3245w abstractC3245w, ViewDataBinding viewDataBinding) {
+        boolean z10 = abstractC3245w instanceof J1;
+    }
+
+    @Override // com.airbnb.epoxy.N
+    public final void b(int i10, Object obj) {
+        B(i10, "The model was changed during the bind call.");
+    }
+
+    @Override // com.airbnb.epoxy.N
+    public final void c(int i10, Object obj) {
+        B(i10, "The model was changed between being added to the controller and being bound.");
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final void d(com.airbnb.epoxy.r rVar) {
+        rVar.addInternal(this);
+        e(rVar);
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof J1) || !super.equals(obj)) {
+            return false;
+        }
+        ((J1) obj).getClass();
+        return true;
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final int hashCode() {
+        return super.hashCode() * 923521;
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final int l() {
+        return R.layout.view_divider;
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final AbstractC3245w o(long j10) {
+        super.o(j10);
+        return this;
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3245w
+    public final String toString() {
+        return "ViewDividerBindingModel_{}" + super.toString();
+    }
+
+    @Override // com.airbnb.epoxy.D, com.airbnb.epoxy.AbstractC3245w
+    public final /* bridge */ /* synthetic */ void w(float f10, float f11, int i10, int i11, Object obj) {
+    }
+
+    @Override // com.airbnb.epoxy.D, com.airbnb.epoxy.AbstractC3245w
+    public final /* bridge */ /* synthetic */ void x(int i10, Object obj) {
+    }
+
+    @Override // com.airbnb.epoxy.AbstractC3235l
+    public final void K(ViewDataBinding viewDataBinding) {
+    }
+}

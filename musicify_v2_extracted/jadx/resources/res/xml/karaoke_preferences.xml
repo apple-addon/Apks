@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBoxPreference
+        android:title="@string/settings_karaoke_always_on_title"
+        android:key="@string/KEY_KARAOKE_LYRICS_ALWAYS_ON_PREFERENCE"
+        android:summary="@string/settings_karoake_always_on_summary"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="true"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:title="@string/settings_karaoke_only_when_va_on_title"
+        android:key="@string/KEY_KARAOKE_LYRICS_ONLY_WHEN_VA_ON_PREFERENCE"
+        android:summary="@string/settings_karaoke_only_when_va_on_summary"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:title="@string/settings_karaoke_off_title"
+        android:key="@string/KEY_KARAOKE_LYRICS_OFF_PREFERENCE"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+</PreferenceScreen>

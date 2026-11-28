@@ -1,0 +1,51 @@
+package p455w9;
+
+import p150gi.c;
+import p150gi.e;
+
+/* JADX INFO: renamed from: w9.l1, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@e(c = "com.apple.android.music.mediaapi.network.MediaApiImpl", f = "MediaApiImpl.kt", l = {864, 1592, 1593, 1609, 1618, 1644, 1652}, m = "getSocialProfile")
+public final class C6624l1 extends c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public Object f81513a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public Object f81514b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public Object f81515c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public Object f81516d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public Exception f81517e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public int f81518f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public /* synthetic */ Object f81519g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final /* synthetic */ Q f81520h;
+
+    /* JADX INFO: renamed from: j, reason: collision with root package name */
+    public int f81521j;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C6624l1(Q q2, c cVar) {
+        super(cVar);
+        this.f81520h = q2;
+    }
+
+    @Override // p150gi.a
+    public final Object invokeSuspend(Object obj) {
+        this.f81519g = obj;
+        this.f81521j |= Integer.MIN_VALUE;
+        return this.f81520h.u(null, null, this);
+    }
+}

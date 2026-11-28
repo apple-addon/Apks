@@ -1,0 +1,387 @@
+package com.apple.android.music.mediaapi.models.internals;
+
+import ek.b;
+import ek.d;
+import fk.C;
+import fk.C4958b0;
+import fk.C4960c0;
+import fk.J;
+import fk.S;
+import fk.k0;
+import fk.o0;
+import kotlin.Metadata;
+import kotlin.jvm.internal.l;
+import p020ai.InterfaceC2824d;
+import p044bk.c;
+import p044bk.k;
+import p066ck.a;
+import p088dk.e;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000:\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0011\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\bÇ\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0003\u0010\u0004J\u001d\u0010\t\u001a\u00020\b2\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u0002¢\u0006\u0004\b\t\u0010\nJ\u0015\u0010\r\u001a\u00020\u00022\u0006\u0010\f\u001a\u00020\u000b¢\u0006\u0004\b\r\u0010\u000eJ\u0017\u0010\u0011\u001a\f\u0012\b\u0012\u0006\u0012\u0002\b\u00030\u00100\u000f¢\u0006\u0004\b\u0011\u0010\u0012R\u0017\u0010\u0014\u001a\u00020\u00138\u0006¢\u0006\f\n\u0004\b\u0014\u0010\u0015\u001a\u0004\b\u0016\u0010\u0017¨\u0006\u0018"}, d2 = {"com/apple/android/music/mediaapi/models/internals/Metrics.$serializer", "Lfk/C;", "Lcom/apple/android/music/mediaapi/models/internals/Metrics;", "<init>", "()V", "Lek/d;", "encoder", "value", "", "serialize", "(Lek/d;Lcom/apple/android/music/mediaapi/models/internals/Metrics;)V", "Lek/c;", "decoder", "deserialize", "(Lek/c;)Lcom/apple/android/music/mediaapi/models/internals/Metrics;", "", "Lbk/c;", "childSerializers", "()[Lbk/c;", "Ldk/e;", "descriptor", "Ldk/e;", "getDescriptor", "()Ldk/e;", "SV_MediaApi_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+@InterfaceC2824d
+public /* synthetic */ class Metrics$$serializer implements C<Metrics> {
+    public static final Metrics$$serializer INSTANCE;
+    private static final e descriptor;
+
+    static {
+        Metrics$$serializer metrics$$serializer = new Metrics$$serializer();
+        INSTANCE = metrics$$serializer;
+        C4958b0 c4958b0 = new C4958b0("com.apple.android.music.mediaapi.models.internals.Metrics", metrics$$serializer, 27);
+        c4958b0.j("reco_additionalData", true);
+        c4958b0.j("Platform", true);
+        c4958b0.j("reco_eligible", true);
+        c4958b0.j("reco_id", true);
+        c4958b0.j("reco_algoId", true);
+        c4958b0.j("reco_timeStamp", true);
+        c4958b0.j("moduleType", true);
+        c4958b0.j("dataSetId", true);
+        c4958b0.j("targetId", true);
+        c4958b0.j("marketing.marketingItemId", true);
+        c4958b0.j("marketing.messageId", true);
+        c4958b0.j("offerDecisionId", true);
+        c4958b0.j("marketing.notificationId", true);
+        c4958b0.j("marketing.itemId", true);
+        c4958b0.j("eligibilityType", true);
+        c4958b0.j("placementType", true);
+        c4958b0.j("placement", true);
+        c4958b0.j("channelPartner", true);
+        c4958b0.j("idType", true);
+        c4958b0.j("location.0.id", true);
+        c4958b0.j("location.0.name", true);
+        c4958b0.j("offerType", true);
+        c4958b0.j("location.0.idType", true);
+        c4958b0.j("name", true);
+        c4958b0.j("offerTrialPeriod", true);
+        c4958b0.j("id", true);
+        c4958b0.j("adamId", true);
+        descriptor = c4958b0;
+    }
+
+    private Metrics$$serializer() {
+    }
+
+    @Override // fk.C
+    public final c<?>[] childSerializers() {
+        o0 o0Var = o0.f58340a;
+        return new c[]{a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(S.f58280a), a.b(J.f58272a), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var), a.b(o0Var)};
+    }
+
+    @Override // p044bk.b
+    public final Metrics deserialize(ek.c decoder) {
+        int i10;
+        int i11;
+        l.g(decoder, "decoder");
+        e eVar = descriptor;
+        ek.a aVarE = decoder.e(eVar);
+        String str = null;
+        String str2 = null;
+        String str3 = null;
+        String str4 = null;
+        String str5 = null;
+        String str6 = null;
+        String str7 = null;
+        String str8 = null;
+        String str9 = null;
+        String str10 = null;
+        String str11 = null;
+        String str12 = null;
+        String str13 = null;
+        String str14 = null;
+        String str15 = null;
+        String str16 = null;
+        String str17 = null;
+        String str18 = null;
+        Long l = null;
+        Integer num = null;
+        String str19 = null;
+        String str20 = null;
+        String str21 = null;
+        String str22 = null;
+        String str23 = null;
+        String str24 = null;
+        String str25 = null;
+        int i12 = 0;
+        boolean z10 = true;
+        while (z10) {
+            int i13 = i12;
+            int iV0 = aVarE.v0(eVar);
+            switch (iV0) {
+                case -1:
+                    String str26 = str14;
+                    String str27 = str16;
+                    String str28 = str23;
+                    z10 = false;
+                    str6 = str6;
+                    str5 = str5;
+                    num = num;
+                    str11 = str11;
+                    str23 = str28;
+                    str16 = str27;
+                    str14 = str26;
+                    i12 = i13;
+                    str19 = str19;
+                    str = str;
+                    break;
+                case 0:
+                    String str29 = str16;
+                    String str30 = str23;
+                    i11 = i13 | 1;
+                    str19 = str19;
+                    str6 = str6;
+                    str = str;
+                    str5 = str5;
+                    num = num;
+                    str11 = str11;
+                    str23 = str30;
+                    str16 = str29;
+                    str14 = (String) aVarE.z0(eVar, 0, o0.f58340a, str14);
+                    i12 = i11;
+                    str2 = str2;
+                    break;
+                case 1:
+                    String str31 = str16;
+                    String str32 = str23;
+                    String str33 = str11;
+                    str15 = (String) aVarE.z0(eVar, 1, o0.f58340a, str15);
+                    i11 = i13 | 2;
+                    str19 = str19;
+                    str6 = str6;
+                    str = str;
+                    str5 = str5;
+                    num = num;
+                    str11 = str33;
+                    str23 = str32;
+                    str16 = str31;
+                    i12 = i11;
+                    str2 = str2;
+                    break;
+                case 2:
+                    str16 = (String) aVarE.z0(eVar, 2, o0.f58340a, str16);
+                    i12 = i13 | 4;
+                    str19 = str19;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 3:
+                    str17 = (String) aVarE.z0(eVar, 3, o0.f58340a, str17);
+                    i12 = i13 | 8;
+                    str19 = str19;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 4:
+                    str18 = (String) aVarE.z0(eVar, 4, o0.f58340a, str18);
+                    i12 = i13 | 16;
+                    str19 = str19;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 5:
+                    l = (Long) aVarE.z0(eVar, 5, S.f58280a, l);
+                    i12 = i13 | 32;
+                    str19 = str19;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 6:
+                    num = (Integer) aVarE.z0(eVar, 6, J.f58272a, num);
+                    i12 = i13 | 64;
+                    str19 = str19;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 7:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str19 = (String) aVarE.z0(eVar, 7, o0.f58340a, str19);
+                    i12 = i13 | 128;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 8:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str20 = (String) aVarE.z0(eVar, 8, o0.f58340a, str20);
+                    i12 = i13 | 256;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 9:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str21 = (String) aVarE.z0(eVar, 9, o0.f58340a, str21);
+                    i12 = i13 | 512;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 10:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str22 = (String) aVarE.z0(eVar, 10, o0.f58340a, str22);
+                    i12 = i13 | 1024;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 11:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str23 = (String) aVarE.z0(eVar, 11, o0.f58340a, str23);
+                    i12 = i13 | com.google.android.exoplayer2.C.ROLE_FLAG_ENHANCED_DIALOG_INTELLIGIBILITY;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 12:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str24 = (String) aVarE.z0(eVar, 12, o0.f58340a, str24);
+                    i12 = i13 | 4096;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 13:
+                    str2 = str2;
+                    str5 = str5;
+                    str = str;
+                    str25 = (String) aVarE.z0(eVar, 13, o0.f58340a, str25);
+                    i12 = i13 | com.google.android.exoplayer2.C.ROLE_FLAG_EASY_TO_READ;
+                    str = str;
+                    str5 = str5;
+                    str2 = str2;
+                    break;
+                case 14:
+                    str2 = str2;
+                    str5 = (String) aVarE.z0(eVar, 14, o0.f58340a, str5);
+                    i12 = i13 | com.google.android.exoplayer2.C.ROLE_FLAG_HAS_CHAPTER_TRACK;
+                    str2 = str2;
+                    break;
+                case 15:
+                    str6 = (String) aVarE.z0(eVar, 15, o0.f58340a, str6);
+                    i10 = 32768;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 16:
+                    str7 = (String) aVarE.z0(eVar, 16, o0.f58340a, str7);
+                    i10 = com.google.android.exoplayer2.C.DEFAULT_BUFFER_SEGMENT_SIZE;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 17:
+                    str8 = (String) aVarE.z0(eVar, 17, o0.f58340a, str8);
+                    i10 = 131072;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 18:
+                    str9 = (String) aVarE.z0(eVar, 18, o0.f58340a, str9);
+                    i10 = 262144;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 19:
+                    str10 = (String) aVarE.z0(eVar, 19, o0.f58340a, str10);
+                    i10 = 524288;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 20:
+                    str11 = (String) aVarE.z0(eVar, 20, o0.f58340a, str11);
+                    i10 = 1048576;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 21:
+                    str12 = (String) aVarE.z0(eVar, 21, o0.f58340a, str12);
+                    i10 = 2097152;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 22:
+                    str13 = (String) aVarE.z0(eVar, 22, o0.f58340a, str13);
+                    i10 = 4194304;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 23:
+                    str = (String) aVarE.z0(eVar, 23, o0.f58340a, str);
+                    i10 = 8388608;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 24:
+                    str3 = (String) aVarE.z0(eVar, 24, o0.f58340a, str3);
+                    i10 = 16777216;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 25:
+                    str4 = (String) aVarE.z0(eVar, 25, o0.f58340a, str4);
+                    i10 = 33554432;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                case 26:
+                    str2 = (String) aVarE.z0(eVar, 26, o0.f58340a, str2);
+                    i10 = 67108864;
+                    i12 = i13 | i10;
+                    str5 = str5;
+                    break;
+                default:
+                    throw new k(iV0);
+            }
+        }
+        String str34 = str;
+        String str35 = str5;
+        String str36 = str19;
+        int i14 = i12;
+        String str37 = str14;
+        String str38 = str16;
+        String str39 = str23;
+        String str40 = str11;
+        Integer num2 = num;
+        String str41 = str6;
+        String str42 = str15;
+        aVarE.c(eVar);
+        String str43 = str13;
+        return new Metrics(i14, str37, str42, str38, str17, str18, l, num2, str36, str20, str21, str22, str39, str24, str25, str35, str41, str7, str8, str9, str10, str40, str12, str43, str34, str3, str4, str2, (k0) null);
+    }
+
+    @Override // p044bk.j, p044bk.b
+    public final e getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // p044bk.j
+    public final void serialize(d encoder, Metrics value) {
+        l.g(encoder, "encoder");
+        l.g(value, "value");
+        e eVar = descriptor;
+        b bVarMo562e = encoder.mo562e(eVar);
+        Metrics.write$Self$SV_MediaApi_release(value, bVarMo562e, eVar);
+        bVarMo562e.c(eVar);
+    }
+
+    @Override // fk.C
+    public /* bridge */ /* synthetic */ c[] typeParametersSerializers() {
+        return C4960c0.f58308a;
+    }
+}

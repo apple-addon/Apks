@@ -1,0 +1,443 @@
+package p457wb;
+
+import Bd.c;
+import D1.v;
+import Gj.w;
+import Nj.K;
+import Pb.e;
+import android.util.Log;
+import com.apple.android.music.storeapi.model.Account;
+import com.apple.android.music.storeapi.model.responses.SubscriptionStatus;
+import com.apple.android.music.storeapi.modelprivate.AppleHeaderName;
+import com.apple.android.music.storeapi.modelprivate.Response;
+import com.apple.mediaservices.amskit.accounts.AccountProperties;
+import com.google.gson.Gson;
+import java.io.ByteArrayInputStream;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import kotlin.Pair;
+import p042bi.x;
+import p476xb.a;
+import p476xb.d;
+import p476xb.h;
+
+/* JADX INFO: renamed from: wb.a, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+public final class C6708a implements d {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final Map<String, ? extends Object> f82222a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final Map<String, ? extends Object> f82223b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final Long f82224c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final String f82225d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public String f82226e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final String f82227f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final String f82228g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final SubscriptionStatus f82229h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public final String f82230i;
+
+    /* JADX INFO: renamed from: wb.a$a, reason: collision with other inner class name */
+    /* JADX INFO: compiled from: MusicApp */
+    public static final class C0870a extends d.b {
+        @Override // xb.d.b
+        public final List<C6708a> a(Response response) {
+            ByteArrayInputStream byteArrayInputStream;
+            Map<String, Object> mapE;
+            Pair<? extends String, ? extends Object> next;
+            Map map;
+            Map map2;
+            Pair<? extends String, ? extends Object> next2;
+            String str = response.getHeaders().get(AppleHeaderName.ContentType);
+            if (str == null || !w.E(str, AppleHeaderName.ContentTypeApplicationJson, true)) {
+                byteArrayInputStream = new ByteArrayInputStream(response.getBody());
+            } else {
+                byteArrayInputStream = null;
+            }
+            if (byteArrayInputStream != null) {
+                try {
+                    mapE = e.e(byteArrayInputStream);
+                } catch (Exception unused) {
+                    List<d.b> list = h.f83749a;
+                    List<d.b> list2 = h.f83749a;
+                    mapE = null;
+                }
+                if (mapE != null && mapE.containsKey("set-current-user")) {
+                    Object obj = mapE.get("set-current-user");
+                    if (!(obj instanceof Map)) {
+                        obj = null;
+                    }
+                    mapE = (Map) obj;
+                }
+            } else {
+                mapE = null;
+            }
+            x xVar = x.f36258a;
+            if (mapE != null && !mapE.isEmpty()) {
+                Object obj2 = mapE.get("dsPersonId");
+                if (!(obj2 instanceof String)) {
+                    obj2 = null;
+                }
+                String str2 = (String) obj2;
+                Long lValueOf = str2 != null ? Long.valueOf(Long.parseLong(str2)) : null;
+                Iterator<Pair<? extends String, ? extends Object>> it = response.getHeaders().iterator();
+                do {
+                    if (!it.hasNext()) {
+                        next = null;
+                        break;
+                    }
+                    next = it.next();
+                } while (!w.y(next.getFirst(), AppleHeaderName.XSetAppleStoreFront, true));
+                Pair<? extends String, ? extends Object> pair = next;
+                Object second = pair != null ? pair.getSecond() : null;
+                String str3 = second instanceof String ? (String) second : null;
+                if (str3 == null) {
+                    Iterator<Pair<? extends String, ? extends Object>> it2 = response.getHeaders().iterator();
+                    do {
+                        if (!it2.hasNext()) {
+                            next2 = null;
+                            break;
+                        }
+                        next2 = it2.next();
+                    } while (!w.y(next2.getFirst(), AppleHeaderName.XAppleRequestStoreFront, true));
+                    Pair<? extends String, ? extends Object> pair2 = next2;
+                    Object second2 = pair2 != null ? pair2.getSecond() : null;
+                    str3 = second2 instanceof String ? (String) second2 : null;
+                }
+                String str4 = str3;
+                Object obj3 = mapE.get("xToken");
+                if (!(obj3 instanceof String)) {
+                    obj3 = null;
+                }
+                String str5 = (String) obj3;
+                if (str5 == null) {
+                    Object obj4 = mapE.get("passwordToken");
+                    if (!(obj4 instanceof String)) {
+                        obj4 = null;
+                    }
+                    str5 = (String) obj4;
+                }
+                String str6 = str5;
+                Object obj5 = mapE.get(AccountProperties.Flags);
+                if (!(obj5 instanceof Map)) {
+                    obj5 = null;
+                }
+                Map map3 = (Map) obj5;
+                String json = map3 != null ? new Gson().toJson(map3) : null;
+                Object obj6 = mapE.get("accountInfo");
+                if (!(obj6 instanceof Map)) {
+                    obj6 = null;
+                }
+                Map map4 = (Map) obj6;
+                if (map4 == null) {
+                    Object obj7 = mapE.get("set-current-user");
+                    if (!(obj7 instanceof Map)) {
+                        obj7 = null;
+                    }
+                    Map map5 = (Map) obj7;
+                    if (map5 != null) {
+                        Object obj8 = map5.get("accountInfo");
+                        if (!(obj8 instanceof Map)) {
+                            obj8 = null;
+                        }
+                        map4 = (Map) obj8;
+                    }
+                    map = map4;
+                    map2 = map5;
+                } else {
+                    map = map4;
+                    map2 = null;
+                }
+                Object obj9 = mapE.get(AccountProperties.PrivacyAcknowledgement);
+                String json2 = new Gson().toJson((Map) (obj9 instanceof Map ? obj9 : null));
+                SubscriptionStatus subscriptionStatus = (SubscriptionStatus) new Gson().fromJson(new Gson().toJsonTree(mapE.get("subscriptionStatus")), SubscriptionStatus.class);
+                if (map != null) {
+                    return c.l(new C6708a(map, map2, lValueOf, str4, str6, json, json2, subscriptionStatus));
+                }
+            }
+            return xVar;
+        }
+    }
+
+    public C6708a() {
+        this(null, null, null, null, null, null, null, null);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:10:0x001d  */
+    /* JADX WARN: Code duplicated, block: B:12:0x0027  */
+    /* JADX WARN: Code duplicated, block: B:14:0x002b  */
+    /* JADX WARN: Code duplicated, block: B:16:0x002e  */
+    /* JADX WARN: Code duplicated, block: B:24:0x0045 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:25:0x0047  */
+    /* JADX WARN: Code duplicated, block: B:27:0x004f  */
+    /* JADX WARN: Code duplicated, block: B:29:0x0054  */
+    /* JADX WARN: Code duplicated, block: B:31:0x0057  */
+    /* JADX WARN: Code duplicated, block: B:39:0x006e A[PHI: r6
+      0x006e: PHI (r6v3 java.lang.Long) = (r6v0 java.lang.Long), (r6v6 java.lang.Long) binds: [B:41:0x0075, B:38:0x006c] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Code duplicated, block: B:40:0x0073  */
+    /* JADX WARN: Code duplicated, block: B:43:0x0078 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:44:0x007a  */
+    /* JADX WARN: Code duplicated, block: B:46:0x0082  */
+    /* JADX WARN: Code duplicated, block: B:48:0x0086  */
+    /* JADX WARN: Code duplicated, block: B:50:0x0089  */
+    /* JADX WARN: Code duplicated, block: B:51:0x008e  */
+    /* JADX WARN: Code duplicated, block: B:65:0x00b4  */
+    /* JADX WARN: Code duplicated, block: B:73:0x00c9  */
+    /* JADX WARN: Code duplicated, block: B:87:0x00ed A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:88:0x00ef  */
+    /* JADX WARN: Code duplicated, block: B:91:0x00fa  */
+    /* JADX WARN: Code duplicated, block: B:9:0x001b A[DONT_INVERT] */
+    @Override // p476xb.d
+    public final Object a(a aVar, p150gi.c cVar) {
+        String str;
+        Object obj;
+        String str2;
+        Object obj2;
+        Long l;
+        Long l10;
+        long jLongValue;
+        Object obj3;
+        Map map;
+        String str3;
+        String str4;
+        Account account = new Account();
+        Map<String, ? extends Object> map2 = this.f82222a;
+        String str5 = null;
+        if (map2 != null) {
+            Object obj4 = map2.get("appleId");
+            if (!(obj4 instanceof String)) {
+                obj4 = null;
+            }
+            str = (String) obj4;
+            if (str == null) {
+                if (map2 != null) {
+                    obj = map2.get("accountName");
+                    if (!(obj instanceof String)) {
+                        obj = null;
+                    }
+                    str = (String) obj;
+                } else {
+                    str = null;
+                }
+                if (str == null) {
+                    str = "";
+                }
+            }
+        } else {
+            if (map2 != null) {
+                obj = map2.get("accountName");
+                if (!(obj instanceof String)) {
+                    obj = null;
+                }
+                str = (String) obj;
+            } else {
+                str = null;
+            }
+            if (str == null) {
+                str = "";
+            }
+        }
+        account.setId(str);
+        Map<String, ? extends Object> map3 = this.f82223b;
+        if (map2 != null) {
+            Object obj5 = map2.get("creditDisplay");
+            if (!(obj5 instanceof String)) {
+                obj5 = null;
+            }
+            str2 = (String) obj5;
+            if (str2 == null) {
+                if (map3 != null) {
+                    obj2 = map3.get("creditDisplay");
+                    if (!(obj2 instanceof String)) {
+                        obj2 = null;
+                    }
+                    str2 = (String) obj2;
+                } else {
+                    str2 = null;
+                }
+                if (str2 == null) {
+                    str2 = "";
+                }
+            }
+        } else {
+            if (map3 != null) {
+                obj2 = map3.get("creditDisplay");
+                if (!(obj2 instanceof String)) {
+                    obj2 = null;
+                }
+                str2 = (String) obj2;
+            } else {
+                str2 = null;
+            }
+            if (str2 == null) {
+                str2 = "";
+            }
+        }
+        account.setCreditString(str2);
+        if (map2 != null) {
+            Object obj6 = map2.get("dsPersonId");
+            if (!(obj6 instanceof Long)) {
+                obj6 = null;
+            }
+            l = (Long) obj6;
+            if (l != null) {
+                jLongValue = l.longValue();
+            } else {
+                l = this.f82224c;
+                if (l != null) {
+                    jLongValue = l.longValue();
+                } else {
+                    if (map3 != null) {
+                        obj3 = map3.get("dsPersonId");
+                        if (!(obj3 instanceof Long)) {
+                            obj3 = null;
+                        }
+                        l10 = (Long) obj3;
+                    } else {
+                        l10 = null;
+                    }
+                    if (l10 != null) {
+                        jLongValue = l10.longValue();
+                    } else {
+                        jLongValue = 0;
+                    }
+                }
+            }
+        } else {
+            l = this.f82224c;
+            if (l != null) {
+                jLongValue = l.longValue();
+            } else {
+                if (map3 != null) {
+                    obj3 = map3.get("dsPersonId");
+                    if (!(obj3 instanceof Long)) {
+                        obj3 = null;
+                    }
+                    l10 = (Long) obj3;
+                } else {
+                    l10 = null;
+                }
+                if (l10 != null) {
+                    jLongValue = l10.longValue();
+                } else {
+                    jLongValue = 0;
+                }
+            }
+        }
+        account.setDsid(jLongValue);
+        if (map2 != null) {
+            Object obj7 = map2.get("address");
+            if (!(obj7 instanceof Map)) {
+                obj7 = null;
+            }
+            map = (Map) obj7;
+        } else {
+            map = null;
+        }
+        if (map != null) {
+            Object obj8 = map.get(AccountProperties.FirstName);
+            if (!(obj8 instanceof String)) {
+                obj8 = null;
+            }
+            str3 = (String) obj8;
+            if (str3 == null) {
+                str3 = "";
+            }
+        } else {
+            str3 = "";
+        }
+        account.setFirstName(str3);
+        if (map != null) {
+            Object obj9 = map.get(AccountProperties.LastName);
+            if (!(obj9 instanceof String)) {
+                obj9 = null;
+            }
+            str4 = (String) obj9;
+            if (str4 == null) {
+                str4 = "";
+            }
+        } else {
+            str4 = "";
+        }
+        account.setLastName(str4);
+        String str6 = this.f82225d;
+        if (str6 == null) {
+            str6 = "";
+        }
+        account.setStoreFront(str6);
+        if (this.f82226e == null) {
+            if (map3 != null) {
+                Object obj10 = map3.get("xToken");
+                if (!(obj10 instanceof String)) {
+                    obj10 = null;
+                }
+                String str7 = (String) obj10;
+                if (str7 != null) {
+                    str5 = str7;
+                } else if (map3 != null) {
+                    Object obj11 = map3.get("passwordToken");
+                    str5 = (String) (obj11 instanceof String ? obj11 : null);
+                }
+            } else if (map3 != null) {
+                Object obj12 = map3.get("passwordToken");
+                str5 = (String) (obj12 instanceof String ? obj12 : null);
+            }
+            this.f82226e = str5;
+        }
+        String str8 = this.f82226e;
+        if (str8 != null) {
+            account.setxToken(v.e().f(), str8);
+        }
+        String str9 = this.f82227f;
+        if (str9 == null) {
+            str9 = "";
+        }
+        account.setAccountFlagsJson(str9);
+        String str10 = this.f82228g;
+        account.setPrivacyAcknowledgement(str10 != null ? str10 : "");
+        account.setSubscriptionStatus(this.f82229h);
+        account.setLastSigninTimestamp(new Long(System.currentTimeMillis()));
+        if (account.getDsid() == 0 || account.getId().length() <= 0) {
+            K.c(Log.i(this.f82230i, "Account not valid " + account));
+        } else {
+            account.toString();
+            v.e().a().addAccount(account);
+            v.e().a().markActive(account);
+        }
+        return d.a.Success;
+    }
+
+    @Override // p476xb.d
+    public final d.c type() {
+        return d.c.CreateAccount;
+    }
+
+    public C6708a(Map<String, ? extends Object> map, Map<String, ? extends Object> map2, Long l, String str, String str2, String str3, String str4, SubscriptionStatus subscriptionStatus) {
+        this.f82222a = map;
+        this.f82223b = map2;
+        this.f82224c = l;
+        this.f82225d = str;
+        this.f82226e = str2;
+        this.f82227f = str3;
+        this.f82228g = str4;
+        this.f82229h = subscriptionStatus;
+        this.f82230i = C6708a.class.getSimpleName();
+    }
+}

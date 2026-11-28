@@ -1,0 +1,74 @@
+package com.apple.android.music.remoteclient.generated;
+
+import com.google.protobuf.AbstractC4890h;
+import kotlin.Metadata;
+import kotlin.jvm.internal.C5263g;
+import kotlin.jvm.internal.l;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0004\bÆ\u0002\u0018\u00002\u00020\u0001:\u0001\u0004B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0005"}, d2 = {"Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobufKt;", "", "<init>", "()V", "Dsl", "SV_RemoteClient_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+public final class SetArtworkMessageProtobufKt {
+    public static final SetArtworkMessageProtobufKt INSTANCE = new SetArtworkMessageProtobufKt();
+
+    /* JADX INFO: compiled from: MusicApp */
+    @Metadata(d1 = {"\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\b\b\u0007\u0018\u0000 \u00172\u00020\u0001:\u0001\u0017B\u0011\b\u0002\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005J\u000f\u0010\u0007\u001a\u00020\u0006H\u0001¢\u0006\u0004\b\u0007\u0010\bJ\r\u0010\n\u001a\u00020\t¢\u0006\u0004\b\n\u0010\u000bJ\r\u0010\r\u001a\u00020\f¢\u0006\u0004\b\r\u0010\u000eR\u0014\u0010\u0003\u001a\u00020\u00028\u0002X\u0082\u0004¢\u0006\u0006\n\u0004\b\u0003\u0010\u000fR$\u0010\u0016\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\u00108G@GX\u0086\u000e¢\u0006\f\u001a\u0004\b\u0012\u0010\u0013\"\u0004\b\u0014\u0010\u0015¨\u0006\u0018"}, d2 = {"Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobufKt$Dsl;", "", "Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf$Builder;", "_builder", "<init>", "(Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf$Builder;)V", "Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf;", "_build", "()Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf;", "", "clearJpegData", "()V", "", "hasJpegData", "()Z", "Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf$Builder;", "Lcom/google/protobuf/h;", "value", "getJpegData", "()Lcom/google/protobuf/h;", "setJpegData", "(Lcom/google/protobuf/h;)V", "jpegData", "Companion", "SV_RemoteClient_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+    public static final class Dsl {
+
+        /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+        public static final Companion INSTANCE = new Companion(null);
+        private final SetArtworkMessageProtobuf.Builder _builder;
+
+        /* JADX INFO: compiled from: MusicApp */
+        @Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u0007H\u0001¨\u0006\b"}, d2 = {"Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobufKt$Dsl$Companion;", "", "<init>", "()V", "_create", "Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobufKt$Dsl;", "builder", "Lcom/apple/android/music/remoteclient/generated/SetArtworkMessageProtobuf$Builder;", "SV_RemoteClient_release"}, k = 1, mv = {2, 1, 0}, xi = 48)
+        public static final class Companion {
+            public /* synthetic */ Companion(C5263g c5263g) {
+                this();
+            }
+
+            public final /* synthetic */ Dsl _create(SetArtworkMessageProtobuf.Builder builder) {
+                l.g(builder, "builder");
+                return new Dsl(builder, null);
+            }
+
+            private Companion() {
+            }
+        }
+
+        public /* synthetic */ Dsl(SetArtworkMessageProtobuf.Builder builder, C5263g c5263g) {
+            this(builder);
+        }
+
+        public final /* synthetic */ SetArtworkMessageProtobuf _build() {
+            SetArtworkMessageProtobuf setArtworkMessageProtobufBuild = this._builder.build();
+            l.f(setArtworkMessageProtobufBuild, "build(...)");
+            return setArtworkMessageProtobufBuild;
+        }
+
+        public final void clearJpegData() {
+            this._builder.clearJpegData();
+        }
+
+        public final AbstractC4890h getJpegData() {
+            AbstractC4890h jpegData = this._builder.getJpegData();
+            l.f(jpegData, "getJpegData(...)");
+            return jpegData;
+        }
+
+        public final boolean hasJpegData() {
+            return this._builder.hasJpegData();
+        }
+
+        public final void setJpegData(AbstractC4890h value) {
+            l.g(value, "value");
+            this._builder.setJpegData(value);
+        }
+
+        private Dsl(SetArtworkMessageProtobuf.Builder builder) {
+            this._builder = builder;
+        }
+    }
+
+    private SetArtworkMessageProtobufKt() {
+    }
+}

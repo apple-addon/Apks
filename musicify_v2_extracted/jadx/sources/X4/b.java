@@ -1,0 +1,15 @@
+package X4;
+
+import android.os.ext.SdkExtensions;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public final class b {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final b f25786a = new b();
+
+    public final int a() {
+        return SdkExtensions.getExtensionVersion(1000000);
+    }
+}

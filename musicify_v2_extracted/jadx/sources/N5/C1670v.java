@@ -1,0 +1,15 @@
+package N5;
+
+/* JADX INFO: renamed from: N5.v, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+public final class C1670v {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final U5.r f13121a;
+
+    public C1670v(U5.r id2) {
+        kotlin.jvm.internal.l.g(id2, "id");
+        this.f13121a = id2;
+    }
+}
