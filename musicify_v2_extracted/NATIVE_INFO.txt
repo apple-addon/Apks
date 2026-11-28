@@ -1,0 +1,54 @@
+Native libraries in musicify_v2
+===============================
+arm64-v8a/libAMSKit.so	8507264 bytes
+arm64-v8a/libandroidappmusic.so	6107680 bytes
+arm64-v8a/libandroidx.graphics.path.so	10096 bytes
+arm64-v8a/libBlocksRuntime.so	10776 bytes
+arm64-v8a/libCoreADI.so	2156064 bytes
+arm64-v8a/libCoreFoundation.so	1982488 bytes
+arm64-v8a/libCoreFP.so	7963136 bytes
+arm64-v8a/libCoreLSKD.so	7734408 bytes
+arm64-v8a/libcrashlytics-common.so	755864 bytes
+arm64-v8a/libcrashlytics-handler.so	185960 bytes
+arm64-v8a/libcrashlytics.so	195568 bytes
+arm64-v8a/libcrashlytics-trampoline.so	4848 bytes
+arm64-v8a/libc++_shared.so	1253544 bytes
+arm64-v8a/libdaapkit.so	82080 bytes
+arm64-v8a/libdatastore_shared_counter.so	7112 bytes
+arm64-v8a/libdispatch.so	383784 bytes
+arm64-v8a/libFPDIFor3P.so	6372656 bytes
+arm64-v8a/libicudata_sv_apple.so	10227288 bytes
+arm64-v8a/libicui18n_sv_apple.so	2626216 bytes
+arm64-v8a/libicuuc_sv_apple.so	1773288 bytes
+arm64-v8a/libmedialibrarycore.so	14173080 bytes
+arm64-v8a/libmediaplatform.so	2471504 bytes
+arm64-v8a/librenderscript-toolkit.so	499104 bytes
+arm64-v8a/libstoreapi.so	1590792 bytes
+arm64-v8a/libxml2.so	2027288 bytes
+
+Symbol counts (defined dynamic symbols):
+apktool/lib/arm64-v8a/libAMSKit.so  5940
+apktool/lib/arm64-v8a/libandroidappmusic.so  7607
+apktool/lib/arm64-v8a/libandroidx.graphics.path.so  1
+apktool/lib/arm64-v8a/libBlocksRuntime.so  20
+apktool/lib/arm64-v8a/libCoreADI.so  6
+apktool/lib/arm64-v8a/libCoreFoundation.so  1840
+apktool/lib/arm64-v8a/libCoreFP.so  7
+apktool/lib/arm64-v8a/libCoreLSKD.so  94
+apktool/lib/arm64-v8a/libcrashlytics-common.so  3
+apktool/lib/arm64-v8a/libcrashlytics-handler.so  2
+apktool/lib/arm64-v8a/libcrashlytics.so  8
+apktool/lib/arm64-v8a/libcrashlytics-trampoline.so  0
+apktool/lib/arm64-v8a/libc++_shared.so  2340
+apktool/lib/arm64-v8a/libdaapkit.so  87
+apktool/lib/arm64-v8a/libdatastore_shared_counter.so  9
+apktool/lib/arm64-v8a/libdispatch.so  179
+apktool/lib/arm64-v8a/libFPDIFor3P.so  167
+apktool/lib/arm64-v8a/libicudata_sv_apple.so  1
+apktool/lib/arm64-v8a/libicui18n_sv_apple.so  7033
+apktool/lib/arm64-v8a/libicuuc_sv_apple.so  3280
+apktool/lib/arm64-v8a/libmedialibrarycore.so  13421
+apktool/lib/arm64-v8a/libmediaplatform.so  1952
+apktool/lib/arm64-v8a/librenderscript-toolkit.so  864
+apktool/lib/arm64-v8a/libstoreapi.so  737
+apktool/lib/arm64-v8a/libxml2.so  1715

@@ -1,0 +1,96 @@
+musicify_v2.apk — encryption / obfuscation / accessibility audit
+================================================================
+
+APK
+---
+SHA-256 : eeba48d587205ee163da3a92220545a5baf3254f00ad4b248afed7abdf53a479
+MD5     : 96aeb76562c245fe28db874f85c31574
+Package : com.apple.android.music 7.0.3 (1626)
+minSdk 30, targetSdk 36, 4 plain dex, arm64-v8a only
+ZIP integrity: `unzip -t` -> No errors. All dex start with "dex\n039".
+
+Encryption
+----------
+- No encrypted assets. Shannon-entropy scan of every non-compressed file
+  (512 B .. 8 MB) found only assets/dexopt/baseline.prof and .profm above
+  7.5 bits/byte — those are compressed binary profiles, not ciphertext.
+- assets/Resources.zip opens and tests OK (no password).
+- No packer/protector signatures in dex: no Bangcle, Ijiami, Jiagu,
+  StringFog, Tencent, Qihoo, Nagain, SecNeo, AliProtect.
+- Native libs are normal stripped ELF (not packed/encrypted):
+  libmedialibrarycore.so (13,421 dyn symbols), libAMSKit.so (5,940),
+  libandroidappmusic.so (7,607), libCoreFP.so, libCoreLSKD.so, etc.
+- No DRM keys in the APK. FairPlay lives in libCoreFP/libCoreLSKD and
+  fetches keys at runtime; console does not ship them.
+- res/raw contains only readable files: .pem, .js, .xml, .binarypb.
+
+Obfuscation
+-----------
+- No ProGuard/R8 mapping file inside the APK (no mapping.txt, no
+  version-control info; META-INF/version-control-info.textproto says
+  NO_SUPPORTED_VCS_FOUND).
+- 41,870 classes total; 15,495 classes carry generated deobfuscation
+  names (C######). Of those, 1,245 are synthetic lambda/anonymous
+  classes, which never had a source-level name.
+- App package com.apple.android.music: 5,502 classes.
+    3,939 keep real names (RadioFragment, LibraryFragment,
+          LiveRadioShowViewModel, RadioScheduleFragment, ...)
+    1,563 are C* — mostly the 1,245 lambdas plus ~300 obfuscated
+          classes. 61 of them still carry Kotlin @Metadata.
+- Kotlin module metadata (META-INF/*.kotlin_module) preserves the
+  original Kotlin file-facade names (e.g. AMSKitKt, AccountProviderKt,
+  MusicEnumsKt, AmsApiImplKt).
+- jadx-named.jobf is a complete 33,757-line class mapping of
+  obfuscated name -> generated name (JOBF text format).
+
+Accessibility
+-------------
+- All 41,870 classes are present as smali in apktool/smali* (41,870
+  .smali files). Nothing was dropped.
+- JADX produced 24,565 .java files; 426 per-class decompile errors.
+  Those classes/methods remain fully readable as smali.
+- Resources: 4,381 XMLs decoded by apktool (1,778 layouts), plus 3,062
+  strings, 5,633 resources in jadx/resources.
+- Native code: stripped symbol names (no local symbols), but code and
+  dynamic symbols are readable/disassemblable. Original C variable and
+  function names are not recoverable.
+- Obfuscated class original names are not recoverable: the APK stores
+  only `a`, `b`, `A0`... and generic SourceFile "MusicApp" for them.
+  `--use-source-name-as-class-name-alias` therefore recovered no
+  additional original names.
+
+What is genuinely unavailable
+-----------------------------
+1. Apple's original names for the ~300 obfuscated non-lambda classes.
+2. Local/static symbol names inside the stripped .so files.
+3. DRM/FairPlay keys — fetched at runtime from Apple, never in the APK.
+Everything else is extracted in readable form.
+
+Mapping search (exhaustive)
+---------------------------
+Searched the APK and the whole disk:
+- No mapping.txt, no R8/proguard map, no BUNDLE-METADATA entry.
+- META-INF/version-control-info.textproto: NO_SUPPORTED_VCS_FOUND.
+- Only Kotlin module metadata and generic SourceFile "MusicApp".
+- No ProGuard/R8 mapping can be recovered from this APK, and Apple's
+  original class names for obfuscated classes are not stored anywhere
+  in it. Third-party tools cannot invent them.
+
+Obfuscation breakdown
+---------------------
+- 15,495 classes with generated C* names.
+- 6,497 of them are synthetic (lambdas / anonymous) and never had a
+  source-level name. The rest (~8,998) are real classes whose names
+  were removed by R8.
+- In com.apple.android.music: 1,563 C*, of which 1,245 synthetic.
+- 188 C* classes still carry Kotlin @Metadata; it preserves method and
+  property names, not the class name.
+- CLASS_HINTS.tsv lists every C* class with its original obfuscated
+  FQCN, kind, synthetic flag, superclass, interface, public methods
+  and file path. This is the maximum usable context recoverable.
+
+Additional pass
+---------------
+jadx-fallback/  DONE: JADX with --decompilation-mode fallback --show-bad-code, 24,567 files, exit 0,
+                so methods that failed restructuring still appear as raw
+                instructions instead of being omitted.

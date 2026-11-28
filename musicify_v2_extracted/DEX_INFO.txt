@@ -1,0 +1,20 @@
+=== classes2.dex (10645528 bytes) ===
+string_ids_size     : 53959
+field_ids_size      : 40216
+method_ids_size     : 65399
+class_defs_size     : 10539
+=== classes3.dex (8155336 bytes) ===
+string_ids_size     : 44640
+field_ids_size      : 24995
+method_ids_size     : 64685
+class_defs_size     : 7725
+=== classes4.dex (8147272 bytes) ===
+string_ids_size     : 49045
+field_ids_size      : 30419
+method_ids_size     : 57712
+class_defs_size     : 10073
+=== classes.dex (9932452 bytes) ===
+string_ids_size     : 48389
+field_ids_size      : 42248
+method_ids_size     : 65475
+class_defs_size     : 13533
