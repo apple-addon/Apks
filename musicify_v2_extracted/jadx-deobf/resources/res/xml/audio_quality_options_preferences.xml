@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:title="@string/settings_streaming_option_high_efficiency_title"
+        android:key="@string/KEY_HIGH_EFFICIENCY_PREFERENCE"
+        android:summary="@string/settings_streaming_option_high_efficiency_description"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="true"/>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_HIGH_EFFICIENCY_PREFERENCE_DIVIDER"/>
+    <CheckBoxPreference
+        android:title="@string/settings_streaming_option_high_quality_title"
+        android:key="@string/KEY_HIGH_QUALITY_PREFERENCE"
+        android:summary="@string/settings_streaming_option_high_quality_description"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:title="@string/settings_streaming_option_lossless_title"
+        android:key="@string/KEY_LOSSLESS_PREFERENCE"
+        android:summary="@string/settings_streaming_option_lossless_description"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_LOSSLESS_PREFERENCE_DIVIDER"/>
+    <CheckBoxPreference
+        android:title="@string/settings_streaming_option_high_res_lossless_title"
+        android:key="@string/KEY_HIGH_RES_LOSSLESS_PREFERENCE"
+        android:summary="@string/settings_streaming_option_high_res_lossless_description"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_HIGH_RES_LOSSLESS_PREFERENCE_DIVIDER"/>
+    <Preference android:key="@string/KEY_AUDIO_QUALITY_MOUSEPRINT_PREFERENCE"/>
+    <Preference
+        android:layout="@layout/cta_preference"
+        android:title="@string/settings_about_lossless_cta"
+        android:key="@string/KEY_AUDIO_QUALITY_ABOUT_PREFERENCE"
+        app:allowDividerAbove="false"/>
+</PreferenceScreen>

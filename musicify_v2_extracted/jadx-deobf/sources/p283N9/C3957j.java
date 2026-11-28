@@ -1,0 +1,26 @@
+package p283N9;
+
+import android.net.Uri;
+import android.os.Bundle;
+import java.util.Map;
+import kotlin.Unit;
+import kotlin.jvm.internal.C19981l;
+import p803oi.InterfaceC21239r;
+
+/* JADX INFO: renamed from: N9.j */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class C3957j implements InterfaceC21239r {
+    @Override // p803oi.InterfaceC21239r
+    public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {
+        String str = (String) obj3;
+        Bundle bundle = (Bundle) obj4;
+        C19981l.m26525g((Uri) obj, "<unused var>");
+        C19981l.m26525g((Map) obj2, "<unused var>");
+        C19981l.m26525g(bundle, "bundle");
+        if (str != null) {
+            bundle.putString("highlightItemId", str);
+        }
+        return Unit.f64582a;
+    }
+}

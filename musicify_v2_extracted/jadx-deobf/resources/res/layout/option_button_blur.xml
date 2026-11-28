@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eightbitlab.com.blurview.BlurView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/option_button_blur"
+    android:tag="layout/option_button_blur_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>

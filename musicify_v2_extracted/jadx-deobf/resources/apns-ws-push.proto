@@ -1,0 +1,123 @@
+syntax = "proto3";
+package apns.websocket;
+
+// Push message sent from browser -> client
+message WebPushMessage {
+    // required
+    // topic for this push message
+    // when the web client is sending a push message to web courier: topic <- UTF 8 bytes for topic string (eg. com.apple.private.alloy.facetime.multi)
+    // when the web courier is forwarding push to web client: topic <- sha1 bytes for the topic string
+    bytes topic = 1;
+
+    // required
+    // id to identify this message. This id would be used in AcknowledgmentMessage to acknowledge this message.
+    uint32 id = 2;
+
+    // optional
+    // expiration time for the current message
+    uint32 expiration_time_secs = 3;
+
+    // required
+    // payload for the push message
+    bytes payload = 4;
+
+    // Channel Information for Subscription based push sent via Message command
+    message ChannelSubscriptionsPushMetadata {
+        // Channel Identifier
+        // Required
+        bytes channel_id = 5;
+
+        // Checkpoint indicates a sequence number (offset) of the current channel subscribed message
+        // Required
+        uint64 checkpoint = 6;
+    }
+
+    // Optional
+    // Channel metadata will always be included for channels push message and never if not a channel push
+    ChannelSubscriptionsPushMetadata channel_metadata = 7;
+
+    // Optional
+    // uuid is set for tracing of the message in APNS for debugging
+    bytes uuid = 8;
+}
+
+// Push message for bidirectional message flow between browser and WebCourier
+message WebClientPushMessage {
+    // required
+    // topic for this push message
+    // when the web client is sending a push message to web courier: topic <- UTF 8 bytes for topic string (eg. com.apple.private.alloy.facetime.multi)
+    // when the web courier is forwarding push to web client: topic <- sha1 bytes for the topic string
+    bytes topic = 1;
+
+    // required
+    // id to identify this message. This id would be used in AcknowledgmentMessage to acknowledge this message.
+    uint32 id = 2;
+
+    // optional
+    // expiration time for the current message
+    uint32 expiration_time_secs = 3;
+
+    // required
+    // payload for the push message
+    bytes payload = 4;
+
+    // Channel Information for Subscription based push sent via Message command
+    message ChannelSubscriptionsPushMetadata {
+        // Channel Identifier
+        // Required
+        bytes channel_id = 5;
+
+        // Checkpoint indicates a sequence number (offset) of the current channel subscribed message
+        // Required
+        uint64 checkpoint = 6;
+    }
+
+    // Optional
+    // Channel metadata will always be included for channels push message and never if not a channel push
+    ChannelSubscriptionsPushMetadata channel_metadata = 7;
+
+    // Optional
+    // uuid is set for tracing of the message in APNS for debugging
+    bytes uuid = 8;
+}
+
+// Status of push message delivery
+enum DeliveryStatus {
+    OK = 0;
+    OFFLINE = 1;
+    FAILED = 2;
+    RECEIVED = 3;
+    DROPPED = 4;
+}
+
+// Message for server <-> device acknowledgement
+message AcknowledgementMessage {
+    // required
+    // topic for this push message
+    bytes topic = 1;
+
+    // required
+    // id to identify this message. This id would be used in AcknowledgmentMessage to acknowledge this message.
+    uint32 id = 2;
+
+    // Required
+    // Status indicating what happened to the message
+    DeliveryStatus delivery_status = 3;
+}
+
+// Message for device -> server acknowledgement
+message WebPushAcknowledgementMessage {
+  // Required
+  // Topic for this push message
+  bytes app_id = 1;
+
+  // Required
+  // Id to uniquely identify the message being acknowledged
+  uint32 message_id = 2;
+}
+
+// Message sent from web client -> server to indicate topics of interest
+message WebFilterMessage {
+    // List of topics that client is interested in
+    repeated string allowlist_topics = 1;
+}

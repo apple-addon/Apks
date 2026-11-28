@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/paragraph_a2_horizontal_layout_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/endMargin"
+    android:paddingEnd="@dimen/endMargin">
+    <View
+        android:id="@+id/divider"
+        android:tag="binding_1"
+        style="@style/Divider"/>
+    <com.apple.android.music.common.views.CustomTextView
+        android:id="@+id/paragraph_a2_title"
+        android:tag="binding_2"
+        android:paddingTop="@dimen/default_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="10dp"
+        android:textDirection="anyRtl"
+        android:textAlignment="viewStart"
+        style="@style/ParagraphTitleStyle"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:tag="binding_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/default_padding">
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            layout="@layout/paragraph_a2_body_layout"/>
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.5"
+            layout="@layout/paragraph_a2_description_layout"/>
+    </LinearLayout>
+</LinearLayout>

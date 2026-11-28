@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/button_group_play_shuffle"
+    android:tag="layout/button_group_play_shuffle_buttons_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:weightSum="2">
+    <include
+        android:id="@+id/button_play_knockout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginEnd="8dp"
+        layout="@layout/button_b_knockout"
+        style="@style/ButtonBGroupItem"/>
+    <include
+        android:id="@+id/button_shuffle_knockout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        layout="@layout/button_b_knockout"
+        style="@style/ButtonBGroupItem"/>
+    <include
+        android:id="@+id/button_play"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginEnd="8dp"
+        layout="@layout/button_b"
+        style="@style/ButtonBGroupItem"/>
+    <include
+        android:id="@+id/button_shuffle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        layout="@layout/button_b"
+        style="@style/ButtonBGroupItem"/>
+</LinearLayout>

@@ -1,0 +1,14 @@
+package org.chromium.support_lib_boundary;
+
+import java.lang.reflect.InvocationHandler;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public interface WebMessageBoundaryInterface extends FeatureFlagHolderBoundaryInterface {
+    @Deprecated
+    String getData();
+
+    InvocationHandler getMessagePayload();
+
+    InvocationHandler[] getPorts();
+}

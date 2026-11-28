@@ -1,0 +1,9 @@
+package org.chromium.support_lib_boundary;
+
+import java.util.List;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public interface WebViewCookieManagerBoundaryInterface {
+    List<String> getCookieInfo(String str);
+}

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/offers_footer_0"
+    android:paddingLeft="@dimen/margin_24"
+    android:paddingTop="8dp"
+    android:paddingRight="@dimen/margin_24"
+    android:paddingBottom="@dimen/margin_24"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.apple.android.music.common.views.CustomTextView
+        android:textColor="@color/secondary_label_color"
+        android:gravity="center"
+        android:id="@+id/footnote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/smaller_margin_8"
+        android:textDirection="anyRtl"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/Footnote"/>
+    <com.apple.android.music.common.views.CustomTextButton
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/offer_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:minHeight="50dp"
+        android:text="@string/upsell_button_no_freetrial"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/footnote"
+        style="@style/ButtonAStyle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

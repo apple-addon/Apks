@@ -1,0 +1,44 @@
+package p831qc;
+
+import android.content.Context;
+import com.apple.android.music.R;
+import kotlin.Unit;
+import p480X2.C7593D;
+import p480X2.C7598a;
+import p480X2.C7603f;
+import p480X2.InterfaceC7616s;
+import p651g3.C18637B;
+import p803oi.InterfaceC21237p;
+import p984z0.InterfaceC25604n;
+
+/* JADX INFO: renamed from: qc.n */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+public final class C22790n implements InterfaceC21237p<InterfaceC25604n, Integer, Unit> {
+
+    /* JADX INFO: renamed from: a */
+    public final /* synthetic */ int f75950a;
+
+    /* JADX INFO: renamed from: b */
+    public final /* synthetic */ Context f75951b;
+
+    /* JADX INFO: renamed from: c */
+    public final /* synthetic */ C7603f f75952c;
+
+    public C22790n(int i10, Context context, C7603f c7603f) {
+        this.f75950a = i10;
+        this.f75951b = context;
+        this.f75952c = c7603f;
+    }
+
+    @Override // p803oi.InterfaceC21237p
+    public final Unit invoke(InterfaceC25604n interfaceC25604n, Integer num) {
+        InterfaceC25604n interfaceC25604n2 = interfaceC25604n;
+        if ((num.intValue() & 3) == 2 && interfaceC25604n2.mo31820j()) {
+            interfaceC25604n2.mo31803I();
+        } else {
+            C7593D.m10093a(new C7598a(this.f75950a), this.f75951b.getString(R.string.upnext_button_previous_track), C18637B.m24772e(InterfaceC7616s.a.f25880a, C22795s.f75973h), 0, this.f75952c, interfaceC25604n2, 32768, 8);
+        }
+        return Unit.f64582a;
+    }
+}

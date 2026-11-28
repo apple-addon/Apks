@@ -1,0 +1,14 @@
+package com.google.android.exoplayer2.extractor.mkv;
+
+import com.google.android.exoplayer2.extractor.ExtractorInput;
+import java.io.IOException;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+interface EbmlReader {
+    void init(EbmlProcessor ebmlProcessor);
+
+    boolean read(ExtractorInput extractorInput) throws InterruptedException, IOException;
+
+    void reset();
+}
