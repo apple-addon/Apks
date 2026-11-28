@@ -1,0 +1,139 @@
+package com.apple.mediaservices.amskit.webcontainers.action;
+
+import ai.C8541r;
+import android.content.Context;
+import com.apple.android.music.library3.C12947Q0;
+import fi.EnumC18475a;
+import gi.AbstractC18775c;
+import gi.AbstractC18781i;
+import gi.InterfaceC18777e;
+import java.lang.ref.WeakReference;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import p292Nj.InterfaceC4052G;
+import p355Qj.InterfaceC4864g;
+import p355Qj.InterfaceC4866h;
+import p355Qj.InterfaceC4871j0;
+import p803oi.InterfaceC21237p;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(m26486d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, m26487d2 = {"LNj/G;", "Landroid/content/Context;", "<anonymous>", "(LNj/G;)Landroid/content/Context;"}, m26488k = 3, m26489mv = {2, 1, 0})
+@InterfaceC18777e(m24903c = "com.apple.mediaservices.amskit.webcontainers.action.PlayStoreBuyAction$runAction$2$context$1", m24904f = "AndroidBuyAction.kt", m24905l = {79}, m24906m = "invokeSuspend")
+public final class PlayStoreBuyAction$runAction$2$context$1 extends AbstractC18781i implements InterfaceC21237p<InterfaceC4052G, Continuation<? super Context>, Object> {
+    int label;
+    final /* synthetic */ PlayStoreBuyAction this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public PlayStoreBuyAction$runAction$2$context$1(PlayStoreBuyAction playStoreBuyAction, Continuation<? super PlayStoreBuyAction$runAction$2$context$1> continuation) {
+        super(2, continuation);
+        this.this$0 = playStoreBuyAction;
+    }
+
+    @Override // gi.AbstractC18773a
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new PlayStoreBuyAction$runAction$2$context$1(this.this$0, continuation);
+    }
+
+    @Override // gi.AbstractC18773a
+    public final Object invokeSuspend(Object obj) {
+        EnumC18475a enumC18475a = EnumC18475a.COROUTINE_SUSPENDED;
+        int i10 = this.label;
+        if (i10 != 0) {
+            if (i10 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            C8541r.m11034b(obj);
+            return obj;
+        }
+        C8541r.m11034b(obj);
+        final InterfaceC4871j0<WeakReference<Context>> activityContextHint = this.this$0.getActivityContextHint();
+        InterfaceC4864g<Context> interfaceC4864g = new InterfaceC4864g<Context>() { // from class: com.apple.mediaservices.amskit.webcontainers.action.PlayStoreBuyAction$runAction$2$context$1$invokeSuspend$$inlined$mapNotNull$1
+
+            /* JADX INFO: renamed from: com.apple.mediaservices.amskit.webcontainers.action.PlayStoreBuyAction$runAction$2$context$1$invokeSuspend$$inlined$mapNotNull$1$2, reason: invalid class name */
+            /* JADX INFO: compiled from: MusicApp */
+            @Metadata(m26488k = 3, m26489mv = {2, 1, 0}, m26491xi = 48)
+            public static final class AnonymousClass2<T> implements InterfaceC4866h {
+                final /* synthetic */ InterfaceC4866h $this_unsafeFlow;
+
+                /* JADX INFO: renamed from: com.apple.mediaservices.amskit.webcontainers.action.PlayStoreBuyAction$runAction$2$context$1$invokeSuspend$$inlined$mapNotNull$1$2$1, reason: invalid class name */
+                /* JADX INFO: compiled from: MusicApp */
+                @Metadata(m26488k = 3, m26489mv = {2, 1, 0}, m26491xi = 48)
+                @InterfaceC18777e(m24903c = "com.apple.mediaservices.amskit.webcontainers.action.PlayStoreBuyAction$runAction$2$context$1$invokeSuspend$$inlined$mapNotNull$1$2", m24904f = "AndroidBuyAction.kt", m24905l = {52}, m24906m = "emit")
+                public static final class AnonymousClass1 extends AbstractC18775c {
+                    Object L$0;
+                    int label;
+                    /* synthetic */ Object result;
+
+                    public AnonymousClass1(Continuation continuation) {
+                        super(continuation);
+                    }
+
+                    @Override // gi.AbstractC18773a
+                    public final Object invokeSuspend(Object obj) {
+                        this.result = obj;
+                        this.label |= Integer.MIN_VALUE;
+                        return AnonymousClass2.this.emit(null, this);
+                    }
+                }
+
+                public AnonymousClass2(InterfaceC4866h interfaceC4866h) {
+                    this.$this_unsafeFlow = interfaceC4866h;
+                }
+
+                /* JADX WARN: Code duplicated, block: B:7:0x0013  */
+                /* JADX WARN: Multi-variable type inference failed */
+                @Override // p355Qj.InterfaceC4866h
+                public final Object emit(Object obj, Continuation continuation) {
+                    AnonymousClass1 anonymousClass1;
+                    if (continuation instanceof AnonymousClass1) {
+                        anonymousClass1 = (AnonymousClass1) continuation;
+                        int i10 = anonymousClass1.label;
+                        if ((i10 & Integer.MIN_VALUE) != 0) {
+                            anonymousClass1.label = i10 - Integer.MIN_VALUE;
+                        } else {
+                            anonymousClass1 = new AnonymousClass1(continuation);
+                        }
+                    } else {
+                        anonymousClass1 = new AnonymousClass1(continuation);
+                    }
+                    Object obj2 = anonymousClass1.result;
+                    EnumC18475a enumC18475a = EnumC18475a.COROUTINE_SUSPENDED;
+                    int i11 = anonymousClass1.label;
+                    if (i11 == 0) {
+                        C8541r.m11034b(obj2);
+                        InterfaceC4866h interfaceC4866h = this.$this_unsafeFlow;
+                        Object obj3 = ((WeakReference) obj).get();
+                        if (obj3 != null) {
+                            anonymousClass1.label = 1;
+                            if (interfaceC4866h.emit(obj3, anonymousClass1) == enumC18475a) {
+                                return enumC18475a;
+                            }
+                        }
+                    } else {
+                        if (i11 != 1) {
+                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                        }
+                        C8541r.m11034b(obj2);
+                    }
+                    return Unit.f64582a;
+                }
+            }
+
+            @Override // p355Qj.InterfaceC4864g
+            public Object collect(InterfaceC4866h<? super Context> interfaceC4866h, Continuation continuation) {
+                Object objCollect = activityContextHint.collect(new AnonymousClass2(interfaceC4866h), continuation);
+                return objCollect == EnumC18475a.COROUTINE_SUSPENDED ? objCollect : Unit.f64582a;
+            }
+        };
+        this.label = 1;
+        Object objM16692v = C12947Q0.m16692v(interfaceC4864g, this);
+        return objM16692v == enumC18475a ? enumC18475a : objM16692v;
+    }
+
+    @Override // p803oi.InterfaceC21237p
+    public final Object invoke(InterfaceC4052G interfaceC4052G, Continuation<? super Context> continuation) {
+        return ((PlayStoreBuyAction$runAction$2$context$1) create(interfaceC4052G, continuation)).invokeSuspend(Unit.f64582a);
+    }
+}

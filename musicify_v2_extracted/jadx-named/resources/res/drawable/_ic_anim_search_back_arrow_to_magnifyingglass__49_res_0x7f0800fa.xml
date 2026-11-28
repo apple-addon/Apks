@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:ordering="together">
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__50_res_0x7f0800fc"
+        android:duration="17"
+        android:startOffset="0"
+        android:propertyName="translateXY"
+        android:pathData="M 3.311,11.951C 3.311,11.951 3.716,12.044 3.716,12.044"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__51_res_0x7f0800fd"
+        android:duration="17"
+        android:startOffset="17"
+        android:propertyName="translateXY"
+        android:pathData="M 3.716,12.044C 3.716,12.044 4.667,12.264 4.667,12.264"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__52_res_0x7f0800fe"
+        android:duration="17"
+        android:startOffset="33"
+        android:propertyName="translateXY"
+        android:pathData="M 4.667,12.264C 4.667,12.264 5.873,12.542 5.873,12.542"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__53_res_0x7f0800ff"
+        android:duration="17"
+        android:startOffset="50"
+        android:propertyName="translateXY"
+        android:pathData="M 5.873,12.542C 5.873,12.542 7.148,12.836 7.148,12.836"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__54_res_0x7f080100"
+        android:duration="17"
+        android:startOffset="67"
+        android:propertyName="translateXY"
+        android:pathData="M 7.148,12.836C 7.148,12.836 8.378,13.119 8.378,13.119"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__55_res_0x7f080101"
+        android:duration="17"
+        android:startOffset="83"
+        android:propertyName="translateXY"
+        android:pathData="M 8.378,13.119C 8.378,13.119 9.501,13.378 9.501,13.378"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__56_res_0x7f080102"
+        android:duration="17"
+        android:startOffset="100"
+        android:propertyName="translateXY"
+        android:pathData="M 9.501,13.378C 9.501,13.378 10.488,13.606 10.488,13.606"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__57_res_0x7f080103"
+        android:duration="17"
+        android:startOffset="117"
+        android:propertyName="translateXY"
+        android:pathData="M 10.488,13.606C 10.488,13.606 11.33,13.8 11.33,13.8"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__58_res_0x7f080104"
+        android:duration="17"
+        android:startOffset="133"
+        android:propertyName="translateXY"
+        android:pathData="M 11.33,13.8C 11.33,13.8 12.033,13.962 12.033,13.962"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__59_res_0x7f080105"
+        android:duration="17"
+        android:startOffset="150"
+        android:propertyName="translateXY"
+        android:pathData="M 12.033,13.962C 12.033,13.962 12.608,14.095 12.608,14.095"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__60_res_0x7f080107"
+        android:duration="17"
+        android:startOffset="167"
+        android:propertyName="translateXY"
+        android:pathData="M 12.608,14.095C 12.608,14.095 13.071,14.201 13.071,14.201"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__61_res_0x7f080108"
+        android:duration="17"
+        android:startOffset="183"
+        android:propertyName="translateXY"
+        android:pathData="M 13.071,14.201C 13.071,14.201 13.439,14.286 13.439,14.286"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__62_res_0x7f080109"
+        android:duration="17"
+        android:startOffset="200"
+        android:propertyName="translateXY"
+        android:pathData="M 13.439,14.286C 13.439,14.286 13.726,14.352 13.726,14.352"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__63_res_0x7f08010a"
+        android:duration="17"
+        android:startOffset="217"
+        android:propertyName="translateXY"
+        android:pathData="M 13.726,14.352C 13.726,14.352 13.948,14.403 13.948,14.403"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__64_res_0x7f08010b"
+        android:duration="17"
+        android:startOffset="233"
+        android:propertyName="translateXY"
+        android:pathData="M 13.948,14.403C 13.948,14.403 14.117,14.442 14.117,14.442"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__65_res_0x7f08010c"
+        android:duration="17"
+        android:startOffset="250"
+        android:propertyName="translateXY"
+        android:pathData="M 14.117,14.442C 14.117,14.442 14.244,14.472 14.244,14.472"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__66_res_0x7f08010d"
+        android:duration="17"
+        android:startOffset="267"
+        android:propertyName="translateXY"
+        android:pathData="M 14.244,14.472C 14.244,14.472 14.339,14.494 14.339,14.494"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__67_res_0x7f08010e"
+        android:duration="17"
+        android:startOffset="283"
+        android:propertyName="translateXY"
+        android:pathData="M 14.339,14.494C 14.339,14.494 14.408,14.51 14.408,14.51"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__68_res_0x7f08010f"
+        android:duration="17"
+        android:startOffset="300"
+        android:propertyName="translateXY"
+        android:pathData="M 14.408,14.51C 14.408,14.51 14.458,14.521 14.458,14.521"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__69_res_0x7f080110"
+        android:duration="17"
+        android:startOffset="317"
+        android:propertyName="translateXY"
+        android:pathData="M 14.458,14.521C 14.458,14.521 14.494,14.529 14.494,14.529"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__70_res_0x7f080112"
+        android:duration="17"
+        android:startOffset="333"
+        android:propertyName="translateXY"
+        android:pathData="M 14.494,14.529C 14.494,14.529 14.519,14.535 14.519,14.535"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__71_res_0x7f080113"
+        android:duration="17"
+        android:startOffset="350"
+        android:propertyName="translateXY"
+        android:pathData="M 14.519,14.535C 14.519,14.535 14.535,14.539 14.535,14.539"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__72_res_0x7f080114"
+        android:duration="17"
+        android:startOffset="367"
+        android:propertyName="translateXY"
+        android:pathData="M 14.535,14.539C 14.535,14.539 14.547,14.541 14.547,14.541"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__73_res_0x7f080115"
+        android:duration="17"
+        android:startOffset="383"
+        android:propertyName="translateXY"
+        android:pathData="M 14.547,14.541C 14.547,14.541 14.554,14.543 14.554,14.543"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__74_res_0x7f080116"
+        android:duration="17"
+        android:startOffset="400"
+        android:propertyName="translateXY"
+        android:pathData="M 14.554,14.543C 14.554,14.543 14.558,14.544 14.558,14.544"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__75_res_0x7f080117"
+        android:duration="17"
+        android:startOffset="417"
+        android:propertyName="translateXY"
+        android:pathData="M 14.558,14.544C 14.558,14.544 14.56,14.545 14.56,14.545"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__76_res_0x7f080118"
+        android:duration="17"
+        android:startOffset="433"
+        android:propertyName="translateXY"
+        android:pathData="M 14.56,14.545C 14.56,14.545 14.561,14.545 14.561,14.545"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__77_res_0x7f080119"
+        android:duration="17"
+        android:startOffset="450"
+        android:propertyName="translateXY"
+        android:pathData="M 14.561,14.545C 14.561,14.545 14.562,14.545 14.562,14.545"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__78_res_0x7f08011a"
+        android:duration="17"
+        android:startOffset="467"
+        android:propertyName="translateXY"
+        android:pathData="M 14.562,14.545C 14.562,14.545 14.561,14.545 14.561,14.545"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+    <objectAnimator
+        android:interpolator="@drawable/_ic_anim_search_back_arrow_to_magnifyingglass__79_res_0x7f08011b"
+        android:duration="17"
+        android:startOffset="483"
+        android:propertyName="translateXY"
+        android:pathData="M 14.561,14.545C 14.561,14.545 14.561,14.545 14.561,14.545"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY"/>
+</set>

@@ -1,0 +1,12 @@
+package com.apple.mediaservices.amsuikit.pageview;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import kotlin.Metadata;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes.dex */
+@Retention(RetentionPolicy.CLASS)
+@Metadata(m26486d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0010\u001b\n\u0000\b\u0087\u0002\u0018\u00002\u00020\u0001B\u0000¨\u0006\u0002"}, m26487d2 = {"Lcom/apple/mediaservices/amsuikit/pageview/UnstableWebContainersAPI;", "", "AMSUIKit_release"}, m26488k = 1, m26489mv = {2, 1, 0}, m26491xi = 48)
+public @interface UnstableWebContainersAPI {
+}

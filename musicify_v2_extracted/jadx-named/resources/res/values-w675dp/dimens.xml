@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mini_player_button_size">48dp</dimen>
+    <dimen name="mini_player_inset_button_padding">8dp</dimen>
+    <dimen name="mini_player_max_font_scale">2</dimen>
+    <dimen name="mini_player_max_width">690dp</dimen>
+    <dimen name="mini_player_padding_end">8dp</dimen>
+    <dimen name="mini_player_padding_start">18dp</dimen>
+    <dimen name="mini_player_thumbnail_height">40dp</dimen>
+    <dimen name="mini_player_thumbnail_radius">@dimen/corner_radius_m</dimen>
+    <dimen name="miniplayer_height">64dp</dimen>
+</resources>

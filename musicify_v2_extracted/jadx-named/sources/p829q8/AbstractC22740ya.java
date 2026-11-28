@@ -1,0 +1,55 @@
+package p829q8;
+
+import android.text.SpannableString;
+import android.view.View;
+import androidx.appcompat.widget.LinearLayoutCompat;
+import androidx.databinding.InterfaceC8877f;
+import androidx.databinding.ViewDataBinding;
+import com.apple.android.music.common.views.CustomTextView;
+
+/* JADX INFO: renamed from: q8.ya */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class AbstractC22740ya extends ViewDataBinding {
+
+    /* JADX INFO: renamed from: X */
+    public final AbstractC22372d7 f75654X;
+
+    /* JADX INFO: renamed from: Y */
+    public final LinearLayoutCompat f75655Y;
+
+    /* JADX INFO: renamed from: Z */
+    public final CustomTextView f75656Z;
+
+    /* JADX INFO: renamed from: a0 */
+    public final CustomTextView f75657a0;
+
+    /* JADX INFO: renamed from: b0 */
+    public SpannableString f75658b0;
+
+    /* JADX INFO: renamed from: c0 */
+    public String f75659c0;
+
+    /* JADX INFO: renamed from: d0 */
+    public boolean f75660d0;
+
+    /* JADX INFO: renamed from: e0 */
+    public Float f75661e0;
+
+    /* JADX INFO: renamed from: f0 */
+    public View.OnClickListener f75662f0;
+
+    /* JADX INFO: renamed from: g0 */
+    public String f75663g0;
+
+    /* JADX INFO: renamed from: h0 */
+    public int f75664h0;
+
+    public AbstractC22740ya(InterfaceC8877f interfaceC8877f, View view, AbstractC22372d7 abstractC22372d7, LinearLayoutCompat linearLayoutCompat, CustomTextView customTextView, CustomTextView customTextView2) {
+        super(interfaceC8877f, view, 1);
+        this.f75654X = abstractC22372d7;
+        this.f75655Y = linearLayoutCompat;
+        this.f75656Z = customTextView;
+        this.f75657a0 = customTextView2;
+    }
+}

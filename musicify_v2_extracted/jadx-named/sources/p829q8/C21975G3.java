@@ -1,0 +1,164 @@
+package p829q8;
+
+import android.view.View;
+import android.widget.LinearLayout;
+import androidx.databinding.InterfaceC8877f;
+import androidx.databinding.ViewDataBinding;
+import com.apple.android.music.R;
+import com.apple.android.music.common.InterfaceC11571R0;
+import com.apple.android.music.common.recyclerview.AbsolutePeekCarousel;
+import com.apple.android.music.model.PageModule;
+import com.apple.android.music.playback.C13449BR;
+import p637f8.InterfaceC18421g;
+
+/* JADX INFO: renamed from: q8.G3 */
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C21975G3 extends AbstractC21958F3 {
+
+    /* JADX INFO: renamed from: e0 */
+    public static final ViewDataBinding.C8869f f71696e0;
+
+    /* JADX INFO: renamed from: b0 */
+    public final AbstractC22148Q6 f71697b0;
+
+    /* JADX INFO: renamed from: c0 */
+    public final AbsolutePeekCarousel f71698c0;
+
+    /* JADX INFO: renamed from: d0 */
+    public long f71699d0;
+
+    static {
+        ViewDataBinding.C8869f c8869f = new ViewDataBinding.C8869f(3);
+        f71696e0 = c8869f;
+        c8869f.m11700a(0, new String[]{"header_section_a_shows"}, new int[]{2}, new int[]{R.layout.header_section_a_shows});
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C21975G3(InterfaceC8877f interfaceC8877f, View view) {
+        super(interfaceC8877f, view, 1);
+        Object[] objArrM11671C = ViewDataBinding.m11671C(interfaceC8877f, view, 3, f71696e0, null);
+        this.f71699d0 = -1L;
+        AbstractC22148Q6 abstractC22148Q6 = (AbstractC22148Q6) objArrM11671C[2];
+        this.f71697b0 = abstractC22148Q6;
+        if (abstractC22148Q6 != null) {
+            abstractC22148Q6.f31024l = this;
+        }
+        ((LinearLayout) objArrM11671C[0]).setTag(null);
+        AbsolutePeekCarousel absolutePeekCarousel = (AbsolutePeekCarousel) objArrM11671C[1];
+        this.f71698c0 = absolutePeekCarousel;
+        absolutePeekCarousel.setTag(null);
+        view.setTag(R.id.dataBinding, this);
+        mo11697x();
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    /* JADX INFO: renamed from: S */
+    public final boolean mo11682S(int i10, int i11, Object obj) {
+        if (i10 != 0) {
+            return false;
+        }
+        if (i11 != 0) {
+            return false;
+        }
+        synchronized (this) {
+            this.f71699d0 |= 1;
+        }
+        return true;
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    /* JADX INFO: renamed from: j0 */
+    public final boolean mo11688j0(int i10, Object obj) {
+        if (95 == i10) {
+            this.f71617Y = (InterfaceC11571R0) obj;
+            synchronized (this) {
+                this.f71699d0 |= 2;
+            }
+            notifyPropertyChanged(95);
+            m11684b0();
+            return true;
+        }
+        if (420 == i10) {
+            this.f71618Z = (InterfaceC18421g) obj;
+            synchronized (this) {
+                this.f71699d0 |= 4;
+            }
+            notifyPropertyChanged(C13449BR.structureController);
+            m11684b0();
+            return true;
+        }
+        if (336 == i10) {
+            this.f71619a0 = ((Integer) obj).intValue();
+            synchronized (this) {
+                this.f71699d0 |= 8;
+            }
+            notifyPropertyChanged(336);
+            m11684b0();
+            return true;
+        }
+        if (92 != i10) {
+            return false;
+        }
+        PageModule pageModule = (PageModule) obj;
+        m11695n0(0, pageModule);
+        this.f71616X = pageModule;
+        synchronized (this) {
+            this.f71699d0 |= 1;
+        }
+        notifyPropertyChanged(92);
+        m11684b0();
+        return true;
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    /* JADX INFO: renamed from: l */
+    public final void mo11691l() {
+        long j10;
+        synchronized (this) {
+            j10 = this.f71699d0;
+            this.f71699d0 = 0L;
+        }
+        InterfaceC11571R0 interfaceC11571R0 = this.f71617Y;
+        InterfaceC18421g interfaceC18421g = this.f71618Z;
+        int i10 = this.f71619a0;
+        PageModule pageModule = this.f71616X;
+        long j11 = 18 & j10;
+        long j12 = 29 & j10;
+        if ((j10 & 17) != 0) {
+            this.f71697b0.mo28714o0(pageModule);
+        }
+        if (j11 != 0) {
+            this.f71697b0.mo28715p0(interfaceC11571R0);
+        }
+        if (j12 != 0) {
+            C21972G0.m28607E((InterfaceC22696w0) this.f31023k, this.f71698c0, pageModule, interfaceC18421g, null, C13449BR.sideImage, i10);
+        }
+        this.f71697b0.m11692m();
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    /* JADX INFO: renamed from: v */
+    public final boolean mo11696v() {
+        synchronized (this) {
+            try {
+                if (this.f71699d0 != 0) {
+                    return true;
+                }
+                return this.f71697b0.mo11696v();
+            } catch (Throwable th2) {
+                throw th2;
+            }
+        }
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    /* JADX INFO: renamed from: x */
+    public final void mo11697x() {
+        synchronized (this) {
+            this.f71699d0 = 16L;
+        }
+        this.f71697b0.mo11697x();
+        m11684b0();
+    }
+}

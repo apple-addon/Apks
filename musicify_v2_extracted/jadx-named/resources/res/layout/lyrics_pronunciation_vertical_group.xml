@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/lyrics_pronunciation_vertical_container"
+    android:tag="layout/lyrics_pronunciation_vertical_group_0"
+    android:paddingTop="0dp"
+    android:paddingBottom="@dimen/lyrics_pronunciation_line_break_padding_vert"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:layout_margin="0dp"
+    android:baselineAligned="false"
+    android:paddingStart="0dp"
+    android:paddingEnd="0dp"/>

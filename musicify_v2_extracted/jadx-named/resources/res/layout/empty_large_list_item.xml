@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:tag="layout/empty_large_list_item_0"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/small_list_image_height"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
+    android:paddingStart="@dimen/default_padding">
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/divider"
+        style="@style/Divider"/>
+</LinearLayout>

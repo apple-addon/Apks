@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="listen_now_friends_image_translation_width">-30dp</dimen>
+    <dimen name="search_fragment_end_margin">@dimen/endMargin</dimen>
+    <dimen name="search_fragment_start_margin">@dimen/endMargin</dimen>
+    <dimen name="unsubscribed_upsell_margin">24dp</dimen>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:tag="layout/search_list_hint_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/padding_20"
+    android:paddingEnd="@dimen/padding_20">
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@+id/list_left_icon"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/search_mag_icon"
+        android:contentDescription="@string/search"
+        app:tint="@color/label_color"
+        app:tintMode="src_in"/>
+    <com.apple.android.music.common.views.CustomTextView
+        android:gravity="start|center_vertical"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/list_title"
+        android:tag="binding_2"
+        android:background="?attr/selectableItemBackground"
+        android:paddingTop="14dp"
+        android:paddingBottom="13dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:maxLines="2"
+        android:textDirection="anyRtl"
+        android:textAlignment="viewStart"
+        android:layout_marginStart="8dp"
+        style="@style/Callout"/>
+</LinearLayout>

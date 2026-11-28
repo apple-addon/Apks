@@ -1,0 +1,18 @@
+package com.google.android.exoplayer2.util;
+
+import android.os.Handler;
+import android.os.Looper;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes4.dex */
+public interface Clock {
+    public static final Clock DEFAULT = new SystemClock();
+
+    HandlerWrapper createHandler(Looper looper, Handler.Callback callback);
+
+    long elapsedRealtime();
+
+    void sleep(long j10);
+
+    long uptimeMillis();
+}

@@ -1,0 +1,20 @@
+package com.apple.mediaservices.amskit;
+
+import com.google.android.gms.internal.measurement.C17167h0;
+import kotlin.Metadata;
+import p679hi.InterfaceC18961a;
+
+/* JADX INFO: compiled from: MusicApp */
+/* JADX INFO: loaded from: classes3.dex */
+@Metadata(m26486d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u0006\b\u0086\u0081\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006¨\u0006\u0007"}, m26487d2 = {"Lcom/apple/mediaservices/amskit/BillingMode;", "", "<init>", "(Ljava/lang/String;I)V", "PlayStore", "Apple", "None", "AMSKit_fullRelease"}, m26488k = 1, m26489mv = {2, 1, 0}, m26491xi = 48)
+public enum BillingMode {
+    PlayStore,
+    Apple,
+    None;
+
+    private static final /* synthetic */ InterfaceC18961a $ENTRIES = C17167h0.m21477e(values());
+
+    public static InterfaceC18961a<BillingMode> getEntries() {
+        return $ENTRIES;
+    }
+}

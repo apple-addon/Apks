@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:layout="@layout/preference_category_custom"
+        android:key="@string/KEY_CATEGORY_ACCOUNT">
+        <Preference
+            android:title="@string/sign_in"
+            android:key="@string/KEY_CATEGORY_LOGIN"/>
+        <PreferenceScreen android:layout="@layout/divider_line"/>
+    </PreferenceCategory>
+</PreferenceScreen>

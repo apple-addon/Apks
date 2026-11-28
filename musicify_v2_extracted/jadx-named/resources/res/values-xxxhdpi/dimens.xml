@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="family_invite_text_size">17sp</dimen>
+    <dimen name="familyinvite_margintop">100dp</dimen>
+</resources>

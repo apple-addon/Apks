@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatRadioButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:id="@android:id/checkbox"
+    android:background="@null"
+    android:padding="0dp"
+    android:focusable="false"
+    android:clickable="false"
+    android:layout_width="32dp"
+    android:layout_height="wrap_content"
+    android:checked="true"/>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckBoxPreference
+        android:key="@string/KEY_DOLBY_ATMOS_AUTOMATIC_PREFERENCE"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="true"/>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_HIGH_EFFICIENCY_PREFERENCE_DIVIDER"/>
+    <CheckBoxPreference
+        android:key="@string/KEY_DOLBY_ATMOS_ALWAYS_ON_PREFERENCE"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory android:layout="@layout/divider_line"/>
+    <CheckBoxPreference
+        android:key="@string/KEY_DOLBY_ATMOS_OFF_PREFERENCE"
+        android:widgetLayout="@layout/radiobutton_preference_layout"
+        android:defaultValue="false"/>
+    <PreferenceCategory
+        android:layout="@layout/divider_line"
+        android:key="@string/KEY_LOSSLESS_PREFERENCE_DIVIDER"/>
+    <Preference android:key="@string/KEY_DOLBY_ATMOS_MOUSEPRINT_PREFERENCE"/>
+</PreferenceScreen>

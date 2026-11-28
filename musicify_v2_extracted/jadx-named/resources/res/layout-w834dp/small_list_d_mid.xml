@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout-w834dp/small_list_d_mid_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <com.apple.android.music.common.views.CustomTextView
+        android:textColor="@color/system_gray"
+        android:id="@+id/album_name"
+        android:tag="binding_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_centerVertical="true"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        style="@style/SmallListATitleStyle"/>
+</FrameLayout>

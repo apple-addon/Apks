@@ -1,0 +1,55 @@
+syntax = "proto3";
+package apns.websocket;
+
+import "apns-ws-connect.proto";
+import "apns-ws-push.proto";
+import "apns-ws-channel-subscription.proto";
+import "apns-ws-jwt.proto";
+
+// Messages the client sends to server
+message WebClientToServerMessage {
+  oneof message {
+    // The channel subscription request a client will send for both subscriptions and unsubscriptions
+    WebChannelSubscriptionsRequest channel_subscription_request = 1;
+    // Push acknowledgement from a client to the server
+    WebPushAcknowledgementMessage push_acknowledgment_message = 2;
+    // Web filter message to indicate interest in push topics
+    WebFilterMessage web_filter_message = 3;
+
+    // // Bootstrap request that sets up web client for participating in a FaceTime call
+    // WebBootstrapRequest web_bootstrap_request = 4;
+    // // Web query request to gather information about queried URIs
+    // WebQueryRequest web_query_request = 5;
+
+    // The reverse push message from client
+    WebClientPushMessage reverse_push_message = 6;
+    // The jwt request message from client
+    WebJwtRequestMessage jwt_request_message = 7;
+  }
+}
+
+// Messages the server sends to client
+message ServerToWebClientMessage {
+  oneof message {
+    // The connection response sent to client regarding status of connection
+    // Will send as part of HTTP payload on failures, or write to websocket on successful connection
+    WebConnectionResponseMessage connection_response_message = 1;
+    // The push message that will be sent from provider to client
+    WebPushMessage push_message = 2;
+    // The channel subscription response for failed subscription requests or to send feedback for channels
+    WebChannelSubscriptionsResponse channel_subscription_response = 3;
+    // The channel subscription update regarding a subscription of a channel
+    WebChannelSubscriptionsUpdate channel_subscription_update = 4;
+    
+    // // The bootstrap response sent to client for participating in a Facetime call
+    // WebBootstrapResponse web_bootstrap_response = 5;
+    // // The query response containing info queried from IDS regardin queried URIs
+    // WebQueryResponse web_query_response = 6;
+    
+    // Push acknowledgement from a server to the client
+    AcknowledgementMessage push_acknowledgment_message = 7;
+    // JWT response message from server
+    WebJwtResponseMessage jwt_response = 8;
+
+  }
+}
