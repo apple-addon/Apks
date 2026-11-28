@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.base.FastLayout style="@style/AnalysisRow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastLayout android:paddingRight="8.0dip" android:clipChildren="false" android:layout_height="wrap_content" w:layout_widthPercent="50.0%" w:layout_consumeSpace="horizontal">
+        <TextView android:id="@id/analysis_label1" style="@style/AnalysisRowLabel" />
+        <TextView android:id="@id/analysis_value1" style="@style/AnalysisRowValue" />
+    </com.auris.widget.base.FastLayout>
+    <com.auris.widget.base.FastLayout android:clipChildren="false" android:layout_height="wrap_content" w:layout_widthPercent="50.0%" w:layout_consumeSpace="horizontal">
+        <TextView android:id="@id/analysis_label2" style="@style/AnalysisRowLabel" />
+        <TextView android:id="@id/analysis_value2" style="@style/AnalysisRowValue" />
+    </com.auris.widget.base.FastLayout>
+</com.auris.widget.base.FastLayout>

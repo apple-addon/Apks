@@ -1,0 +1,62 @@
+.class public abstract Lׅ/th1;
+.super Ljava/lang/Object;
+.source "_"
+
+# interfaces
+.implements Lׅ/rh1;
+.implements Lׅ/ph1;
+
+
+# instance fields
+.field public final B:Lׅ/ph1;
+
+
+# direct methods
+.method public constructor <init>(Lׅ/ph1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lׅ/th1;->B:Lׅ/ph1;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic F0(Ljava/lang/String;)Lׅ/ph1;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return-object p1
+.end method
+
+.method public final J()Lׅ/ph1;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lׅ/th1;->B:Lׅ/ph1;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public synthetic c0()Lׅ/th1;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="_3gp_24dp" />
+    <item type="drawable" name="aac_24dp" />
+    <item type="drawable" name="aiff_24dp" />
+    <item type="drawable" name="ape_24dp" />
+    <item type="drawable" name="dff_24dp" />
+    <item type="drawable" name="dsf_24dp" />
+    <item type="drawable" name="flac_24dp" />
+    <item type="drawable" name="flv_24dp" />
+    <item type="drawable" name="m4a_24dp" />
+    <item type="drawable" name="mka_24dp" />
+    <item type="drawable" name="mp3_24dp" />
+    <item type="drawable" name="mp4_24dp" />
+    <item type="drawable" name="mpc_24dp" />
+    <item type="drawable" name="mpga_24dp" />
+    <item type="drawable" name="ogg_24dp" />
+    <item type="drawable" name="opus_24dp" />
+    <item type="drawable" name="question_24dp" />
+    <item type="drawable" name="tak_24dp" />
+    <item type="drawable" name="tta_24dp" />
+    <item type="drawable" name="stream_24dp" />
+    <item type="drawable" name="wav_24dp" />
+    <item type="drawable" name="wma_24dp" />
+    <item type="drawable" name="wv_24dp" />
+    <item type="drawable" name="it_24dp" />
+    <item type="drawable" name="mod_24dp" />
+    <item type="drawable" name="mptm_24dp" />
+    <item type="drawable" name="s3m_24dp" />
+    <item type="drawable" name="webm_24dp" />
+    <item type="drawable" name="xm_24dp" />
+</resources>

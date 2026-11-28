@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/pref_about"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:z="http://schemas.android.com/apk/res-auto" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.audioplayer.preference.AurAudioLogoPreference />
+    <Preference android:title="@string/pref_version" android:key="about_version" />
+    <com.auris.audioplayer.preference.UberLevelPref android:clickable="true" android:key="uber_level" />
+    <PreferenceCategory android:title="@string/pref_update" android:key="updates">
+        <com.auris.audioplayer.preference.MultilineSwitchPreference android:title="@string/pref_check_updates" android:key="check_updates" android:summary="@string/pref_summary_check_updates" w:skipSearch="true" />
+        <com.auris.audioplayer.preference.MultilineSwitchPreference android:title="@string/pref_check_beta_updates" android:key="check_beta_updates" android:dependency="check_updates" w:skipSearch="true" />
+        <com.auris.audioplayer.preference.ProgressPreference android:persistent="false" android:title="@string/pref_check_udpate_now" android:key="check_update" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pref_other" android:key="other">
+        <PreferenceScreen android:title="@string/pref_visit_site" android:key="visit_site_about" w:skipSearch="play,huawei">
+            <intent android:action="android.intent.action.VIEW" android:data="http://aurisapp.com/" />
+        </PreferenceScreen>
+        <com.auris.audioplayer.preference.RedirectPreference android:title="@string/pref_translations" android:key="translations" w:target="translations" />
+        <Preference android:title="@string/pref_open_source_licenses" android:key="oss">
+            <intent android:targetPackage="@string/edition_pak_name" android:targetClass="com.auris.audioplayer.preference.SettingsLicenseActivity" />
+        </Preference>
+        <PreferenceScreen android:title="@string/pref_privacy_policy" android:key="privacy" w:skipSearch="true" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pref_addons" android:key="addons" />
+</PreferenceScreen>

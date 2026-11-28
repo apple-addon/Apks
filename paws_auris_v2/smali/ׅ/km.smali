@@ -1,0 +1,14 @@
+.class public interface abstract Lׅ/km;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# virtual methods
+.method public abstract D(Lcom/auris/widget/player/ColorCircleSelector;II)V
+.end method
+
+.method public abstract Z0()I
+.end method
+
+.method public abstract q()I
+.end method

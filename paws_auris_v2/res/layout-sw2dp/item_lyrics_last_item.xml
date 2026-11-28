@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.list.ItemSceneFastLayout style="?ItemEmptyList"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastTextView android:id="@id/item_empty_list_text" style="?ItemLastLyricsItemText" />
+    <SceneParams w:scene="@id/scene_unsync" style="?ItemLastLyricsItemText_scene_unsync" />
+</com.auris.widget.list.ItemSceneFastLayout>

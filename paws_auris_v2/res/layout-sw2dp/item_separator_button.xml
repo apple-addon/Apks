@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.SeparatorItemView style="?SeparatorWithButton"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastTextView android:id="@id/title" style="?SeparatorWithButtonTitle" />
+    <com.auris.widget.base.FastButton android:id="@id/line2" style="?SeparatorWithButtonButton" />
+    <com.auris.widget.base.NonOverlappingView style="?SeparatorLine" />
+</com.auris.widget.player.list.SeparatorItemView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clipChildren="false" android:layout_width="@dimen/sdk_pay_coupon_item_width" android:layout_height="@dimen/sdk_pay_coupon_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/sdk_pay_coupon_item_container" android:background="@drawable/sdk_pay_coupon_list_item_background" android:padding="@dimen/sdk_pay_spacer_s" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/sdk_pay_coupon_icon_bg" android:background="@drawable/sdk_pay_coupon_item_bg" android:layout_width="@dimen/sdk_pay_coupon_item_icon_size" android:layout_height="@dimen/sdk_pay_coupon_item_icon_size">
+            <ImageView android:layout_gravity="center" android:id="@id/sdk_pay_coupon_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sdk_pay_ic_coupon_item" android:importantForAccessibility="no" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sdk_pay_spacer_xs" android:layout_marginRight="@dimen/sdk_pay_spacer_xs" android:layout_weight="1.0">
+            <TextView android:textColor="?sdk_pay_text_primary" android:id="@id/sdk_pay_coupon_item_nominal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" style="@style/SdkPaySubheadline20" />
+            <TextView android:textColor="?sdk_pay_text_primary" android:ellipsize="end" android:id="@id/sdk_pay_coupon_item_interval" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:importantForAccessibility="no" style="@style/SdkPayCaptions.Caption20" />
+        </LinearLayout>
+        <ru.rustore.sdk.pay.internal.presentation.ui.view.SdkPaySwitchView android:layout_gravity="center_vertical" android:id="@id/sdk_pay_coupon_item_switch" android:layout_width="@dimen/sdk_pay_switch_width" android:layout_height="@dimen/sdk_pay_switch_height" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:layout_gravity="start|bottom" android:id="@id/sdk_pay_coupon_item_first_purchase" android:background="@drawable/sdk_pay_coupon_first_purchase_badge" android:paddingLeft="@dimen/sdk_pay_spacer_xs" android:paddingTop="@dimen/sdk_pay_spacer_xxs" android:paddingRight="@dimen/sdk_pay_spacer_xs" android:paddingBottom="@dimen/sdk_pay_spacer_xxs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/sdk_pay_coupon_first_purchase_badge_height" android:text="@string/sdk_pay_coupon_first_purchase" android:maxLines="1" android:translationY="@dimen/sdk_pay_coupon_first_purchase_badge_offset_y" android:importantForAccessibility="no" android:layout_marginStart="@dimen/sdk_pay_spacer_s" style="@style/sdk_pay_caption_caption10_first_purchase" />
+</FrameLayout>

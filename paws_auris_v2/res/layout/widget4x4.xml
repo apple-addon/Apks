@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@android:id/background" style="@style/Widget4x4Layout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/widget4x4_inner" />
+</RelativeLayout>

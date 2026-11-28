@@ -1,0 +1,8 @@
+.class public interface abstract Lׅ/ee1;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# virtual methods
+.method public abstract В(Ljava/io/FileReader;Ljava/lang/String;)[Lׅ/iq;
+.end method

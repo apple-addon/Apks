@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.TextItemView style="?ItemEqPreset"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.player.FrequencyResponseScroller android:id="@id/frs" android:importantForAccessibility="no" style="?ItemPopupListFrs" />
+    <com.auris.widget.base.BusActionButton android:id="@id/lock" style="?ItemEqPresetLock" />
+    <com.auris.widget.base.FastCheckBoxOnly android:id="@id/select_box" style="?ItemEqPresetSelectBox" />
+    <com.auris.audioplayer.widget.MarqueeFastTextView android:id="@id/title" style="?ItemEqPresetTitle_2line" />
+    <com.auris.widget.base.FastTextView android:id="@id/line2" style="?ItemEqPresetLine2_2line" />
+</com.auris.widget.player.list.TextItemView>

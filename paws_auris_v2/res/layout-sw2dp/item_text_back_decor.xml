@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.player.list.BackDecorItemView android:id="@id/item_back_decor" style="?ItemTextBackDecor"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.BusActionButton android:id="@id/title" w:busId="@id/list" w:msgId="@id/cmd_list_up_nav" w:disableForStateBusId="@id/list" w:disableForStateId="@id/state_list_selection_mode" style="?ItemTextBackDecorTitle" />
+    <com.auris.widget.base.SceneParams w:scene="@id/scene_header_back_decor" style="?ItemTextBackDecorTitle_scene_header_back_decor" />
+</com.auris.widget.player.list.BackDecorItemView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.base.FastLayout style="@style/AnalysisRow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/excl_16dp" android:tint="?android:textColorPrimary" w:layout_consumeSpace="horizontal" />
+    <TextView android:textAppearance="?Text" android:id="@id/analysis_value1" android:layout_width="wrap_content" android:layout_height="wrap_content" w:layout_consumeSpace="vertical|reset_horizontal" />
+</com.auris.widget.base.FastLayout>

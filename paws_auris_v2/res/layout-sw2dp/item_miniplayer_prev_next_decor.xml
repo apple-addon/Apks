@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.widget.base.FastLayoutWithViewCacheOpt style="?ItemMiniplayerPrevNextDecorLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastTextView style="?ItemMiniplayerPrevNextDecorText" />
+</com.auris.widget.base.FastLayoutWithViewCacheOpt>

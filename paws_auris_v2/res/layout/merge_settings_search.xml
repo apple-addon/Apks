@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auris.audioplayer.preference.SettingsSearchLayout style="@style/SettingsSearchLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <com.auris.widget.base.FastLayout android:id="@id/search_content" style="@style/SettingsSearchContent">
+        <com.auris.widget.list.PowerList android:id="@id/search_list" style="@style/SettingsSearchList" />
+    </com.auris.widget.base.FastLayout>
+    <SceneParams android:visibility="visible" w:scene="@id/scene_search" />
+    <com.auris.widget.base.FastLayout android:id="@id/search_panel" style="@style/SettingsSearchPanel">
+        <com.auris.widget.base.FastButton android:id="@id/search_back_button" android:contentDescription="@string/close" style="@style/SettingsSearchBackButton" />
+        <com.auris.widget.base.FastButton android:id="@id/search_close_button" android:contentDescription="@string/clear" style="@style/SettingsSearchCloseButton" />
+        <com.auris.audioplayer.preference.SearchEditText android:id="@id/search_edit" android:hint="@string/search" style="@style/SettingsSearchEdit" />
+    </com.auris.widget.base.FastLayout>
+    <SceneParams w:scene="@id/scene_search" style="@style/SettingsSearchPanel_scene_search" />
+</com.auris.audioplayer.preference.SettingsSearchLayout>

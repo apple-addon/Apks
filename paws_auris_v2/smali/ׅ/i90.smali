@@ -1,0 +1,32 @@
+.class public abstract Lׅ/i90;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# static fields
+.field public static final В:Ljava/util/Set;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    const-string v0, "android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER"
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    sput-object v0, Lׅ/i90;->В:Ljava/util/Set;
+
+    .line 8
+    .line 9
+    return-void
+.end method
