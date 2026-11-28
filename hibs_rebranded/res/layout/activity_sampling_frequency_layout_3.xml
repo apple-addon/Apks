@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:sampling="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3" />
+        <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/enableforekate" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="10.0dp" sampling:user_line_bottom_long="true" sampling:user_line_top_show="true" sampling:user_text="@string/equalizer_up" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+        <ListView android:id="@id/sampling_frequency_list" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:drawSelectorOnTop="false" android:paddingStart="15.0dp" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

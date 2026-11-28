@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/background_fragment_3" android:layout_width="match_parent" android:layout_height="104.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textSize="14.0sp" android:textColor="#cccccc" android:gravity="center" android:id="@id/membercenter_buy" android:background="@drawable/dingfan_selector_membercenter_buy_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0px" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="16.0sp" android:textColor="#ff6300" android:id="@id/membercenter_money" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0px" android:layout_toLeftOf="@id/membercenter_buy" android:layout_centerVertical="true" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_centerVertical="true">
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/membercenter_month" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/red" android:id="@id/membercenter_explain" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/membercenter_month" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </LinearLayout>
+</RelativeLayout>

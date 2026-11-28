@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:more="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/play_bar_layout">
+            <com.google.android.material.appbar.AppBarLayout android:id="@id/layout_appbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/layout_collapsingtoolbarlayout" android:layout_width="match_parent" android:layout_height="match_parent" more:contentScrim="@color/skin_album_head_background" more:layout_collapseParallaxMultiplier="0.7" more:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" more:layout_collapseMode="parallax">
+                        <ImageView android:id="@id/online_albuminfo_bg_big" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                    </FrameLayout>
+                    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" more:layout_collapseMode="pin">
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="200.0dp" android:layout_marginStart="30.0dp">
+                            <ImageView android:id="@id/online_albuminfo_album_pic" android:layout_width="130.0dp" android:layout_height="130.0dp" android:layout_marginLeft="@dimen/listview_items_padding_left_top" android:layout_marginBottom="10.0dp" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:layout_alignParentBottom="true" />
+                            <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="17.0sp" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/online_albuminfo_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0px" android:singleLine="true" android:layout_toRightOf="@id/online_albuminfo_album_pic" android:layout_alignTop="@id/online_albuminfo_album_pic" android:alpha="1.0" />
+                            <TextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/online_albuminfo_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_toRightOf="@id/online_albuminfo_album_pic" android:layout_below="@id/online_albuminfo_name" android:alpha="0.75" />
+                            <ImageView android:id="@id/online_albuminfo_hifimusic" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="30.0dp" android:layout_marginLeft="16.0px" android:layout_marginBottom="15.0dp" android:src="@drawable/tidal_tall_white_rgb" android:scaleType="centerInside" android:layout_toRightOf="@id/online_albuminfo_album_pic" android:layout_alignParentBottom="true" skin:enable="true" />
+                            <ImageButton android:id="@id/online_albuminfo_play" android:background="@null" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/listview_items_padding_left_top" android:layout_marginBottom="10.0dp" android:src="@drawable/skin_selector_list_btn_playall" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" skin:enable="true" />
+                        </RelativeLayout>
+                    </FrameLayout>
+                    <androidx.appcompat.widget.Toolbar android:id="@id/layout_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentInsetStart="0.0dp" more:contentInsetStart="0.0dp" more:layout_collapseMode="pin">
+                        <ImageButton android:id="@id/btn_nav_back" android:background="@null" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/skin_selector_btn_nav_back_white" android:contentDescription="@string/cd_back" />
+                        <TextView android:textSize="17.0sp" android:textColor="@color/white_00" android:gravity="center" android:id="@id/layout_toolbar_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                    </androidx.appcompat.widget.Toolbar>
+                </com.google.android.material.appbar.CollapsingToolbarLayout>
+            </com.google.android.material.appbar.AppBarLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" more:layout_behavior="@string/appbar_scrolling_view_behavior">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.auraudio.music.dingfang.MoreTextView android:id="@id/online_albuminfo_introduction" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" more:maxLine="3" more:textColor="@color/skin_primary_text" more:textSize="@dimen/i5_listview_twotext" skin:enable="true" />
+                </LinearLayout>
+                <ListView android:id="@id/online_albuminfo_listview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:nestedScrollingEnabled="true" />
+            </RelativeLayout>
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+        <ImageButton android:id="@id/online_albuminfo_search" android:background="@null" android:visibility="gone" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/search" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentRight="true" skin:enable="true" />
+        <RelativeLayout android:id="@id/play_bar_layout" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" android:layout_alignParentBottom="true" />
+        <ProgressBar android:id="@id/progressbar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

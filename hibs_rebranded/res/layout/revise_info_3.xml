@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/head_layout" layout="@layout/widget_head_activity_3" />
+        <ProgressBar android:id="@id/pgb" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <FrameLayout android:id="@id/reviceinfo" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/head_layout" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

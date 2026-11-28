@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container_nav_head" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="25.0dp" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/imgb_nav_back_f" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="30.0dp" android:paddingEnd="5.0dp">
+        <ImageButton android:id="@id/imgb_nav_back" android:background="@color/transparent" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/cayin_back_image" android:scaleType="centerCrop" android:layout_centerVertical="true" android:contentDescription="@string/cd_back" android:layout_alignParentStart="true" skin:enable="true" />
+        <ImageButton android:id="@id/imgb_nav_setting" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_selector_btn_nav_settings" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toLeftOf="@id/imgb_nav_setting" android:layout_toRightOf="@id/imgb_nav_back">
+            <ImageView android:layout_gravity="center" android:id="@id/imgv_nav_icon" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="25.0dp" android:layout_marginRight="5.0dp" android:scaleType="centerInside" />
+            <com.auraudio.music.ui.widgets.MarqueeTextView android:textSize="@dimen/strage_text_size" android:textColor="@color/skin_activity_title" android:gravity="center" android:id="@id/tv_nav_title" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

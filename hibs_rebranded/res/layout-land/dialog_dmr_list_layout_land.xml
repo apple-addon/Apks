@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="left|bottom" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:layout_gravity="end|bottom" android:orientation="vertical" android:id="@id/container_content_resouse" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <FrameLayout android:id="@id/container_title" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10.0dp">
+                <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dmr_title" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/tv_no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_marginStart="6.0dp" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/container_save" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pop_ic_save_nor" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginRight="14.0dp" android:text="@string/search_devices" skin:enable="true" />
+            </LinearLayout>
+        </FrameLayout>
+        <View android:id="@id/viewline" android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/container_title" skin:enable="true" />
+        <Button android:textSize="15.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/l_cancle" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="match_parent" android:layout_height="52.0dp" android:text="@string/dialog_close" android:layout_alignParentBottom="true" android:textAllCaps="false" skin:enable="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/contentlayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/l_cancle" android:layout_below="@id/viewline">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

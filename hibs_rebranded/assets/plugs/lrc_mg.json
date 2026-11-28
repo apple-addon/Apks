@@ -1,0 +1,33 @@
+{
+  "id": "lrc_migu",
+  "name": "GI",
+  "type": "lrc",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://m.music.migu.cn/migu/remoting/scr_search_tag?rows=5&type=2&keyword={keyword}&pgc=1",
+    "method": "GET",
+    "headers": {
+      "Referer": "https://m.music.migu.cn/v3/search",
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+    },
+    "parser": {
+      "type": "json",
+      "listPath": "musics",
+      "urlPath": "copyrightId"
+    }
+  },
+  "detail": {
+    "url": "https://music.migu.cn/v3/music/player/getLyrics?copyrightId={id}",
+    "method": "GET",
+    "headers": {
+      "Referer": "https://music.migu.cn/v3/music/player/audio",
+      "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+    },
+    "parser": {
+      "type": "json",
+      "listPath": ".",
+      "urlPath": "lyric"
+    }
+  }
+}

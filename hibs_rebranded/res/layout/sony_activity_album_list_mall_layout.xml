@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include layout="@layout/widget_head_activity_3" />
+            </FrameLayout>
+            <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" skin:enable="true">
+                <ProgressBar android:id="@id/singerclassify_mBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <LinearLayout android:id="@id/sort_album_layout" android:background="@color/skin_head" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/sort_album_tv" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="按推荐" android:layout_weight="1.0" skin:enable="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/category_select" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="全部分类" android:layout_weight="1.0" skin:enable="true" />
+                </LinearLayout>
+                <ListView android:id="@id/singerclassify_lv" android:paddingLeft="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:layout_below="@id/sort_album_layout" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

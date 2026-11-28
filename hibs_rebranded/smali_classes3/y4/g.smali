@@ -1,0 +1,538 @@
+.class public Ly4/g;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ly4/g$d;,
+        Ly4/g$c;,
+        Ly4/g$a;,
+        Ly4/g$b;
+    }
+.end annotation
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "Name"
+    .end annotation
+.end field
+
+.field private b:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "ServerId"
+    .end annotation
+.end field
+
+.field private c:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "Id"
+    .end annotation
+.end field
+
+.field private d:Ljava/lang/Long;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "RunTimeTicks"
+    .end annotation
+.end field
+
+.field private e:Ljava/lang/Boolean;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "IsFolder"
+    .end annotation
+.end field
+
+.field private f:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "Type"
+    .end annotation
+.end field
+
+.field private g:Ly4/g$d;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "UserData"
+    .end annotation
+.end field
+
+.field private h:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "Artists"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private i:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "ArtistItems"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ly4/g$b;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private j:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "Composers"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "*>;"
+        }
+    .end annotation
+.end field
+
+.field private k:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "AlbumArtist"
+    .end annotation
+.end field
+
+.field private l:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "AlbumArtists"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ly4/g$a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private m:Ly4/g$c;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "ImageTags"
+    .end annotation
+.end field
+
+.field private n:Ljava/util/List;
+    .annotation runtime Lcom/google/gson/annotations/SerializedName;
+        value = "BackdropImageTags"
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "*>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public A(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->f:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public B(Ly4/g$d;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->g:Ly4/g$d;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public a()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->k:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public b()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ly4/g$a;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->l:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public c()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ly4/g$b;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->i:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public d()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->h:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public e()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "*>;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->n:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public f()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "*>;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->j:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public g()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->c:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public h()Ly4/g$c;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->m:Ly4/g$c;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public i()Ljava/lang/Boolean;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->e:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public j()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public k()Ljava/lang/Long;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->d:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public l()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->b:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public m()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->f:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public n()Ly4/g$d;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Ly4/g;->g:Ly4/g$d;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public o(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->k:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public p(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ly4/g$a;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->l:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public q(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ly4/g$b;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->i:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public r(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->h:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public s(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "*>;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->n:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public t(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "*>;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->j:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public u(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->c:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public v(Ly4/g$c;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->m:Ly4/g$c;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public w(Ljava/lang/Boolean;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->e:Ljava/lang/Boolean;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public x(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public y(Ljava/lang/Long;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->d:Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public z(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Ly4/g;->b:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method

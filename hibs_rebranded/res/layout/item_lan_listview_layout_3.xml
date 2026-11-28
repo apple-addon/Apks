@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/r_container" android:layout_width="match_parent" android:layout_height="70.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/a_img" android:layout_width="@dimen/img_size_30dp" android:layout_height="@dimen/img_size_30dp" android:layout_marginLeft="18.0dp" android:layout_marginRight="18.0dp" android:src="@drawable/list_dlna_ic_pc_nor" android:scaleType="centerCrop" android:layout_centerVertical="true" skin:enable="true" />
+    <ImageView android:id="@id/tip_information" android:layout_marginTop="15.0dp" android:layout_marginBottom="15.0dp" android:src="@drawable/list_btn_more_nor" android:contentDescription="@string/cd_show_item_contextmenu" style="@style/bottom_arrow_view" skin:enable="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/tip_information" android:layout_toRightOf="@id/a_img" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/a_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PC" android:singleLine="true" skin:enable="true" />
+        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/a_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="192.168.0.1" android:singleLine="true" skin:enable="true" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/a_img" android:layout_alignParentBottom="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

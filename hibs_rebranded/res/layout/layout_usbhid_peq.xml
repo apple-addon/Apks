@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tvLabel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="[HiBy FC6]设置" android:maxLines="1" android:layout_weight="1.0" skin:enable="true" />
+    <TextView android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/tvBtn" android:background="@drawable/skin_button_background_selector_10dp" android:paddingLeft="10.0dp" android:paddingTop="2.0dp" android:paddingRight="10.0dp" android:paddingBottom="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/usbhid_enter" android:layout_marginStart="3.0dp" skin:enable="true" />
+</LinearLayout>

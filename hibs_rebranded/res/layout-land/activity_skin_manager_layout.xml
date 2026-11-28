@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/widget_head_activity_3" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/theme_img" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_weight="1.0" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_weight="2.0">
+            <com.auraudio.music.ui.widgets.indexable.IndexableRecyclerView android:id="@id/custom_color_theme" android:layout_width="wrap_content" android:layout_height="65.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_weight="1.0">
+                <com.auraudio.music.ui.view.ThemeSelectView android:gravity="center_horizontal" android:id="@id/default_theme_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:icon="@drawable/default_theme_ic" app:name="@string/theme_default_name" />
+                <com.auraudio.music.ui.view.ThemeSelectView android:gravity="center_horizontal" android:id="@id/green_theme_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:icon="@drawable/green_theme_ic" app:name="@string/theme_green_name" />
+                <com.auraudio.music.ui.view.ThemeSelectView android:gravity="center_horizontal" android:id="@id/black_theme_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:icon="@drawable/black_theme_ic" app:name="@string/theme_black_name" />
+                <com.auraudio.music.ui.view.ThemeSelectView android:gravity="center_horizontal" android:id="@id/miku_theme_view" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:icon="@drawable/miku_theme_ic" app:name="@string/theme_miku_name" />
+                <com.auraudio.music.ui.view.ThemeSelectView android:gravity="center_horizontal" android:id="@id/custom_theme_view" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:icon="@drawable/custom_theme_ic" app:name="@string/theme_custom_name" />
+            </LinearLayout>
+            <Button android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:layout_gravity="center_horizontal" android:id="@id/change_theme" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="170.0dp" android:layout_height="30.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:text="使用" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

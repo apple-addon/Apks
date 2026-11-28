@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+        <ListView android:id="@id/listview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

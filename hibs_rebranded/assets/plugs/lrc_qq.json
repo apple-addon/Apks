@@ -1,0 +1,33 @@
+{
+  "id": "lrc_qq",
+  "name": "BQ",
+  "type": "lrc",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w={title}-{artist}&p=1&n=10&format=json",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "data.song.list",
+      "urlPath": "songmid",
+      "extraPaths": {
+        "songid": "songid",
+        "albummid": "albummid"
+      }
+    }
+  },
+  "detail": {
+    "url": "https://c.y.qq.com/lyric/fcgi-bin/fcg_query_lyric_new.fcg?songmid={id}&format=json",
+    "method": "GET",
+    "headers": {
+      "Referer": "https://y.qq.com/"
+    },
+    "parser": {
+      "type": "json",
+      "listPath": ".",
+      "urlPath": "lyric",
+      "decode": "base64"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dslv="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include android:id="@id/device_title_layout" layout="@layout/widget_head_activity_3" />
+        <com.auraudio.music.ui.widgets.dragsortlistview.DragSortListView android:id="@id/device_listview" android:padding="3.0dp" android:focusable="true" android:visibility="gone" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3.0dp" android:layout_marginTop="20.0dp" android:drawSelectorOnTop="false" android:divider="@null" android:layout_below="@id/device_title_layout" dslv:collapsed_height="2.0dp" dslv:drag_enabled="true" dslv:drag_scroll_start="0.33" dslv:float_alpha="0.6" dslv:max_drag_scroll_speed="0.5" dslv:slide_shuffle_speed="0.3" dslv:track_drag_sort="false" dslv:use_default_controller="false" />
+        <RelativeLayout android:id="@id/null_content_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+            <ImageView android:id="@id/device_null_content_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_null_content_device" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:id="@id/text_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/add_headdevice" android:layout_below="@id/device_null_content_img" skin:enable="true" />
+        </RelativeLayout>
+        <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivCover" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="10.0dp" android:src="@drawable/ic_playlist_stream" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="18.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jellyfin" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/tvDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0 首歌曲" />
+    </LinearLayout>
+    <ImageView android:id="@id/ivMore" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="5.0dp" android:src="@drawable/ic_more_sel" />
+</LinearLayout>

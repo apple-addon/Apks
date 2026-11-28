@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/music_choose_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.auraudio.music.horizontalscrollview.CenterLockHorizontalScrollview android:id="@id/scrollView" android:background="@color/skin_head" android:focusable="true" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_toLeftOf="@id/xiala" android:layout_below="@id/sony_title_layout" skin:enable="true">
+        <FrameLayout android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+            <View android:id="@id/select_view" android:background="@color/menuitem_color" android:visibility="gone" android:layout_width="80.0dp" android:layout_height="3.5dp" android:layout_marginTop="36.5dp" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/hs_linerLayout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </com.auraudio.music.horizontalscrollview.CenterLockHorizontalScrollview>
+    <View android:id="@id/line" android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_below="@id/scrollView" skin:enable="true" />
+    <FrameLayout android:id="@id/m_content_fl" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/line" skin:enable="true">
+        <com.auraudio.music.ui.widgets.ChildViewPager android:id="@id/viewpager_local" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <com.auraudio.music.ui.view.HeadViewLayout android:orientation="horizontal" android:id="@id/sony_title_layout" android:background="@color/skin_head" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_alignParentTop="true" android:layout_alignParentStart="true" skin:enable="true" />
+    <ImageView android:id="@id/xiala" android:background="@color/skin_head" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/skin_selector_btn_arrow_bottom" android:scaleType="centerInside" android:layout_alignParentRight="true" android:contentDescription="@string/cd_open_or_close_drap" skin:enable="true" />
+    <RelativeLayout android:id="@id/drop_dialog" android:background="@color/skin_head" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true" skin:enable="true">
+        <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:text="@string/resize_sort" android:layout_centerVertical="true" skin:enable="true" />
+        <ImageView android:id="@id/top_arrow" android:visibility="invisible" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/skin_selector_btn_arrow_top" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentRight="true" skin:enable="true" />
+    </RelativeLayout>
+</RelativeLayout>

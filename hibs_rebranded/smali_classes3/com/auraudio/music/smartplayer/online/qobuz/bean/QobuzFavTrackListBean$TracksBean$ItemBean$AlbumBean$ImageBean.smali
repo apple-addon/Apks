@@ -1,0 +1,104 @@
+.class public Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "ImageBean"
+.end annotation
+
+
+# instance fields
+.field private large:Ljava/lang/String;
+
+.field private small:Ljava/lang/String;
+
+.field private thumbnail:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public getLarge()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->large:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getSmall()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->small:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getThumbnail()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->thumbnail:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public setLarge(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->large:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setSmall(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->small:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setThumbnail(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/smartplayer/online/qobuz/bean/QobuzFavTrackListBean$TracksBean$ItemBean$AlbumBean$ImageBean;->thumbnail:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method

@@ -1,0 +1,42 @@
+.class public final synthetic Lcom/auraudio/music/Activity/D1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/auraudio/music/soundeffect/PluginDataManager$OnSaveItemCallback;
+
+
+# instance fields
+.field public final synthetic a:Lcom/auraudio/music/Activity/EqActivity;
+
+.field public final synthetic b:Lcom/auraudio/music/soundeffect/PluginDataManager$EqData;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/auraudio/music/Activity/EqActivity;Lcom/auraudio/music/soundeffect/PluginDataManager$EqData;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/auraudio/music/Activity/D1;->a:Lcom/auraudio/music/Activity/EqActivity;
+
+    iput-object p2, p0, Lcom/auraudio/music/Activity/D1;->b:Lcom/auraudio/music/soundeffect/PluginDataManager$EqData;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onSuccess(Lcom/auraudio/music/soundeffect/PluginDataManager$PluginDataItem;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/Activity/D1;->a:Lcom/auraudio/music/Activity/EqActivity;
+
+    iget-object v1, p0, Lcom/auraudio/music/Activity/D1;->b:Lcom/auraudio/music/soundeffect/PluginDataManager$EqData;
+
+    invoke-static {v0, v1, p1}, Lcom/auraudio/music/Activity/EqActivity;->Z3(Lcom/auraudio/music/Activity/EqActivity;Lcom/auraudio/music/soundeffect/PluginDataManager$EqData;Lcom/auraudio/music/soundeffect/PluginDataManager$PluginDataItem;)V
+
+    return-void
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/gridview_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+        <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_title" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total 0" android:singleLine="true" skin:enable="true" />
+    </LinearLayout>
+    <include layout="@layout/widget_line_3_layout" />
+</LinearLayout>

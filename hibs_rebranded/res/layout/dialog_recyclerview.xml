@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:id="@id/container_dialog_listview" android:layout_width="match_parent" android:layout_height="match_parent">
+        <EditText android:textSize="@dimen/dialog_textitem_size_3" android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_primary_text" android:id="@id/et_input" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:hint="@string/et_input_pls" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" skin:enable="true" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:focusable="false" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:fastScrollEnabled="false" />
+    </LinearLayout>
+</LinearLayout>

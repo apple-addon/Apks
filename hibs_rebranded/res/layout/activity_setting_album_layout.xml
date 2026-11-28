@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/widget_head_activity_3" />
+    </FrameLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/fill_middle_center" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="58.0dp" android:layout_weight="4.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="left|center" android:focusable="false" android:layout_width="wrap_content" android:layout_height="58.0dp" android:text="@string/fill_middle_center" android:paddingStart="10.0dp" skin:enable="true" />
+            <ImageView android:layout_gravity="center" android:id="@id/fill_middle_center_direction" android:padding="6.0dp" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/userinfo_question" android:adjustViewBounds="true" android:maxHeight="27.0dp" android:contentDescription="@string/cd_item_help" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/fill_middle_center_select" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_ic_sel_nor" android:layout_weight="1.0" />
+    </LinearLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/full_middle_center" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="58.0dp" android:layout_weight="4.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="left|center" android:focusable="false" android:layout_width="wrap_content" android:layout_height="58.0dp" android:text="@string/full_middle_center" android:paddingStart="10.0dp" skin:enable="true" />
+            <ImageView android:layout_gravity="center" android:id="@id/full_middle_center_direction" android:padding="6.0dp" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/userinfo_question" android:adjustViewBounds="true" android:maxHeight="27.0dp" android:contentDescription="@string/cd_item_help" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/full_middle_center_select" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_ic_sel_nor" android:layout_weight="1.0" />
+    </LinearLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/window_middle_center" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="58.0dp" android:layout_weight="4.0">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="left|center" android:focusable="false" android:layout_width="wrap_content" android:layout_height="58.0dp" android:text="@string/full_middle_center" android:paddingStart="10.0dp" skin:enable="true" />
+            <ImageView android:layout_gravity="center" android:id="@id/window_middle_center_direction" android:padding="6.0dp" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/userinfo_question" android:adjustViewBounds="true" android:maxHeight="27.0dp" android:contentDescription="@string/cd_item_help" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@id/window_middle_center_select" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_ic_sel_nor" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

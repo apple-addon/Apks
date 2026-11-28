@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:more="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="200.0dp">
+                <ImageView android:id="@id/online_albuminfo_bg_big" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <ImageView android:background="@color/skin_background_main_activity_head" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.3" />
+                <View android:background="@drawable/dingfang_member_bg_mask" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <ImageView android:id="@id/online_albuminfo_album_pic" android:layout_width="125.0dp" android:layout_height="125.0dp" android:layout_marginLeft="25.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:layout_alignParentBottom="true" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:id="@id/online_albuminfo_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="5.0dp" android:singleLine="true" android:layout_toRightOf="@id/online_albuminfo_album_pic" android:layout_alignTop="@id/online_albuminfo_album_pic" android:alpha="1.0" skin:enable="true" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/online_albuminfo_artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:maxLines="2" android:layout_below="@id/online_albuminfo_name" android:alpha="0.75" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/online_albuminfo_album_pic" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:id="@id/online_albuminfo_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp" android:maxLines="2" android:layout_above="@id/online_albuminfo_format" android:alpha="0.75" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/online_albuminfo_album_pic" skin:enable="true" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/online_albuminfo_format" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginLeft="10.0dp" android:layout_marginBottom="7.0dp" android:layout_toRightOf="@id/online_albuminfo_album_pic" android:layout_alignParentBottom="true" />
+                <TextView android:textSize="11.0sp" android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:id="@id/album_samplerate_tv" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="10.0dp" android:text="FLAC|192kHz/24Bit" android:layout_toRightOf="@id/online_albuminfo_format" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" skin:enable="true" />
+            </RelativeLayout>
+            <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:alpha="0.05" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.auraudio.music.onlinesource.sonyhires.SonyAlbumTextView android:id="@id/online_albuminfo_introduction" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" more:maxLine="3" more:textColor="@color/skin_primary_text" more:textSize="@dimen/i5_listview_twotext" skin:enable="true" />
+            </LinearLayout>
+            <include layout="@layout/widget_line_3_layout" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <ListView android:id="@id/singerclassify_lv" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+            </RelativeLayout>
+            <FrameLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+        </LinearLayout>
+        <ImageButton android:id="@id/online_albuminfo_back" android:background="@null" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/skin_selector_btn_nav_back" android:contentDescription="@string/cd_back" skin:enable="true" />
+        <ProgressBar android:id="@id/progressbar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

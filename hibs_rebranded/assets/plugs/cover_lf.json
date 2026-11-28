@@ -1,0 +1,16 @@
+{
+  "id": "cover_lf",
+  "name": "LF",
+  "type": "cover",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "http://ws.audioscrobbler.com/2.0/?method=album.getinfo&api_key=c679c8d3efa84613dc7dcb2e8d42da4c&artist={artist}&album={album}&format=json",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "album.image",
+      "urlPath": "#text"
+    }
+  }
+}

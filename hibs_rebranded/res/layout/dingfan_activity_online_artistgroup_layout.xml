@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" android:layout_alignParentBottom="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/membercenter_buttomplay_bar">
+            <include android:id="@id/topbar" layout="@layout/widget_head_activity_3" />
+            <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+                <GridView android:id="@id/mgridview" android:padding="0.0dp" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="20.0px" android:drawSelectorOnTop="false" android:verticalSpacing="20.0px" android:numColumns="3" style="@android:style/Widget.GridView" />
+                <Button android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/btn_loadmore" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="80.0dp" android:layout_marginTop="17.0dp" android:layout_marginRight="80.0dp" android:layout_marginBottom="17.0dp" android:text="@string/load_more" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <ProgressBar android:id="@id/progressbar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

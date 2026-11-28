@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/skin_lrc_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.auraudio.music.ui.widgets.ChildViewPager android:id="@id/lrc_viewPager" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    <TextView android:textSize="15.0sp" android:textColor="@color/white_00" android:layout_gravity="center" android:id="@id/tv_no_lrc_tip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lyric_nolyric" />
+</FrameLayout>

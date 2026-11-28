@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dslv="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:id="@id/bottom_selector_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/bottom_selector" />
+    </FrameLayout>
+    <TextView android:id="@id/king_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:singleLine="true" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/a_progressbar" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+    <FrameLayout android:id="@id/fa_in_newplaylist" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/fl_in_newplaylist" android:visibility="visible" android:layout_width="match_parent" android:layout_height="44.0dp">
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/container_songlsit_create" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_ic_songlist_create2" skin:enable="true" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/new_add_songlist" skin:enable="true" />
+            </LinearLayout>
+            <FrameLayout android:layout_gravity="center" android:id="@id/m3u_ui_line" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <View android:background="@color/line_bottom" android:layout_width="1.0dp" android:layout_height="44.0dp" />
+            </FrameLayout>
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/container_generste_playlist" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_ic_songlist_import" skin:enable="true" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/tv_generste_playlist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/generate_playlist" skin:enable="true" />
+            </LinearLayout>
+            <ImageView android:id="@id/widget_listview_top_batchmode_button" android:paddingLeft="6.0dp" android:paddingRight="22.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/skin_selector_list_btn_batch" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_mark_files_from_list" skin:enable="true" />
+        </LinearLayout>
+        <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+        <FrameLayout android:layout_gravity="bottom" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </FrameLayout>
+    <RelativeLayout android:id="@id/head_all_item" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art" android:layout_below="@id/fa_in_newplaylist">
+        <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/right_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:src="@drawable/list_btn_more_nor" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_show_item_contextmenu" skin:enable="true" />
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/curplay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/right_arrow" android:layout_centerVertical="true" skin:enable="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art" android:layout_marginLeft="10.0dp" android:layout_marginRight="50.0dp" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/a_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:text="@string/allsongString" android:singleLine="true" skin:enable="true" />
+            <TextView android:textSize="@dimen/text_size_list_item" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/a_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" skin:enable="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.auraudio.music.ui.widgets.dragsortlistview.DragSortListView android:id="@id/mlistview" android:padding="3.0dp" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3.0dp" android:drawSelectorOnTop="false" android:divider="@null" android:layout_above="@id/bottom_selector_view" android:layout_below="@id/head_all_item" dslv:collapsed_height="2.0dp" dslv:drag_enabled="true" dslv:drag_scroll_start="0.33" dslv:float_alpha="0.6" dslv:max_drag_scroll_speed="0.5" dslv:slide_shuffle_speed="0.3" dslv:track_drag_sort="false" dslv:use_default_controller="false" />
+    <com.auraudio.music.sortlistview.SideBar android:id="@id/sidrbar" android:layout_width="20.0dp" android:layout_height="match_parent" android:layout_below="@id/head_all_item" android:layout_alignParentRight="true" />
+    <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog" android:background="@drawable/cirlcle_blue" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+</RelativeLayout>

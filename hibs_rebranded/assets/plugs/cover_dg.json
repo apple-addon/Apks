@@ -1,0 +1,16 @@
+{
+  "id": "cover_dg",
+  "name": "DG",
+  "type": "cover",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://api.discogs.com/database/search?q={artist}+{album}&type=release&token=lCuLhJWLYwvJzhDLPsjOXaEiEFkSRlOiCQVHjgOk",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "results",
+      "urlPath": "cover_image"
+    }
+  }
+}

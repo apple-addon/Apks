@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/grey2" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/all_select" android:layout_width="0.0dp" android:layout_height="50.0dp" android:text="@string/selectall" android:layout_weight="1.0" />
+        <View android:id="@id/lineview_add_to_playlist" android:background="@color/skin_item_line" android:layout_width="1.0dp" android:layout_height="32.0dp" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/add_to_playlist" android:layout_width="0.0dp" android:layout_height="50.0dp" android:text="@string/addtolist" android:layout_weight="1.0" />
+        <View android:background="@color/dark_grey" android:layout_width="1.0dp" android:layout_height="32.0dp" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/cancel" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_marginRight="4.0dp" android:text="@string/cancle" android:layout_weight="1.0" />
+        <View android:id="@id/lineview_more" android:background="@color/skin_item_line" android:visibility="gone" android:layout_width="1.0dp" android:layout_height="32.0dp" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" />
+        <TextView android:textSize="20.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/more" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="50.0dp" android:layout_marginRight="4.0dp" android:text="@string/more" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

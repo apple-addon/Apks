@@ -1,0 +1,1 @@
+ALTER TABLE AudioItem ADD Create_Time datatype LONG

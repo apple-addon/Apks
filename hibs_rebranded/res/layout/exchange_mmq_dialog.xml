@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:gravity="center_vertical" android:background="@drawable/skin_bac_pay_dialog_head_shap" android:layout_width="match_parent" android:layout_height="62.0dp" skin:enable="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/exchange_code_tip" android:layout_centerVertical="true" android:layout_marginStart="30.0dp" skin:enable="true" />
+        <ImageView android:id="@id/dialog_close_btn" android:padding="22.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/pay_dialog_exit" android:contentDescription="@string/cd_close" android:layout_alignParentEnd="true" skin:enable="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/skin_bac_pay_dialog_shap" android:paddingTop="38.0dp" android:paddingBottom="38.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/wechat_btn" android:background="@drawable/skin_bac_shape_google_pay" android:layout_width="250.0dp" android:layout_height="70.0dp" skin:enable="true">
+            <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/other_pay" android:scaleType="centerCrop" android:importantForAccessibility="no" android:layout_marginStart="10.0dp" />
+            <EditText android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_secondary_text" android:id="@id/edit_exchange" android:background="@null" android:padding="5.0dp" android:layout_width="200.0dp" android:layout_height="wrap_content" android:hint="@string/exchange_code_tip" android:singleLine="true" android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" skin:enable="true" />
+        </LinearLayout>
+        <Button android:textColor="@color/skin_button_text" android:id="@id/exchange_button" android:background="@drawable/skin_button_background_selector_10dp" android:padding="5.0dp" android:layout_width="150.0dp" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="@string/exchange" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

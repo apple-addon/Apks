@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:adavabced="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3" />
+        </FrameLayout>
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/usb_audio_work_mode" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="true" adavabced:user_text="@string/uac_work_mode" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/usb_audio_volume_lock" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/usb_audio_volume_lock" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/dsd_compensate" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/dsd_compensate" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/usb_speed" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/usb_speed" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/usb_audio_sample_bit" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/usb_audio_sample_bit" />
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/usb_reset_alt" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/reset_alt" />
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/usb_keep_alive" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/keep_background_alive" />
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/aiUsbHidCover" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="false" adavabced:user_text="@string/usbhid_cover" />
+                <View android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="15.0dp" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

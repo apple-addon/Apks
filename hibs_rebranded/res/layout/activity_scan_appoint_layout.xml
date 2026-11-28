@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:focusable="false" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/widget_head_activity_3" />
+    <RelativeLayout android:id="@id/head_layout" android:focusable="false" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <CheckBox android:id="@id/selectall" android:padding="10.0dp" android:focusable="false" android:layout_width="@dimen/back_button_size" android:layout_height="@dimen/back_button_size" android:layout_marginRight="5.0dp" android:button="@drawable/select_all_item" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/backicon" android:focusable="false" android:layout_width="@dimen/back_button_size" android:layout_height="@dimen/back_button_size" android:layout_marginRight="5.0dp" android:src="@drawable/file_back_selector" android:scaleType="centerInside" android:layout_toLeftOf="@id/selectall" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/backicon" android:layout_centerVertical="true">
+            <TextView android:textSize="20.0sp" android:textColor="@color/skin_primary_text" android:id="@id/type_name" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:text="null" android:singleLine="true" skin:enable="true" />
+        </LinearLayout>
+        <View android:background="@color/skin_item_line" android:focusable="false" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="@dimen/song_item_margin_left" android:layout_marginRight="10.0dp" android:layout_marginBottom="3.0dp" android:layout_alignParentBottom="true" skin:enable="true" />
+    </RelativeLayout>
+    <include layout="@layout/widget_selector_head_layout" />
+    <com.auraudio.music.ui.view.HIbyTvRecyclerView android:id="@id/scan_appoint_listview" android:padding="0.0dp" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:drawSelectorOnTop="false" android:layout_weight="5.0" style="@style/listview_style" />
+    <RelativeLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <Button android:textSize="16.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/scan_start" android:background="@drawable/skin_button_background_selector_10dp" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:text="@string/start_scan" android:layout_centerVertical="true" skin:enable="true" />
+    </RelativeLayout>
+</LinearLayout>

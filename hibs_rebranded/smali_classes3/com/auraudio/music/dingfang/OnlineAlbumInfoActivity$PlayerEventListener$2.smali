@@ -1,0 +1,85 @@
+.class Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;->onPause()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;
+
+
+# direct methods
+.method public constructor <init>(Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener$2;->this$1:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener$2;->this$1:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;->this$0:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;->access$1200(Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;)Lcom/auraudio/music/dingfang/AlbumInfoDiskListAdapter;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    if-eqz v0, :cond_0
+
+    .line 10
+    .line 11
+    iget-object v0, p0, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener$2;->this$1:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;
+
+    .line 12
+    .line 13
+    iget-object v0, v0, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity$PlayerEventListener;->this$0:Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;
+
+    .line 14
+    .line 15
+    const/4 v1, 0x0
+
+    .line 16
+    invoke-static {v0, v1}, Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;->access$2000(Lcom/auraudio/music/dingfang/OnlineAlbumInfoActivity;Z)V
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    return-void
+.end method

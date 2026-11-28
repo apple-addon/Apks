@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_listview_downloading_top_suspend_container" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="6.0dp" android:layout_centerVertical="true">
+        <ImageView android:id="@id/widget_listview_downloading_top_suspend" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_selector_btn_download_pause" android:contentDescription="@string/cd_start_or_pause" skin:enable="true" />
+        <TextView android:textColor="@color/skin_secondary_text" android:id="@id/widget_listview_downloading_top_suspend_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/suspend_all" skin:enable="true" />
+    </LinearLayout>
+    <TextView android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/widget_listview_downloading_top_tv_clear" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/clear" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+</RelativeLayout>

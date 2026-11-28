@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/container_audio_play_bottom_playbar" android:background="@drawable/audio_play_botton_ic2" android:layout_width="match_parent" android:layout_height="204.0dp">
+        <FrameLayout android:layout_gravity="top" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageButton android:layout_gravity="left|center" android:id="@id/imgb_audio_play_play_mode" android:background="@color/transparent" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_playmode_loop_single_nor2" />
+            <ImageButton android:layout_gravity="right|center" android:id="@id/imgb_audio_play_songlist" android:background="@color/transparent" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_songlist_nor2" android:contentDescription="@string/cd_playlist" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp">
+                    <ImageView android:id="@id/icon_dsd" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_dsd" />
+                    <ImageView android:id="@id/icon_hibylink" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="5.0dp" android:src="@drawable/btn_auraudiolink" />
+                    <ImageView android:id="@id/icon_usb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_usb" />
+                    <ImageView android:id="@id/icon_uat" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_uat" android:scaleType="centerInside" />
+                    <ImageView android:id="@id/icon_lhdc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_lhdc" android:scaleType="centerInside" />
+                    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/mmq_play_log" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="4.0dp" android:src="@drawable/mmq_show_log" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/mmq_play_flag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginBottom="1.0dp" android:text="@string/mmq_studio" />
+                    </LinearLayout>
+                </LinearLayout>
+                <FrameLayout android:id="@id/container_output_info" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <include layout="@layout/widget_audio_quality_bar_layout" />
+                </FrameLayout>
+            </LinearLayout>
+        </FrameLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="145.0dp" android:layout_alignParentBottom="true">
+            <TextView android:textSize="10.0sp" android:textColor="#5affffff" android:id="@id/tv_audioplay_playbar_time_current" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginTop="9.0dp" android:text="00:00" android:layout_alignParentLeft="true" />
+            <TextView android:textSize="10.0sp" android:textColor="#5affffff" android:id="@id/tv_no" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="10.0sp" android:textColor="#5affffff" android:id="@id/tv_audioplay_playbar_time_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dp" android:text="00:00" android:layout_alignBaseline="@id/tv_audioplay_playbar_time_current" android:layout_alignBottom="@id/tv_audioplay_playbar_time_current" android:layout_alignParentRight="true" />
+            <SeekBar android:id="@id/seekbar2" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:maxHeight="2.0px" android:progressDrawable="@drawable/seekbar2_bg" android:thumb="@drawable/processbar2" android:layout_toLeftOf="@id/tv_audioplay_playbar_time_total" android:layout_toRightOf="@id/tv_audioplay_playbar_time_current" android:layout_alignParentTop="true" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/tv_audioplay_playbar_time_current">
+                <ImageButton android:id="@id/imgb_audioplay_playbar_previous" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="28.0dp" android:src="@drawable/skin_selector_btn_previous2" android:layout_centerVertical="true" android:layout_toStartOf="@id/imgb_audioplay_playbar_play" />
+                <ImageButton android:id="@id/imgb_audioplay_playbar_play" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_selector_btn_play2" android:layout_centerInParent="true" />
+                <ImageButton android:id="@id/imgb_audioplay_playbar_next" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0dp" android:src="@drawable/skin_selector_btn_next2" android:layout_toRightOf="@id/imgb_audioplay_playbar_play" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

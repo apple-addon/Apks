@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/ad_layout" android:paddingBottom="0.8000001dp" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="15.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/listview_item_line_one" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="songname" android:maxLines="1" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/listview_item_line_one">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

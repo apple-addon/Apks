@@ -1,0 +1,63 @@
+.class public final enum Lcom/huawei/hmsauto/intelligence/utils/PageType;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/huawei/hmsauto/intelligence/utils/PageType;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final enum CHOICE_NORMAL:Lcom/huawei/hmsauto/intelligence/utils/PageType;
+
+.field public static final enum CHOICE_SHOW_CONTENT_WITH_LINK:Lcom/huawei/hmsauto/intelligence/utils/PageType;
+
+.field public static final enum CHOICE_WITH_LINK:Lcom/huawei/hmsauto/intelligence/utils/PageType;
+
+
+# direct methods
+.method public static valueOf(Ljava/lang/String;)Lcom/huawei/hmsauto/intelligence/utils/PageType;
+    .locals 1
+
+    .line 1
+    new-instance p0, Ljava/lang/RuntimeException;
+
+    .line 2
+    .line 3
+    const-string v0, "stub"
+
+    .line 4
+    .line 5
+    invoke-direct {p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p0
+.end method
+
+.method public static values()[Lcom/huawei/hmsauto/intelligence/utils/PageType;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    .line 2
+    .line 3
+    const-string v1, "stub"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw v0
+.end method

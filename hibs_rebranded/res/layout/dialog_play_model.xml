@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="50.0dp" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ImageView android:layout_gravity="center_vertical" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/list_ic_checkbox_circle_sel" skin:enable="true" />
+    <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_play_model" android:paddingLeft="5.0dp" android:layout_width="wrap_content" android:layout_height="50.0dp" android:text="单曲循环" skin:enable="true" />
+</LinearLayout>

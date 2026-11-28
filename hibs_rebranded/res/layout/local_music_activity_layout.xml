@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/head" android:background="@color/skin_background" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include android:id="@id/head_se" layout="@layout/widget_head_activity_cayin" />
+    <View android:background="@color/line_bottom" android:layout_width="match_parent" android:layout_height="1.0sp" android:layout_marginTop="15.0dp" android:layout_below="@id/head_se" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="100.0dp" android:layout_centerInParent="true" android:layout_marginStart="75.0dp" android:layout_marginEnd="75.0dp">
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_scan" android:focusable="true" android:clickable="true" android:longClickable="true" android:layout_width="@dimen/local_music_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/scan_music" android:focusable="false" android:clickable="false" android:layout_width="@dimen/main_cayin_icon_size" android:layout_height="@dimen/main_cayin_icon_size" android:src="@drawable/local_music_scan_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="@string/scan" android:layout_below="@id/scan_music" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_song" android:layout_width="@dimen/local_music_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/song" android:focusable="false" android:clickable="false" android:layout_width="@dimen/main_cayin_icon_size" android:layout_height="@dimen/main_cayin_icon_size" android:src="@drawable/local_music_song_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="@string/song" android:layout_below="@id/song" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_style" android:layout_width="@dimen/local_music_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/style" android:focusable="false" android:clickable="false" android:layout_width="@dimen/main_cayin_icon_size" android:layout_height="@dimen/main_cayin_icon_size" android:src="@drawable/local_music_style_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="@string/style" android:layout_below="@id/style" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_album" android:layout_width="@dimen/local_music_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/album" android:focusable="false" android:clickable="false" android:layout_width="@dimen/main_cayin_icon_size" android:layout_height="@dimen/main_cayin_icon_size" android:src="@drawable/local_music_album_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="@string/album" android:layout_below="@id/album" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_singer" android:layout_width="@dimen/local_music_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/singer" android:focusable="false" android:clickable="false" android:layout_width="@dimen/main_cayin_icon_size" android:layout_height="@dimen/main_cayin_icon_size" android:src="@drawable/local_music_songer_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="@string/artist" android:layout_below="@id/singer" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/item_layout_1" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/item_img_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/item_name_1" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="2.0dp" android:text="Superlove" android:maxLines="2" android:alpha="0.8" skin:enable="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/item_text_1" android:paddingLeft="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="singer" android:singleLine="true" android:alpha="0.5" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/item_layout_2" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/item_img_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/item_name_2" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="2.0dp" android:text="Superlove" android:maxLines="2" android:alpha="0.8" skin:enable="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/item_text_2" android:paddingLeft="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="singer" android:singleLine="true" android:alpha="0.5" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/item_layout_3" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/item_img_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/item_name_3" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="2.0dp" android:text="Superlove" android:maxLines="2" android:alpha="0.8" skin:enable="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/item_text_3" android:paddingLeft="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="singer" android:singleLine="true" android:alpha="0.5" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

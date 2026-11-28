@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:paddingLeft="30.0dp" android:paddingTop="15.0dp" android:paddingRight="30.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.wang.avi.AVLoadingIndicatorView android:id="@id/imgLoad" android:layout_width="wrap_content" android:layout_height="wrap_content" app:indicatorColor="@color/skin_primary_text" app:indicatorName="BallRotateIndicator" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/tvLoad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="正在加载.." skin:enable="true" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/load_btn" android:background="@drawable/skin_button_background_angle_selector" android:padding="5.0dp" android:layout_width="70.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/cancle" skin:enable="true" />
+</LinearLayout>

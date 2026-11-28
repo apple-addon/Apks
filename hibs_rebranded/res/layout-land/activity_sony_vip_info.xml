@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3_with_textview" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no">
+            <WebView android:id="@id/vip_webview" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/vip_info_layout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+                <include android:id="@id/sony_vip_info" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0" layout="@layout/sony_vip_info_header_layout" />
+                <RelativeLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginRight="10.0dp" android:layout_marginBottom="10.0dp" android:layout_weight="3.0">
+                    <LinearLayout android:id="@id/l1" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" skin:enable="true">
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_select" android:gravity="center" android:id="@id/one_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" skin:enable="true" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_nor" android:gravity="center" android:id="@id/two_title" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/l1">
+                        <include layout="@layout/widget_line_3_layout" />
+                    </FrameLayout>
+                    <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:id="@id/vPager" android:persistentDrawingCache="animation" android:layout_width="match_parent" android:layout_height="match_parent" android:flipInterval="30" android:layout_weight="1.0" android:layout_below="@id/l1" />
+                    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_shape_hollow_bg" skin:enable="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <ProgressBar android:id="@id/singerclassify_mBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            <RelativeLayout android:gravity="center" android:id="@id/user_netfail_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/user_netfail_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dingfan_online_empty_ic_loadfail" android:layout_centerHorizontal="true" skin:enable="true" />
+                <TextView android:textSize="22.0px" android:textColor="@color/skin_primary_text" android:id="@id/user_netfail_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="@string/net_notconnect" android:layout_below="@id/user_netfail_iv" android:layout_centerHorizontal="true" skin:enable="true" />
+                <TextView android:textSize="22.0px" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/user_details_tv" android:layout_width="288.0px" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="@string/net_notconnect_details" android:layout_below="@id/user_netfail_tv" android:layout_centerHorizontal="true" skin:enable="true" />
+                <TextView android:textSize="22.0px" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/user_netrefresh_tv" android:background="@drawable/skin_button_background_selector_5dp" android:clickable="true" android:layout_width="288.0px" android:layout_height="62.0px" android:layout_marginTop="30.0px" android:text="@string/click_frush" android:layout_below="@id/user_details_tv" android:layout_centerHorizontal="true" skin:enable="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

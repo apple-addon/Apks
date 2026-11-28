@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/advertisement_icon" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_default" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/adcertisement_pass" android:background="@drawable/bg_tips" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginRight="12.0dp" android:layout_alignParentRight="true">
+        <TextView android:textSize="17.0sp" android:textColor="@color/black_01" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/skip" />
+    </LinearLayout>
+    <ImageView android:id="@id/advertisement_logo" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignParentBottom="true" android:contentDescription="@null" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/def_advertisement_logo" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/def_logo_3d_paddingbottom" android:scaleType="centerInside" android:adjustViewBounds="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/black" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/app_name" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/advertisement_product_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/black_01" android:gravity="center" android:id="@id/def_advertisement_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp" android:text="@string/copyright_text" android:layout_alignBottom="@id/advertisement_icon" android:layout_centerHorizontal="true" />
+</RelativeLayout>

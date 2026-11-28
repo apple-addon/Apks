@@ -1,0 +1,29 @@
+{
+  "id": "lrc_kugou",
+  "name": "GK",
+  "type": "lrc",
+  "version": "2.0",
+  "author": "dev",
+  "search": {
+    "url": "http://krcs.kugou.com/search?ver=1&man=yes&client=mobi&keyword={keyword}&duration=&hash=&album_audio_id=",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "candidates",
+      "urlPath": "id",
+      "extraPaths": {
+        "accesskey": "accesskey"
+      }
+    }
+  },
+  "detail": {
+    "url": "http://krcs.kugou.com/download?ver=1&client=mobi&id={id}&accesskey={accesskey}&fmt=lrc&charset=utf8",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": ".",
+      "urlPath": "content",
+      "decode": "base64"
+    }
+  }
+}

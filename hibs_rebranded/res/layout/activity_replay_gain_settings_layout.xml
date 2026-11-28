@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3" />
+        </FrameLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+        <ListView android:id="@id/listview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:id="@id/container_replaygain_fix" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_line_3_layout" />
+            <TextView android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="18.0dp" android:layout_marginBottom="10.0dp" android:text="@string/replay_gain_without" skin:enable="true" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp">
+                <FrameLayout android:id="@id/container_cursor" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center" android:id="@id/imgv_cursor_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_pop_timebg" skin:enable="true" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/tv_cursor_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="0" skin:enable="true" />
+                </FrameLayout>
+            </FrameLayout>
+            <SeekBar android:id="@id/seekbar" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:progressTint="@color/skin_icon_select" android:progressBackgroundTint="@color/skin_secondary_text" android:thumbTint="@color/skin_icon_select" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginBottom="18.0dp">
+                <TextView android:textSize="10.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-12" skin:enable="true" />
+                <TextView android:textSize="8.0sp" android:textColor="@color/skin_secondary_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="db" skin:enable="true" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/skin_primary_text" android:gravity="right" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="0" skin:enable="true" />
+            </LinearLayout>
+            <include layout="@layout/widget_line_3_layout" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

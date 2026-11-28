@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="guide_subtitle">
+        <item>无损音乐 聆听完美</item>
+        <item>自由选择 经典重现</item>
+        <item>正版曲库 臻享无损</item>
+        <item>特色曲库 CD级音质</item>
+        <item>倍数展开 还原现场</item>
+        <item>超500万用户选择，稳定、可靠</item>
+        <item>最高支持DSD512</item>
+        <item>让音乐更动听</item>
+    </string-array>
+    <string-array name="guide_title">
+        <item>支持SD卡或U盘</item>
+        <item>新增自定义主题功能</item>
+        <item>内置Hi-Res音乐</item>
+        <item>TIDAL高品质流媒体服务</item>
+        <item>支持MQA解码</item>
+        <item>成熟USB Audio架构</item>
+        <item>音乐格式全支持</item>
+        <item>HiByMusic</item>
+    </string-array>
+</resources>

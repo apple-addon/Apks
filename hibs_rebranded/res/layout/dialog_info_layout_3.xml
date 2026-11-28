@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/container_audioinfo_layout" android:background="@color/skin_dialog_background" android:paddingTop="20.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="320.0dp" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/title_songinfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp" android:text="@string/plg_info" skin:enable="true" />
+    <ImageView android:id="@id/imgb_close" android:padding="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:src="@drawable/ic_nav_close_nor" android:layout_alignParentRight="true" android:contentDescription="@string/cd_click_to_close_dialog" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="320.0dp" android:layout_marginLeft="12.0dp" android:layout_marginRight="12.0dp">
+            <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/name_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plg_config_name" skin:enable="true" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:maxLines="2" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/device_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plg_config_device" skin:enable="true" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/tv_device" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:maxLines="2" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/path_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/plg_config_description" skin:enable="true" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/tv_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="4" android:layout_marginStart="10.0dp" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

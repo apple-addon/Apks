@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#e1000000" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/blank_space" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.auraudio.music.ui.widgets.VolumeHalfZoomImageView android:id="@id/volume_circle_rotate" android:layout_width="match_parent" android:layout_height="match_parent" app:circle_min="200.0dp" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/imgv_dashboard_base" android:layout_width="200.0dp" android:layout_height="100.0dp" android:src="@drawable/volume_base" />
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/half_imgv_mute" android:layout_width="200.0dp" android:layout_height="100.0dp" android:src="@drawable/volume_mute" />
+    </FrameLayout>
+    <TextView android:textSize="20.0dp" android:textColor="#3b507e" android:id="@id/tv_volume_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

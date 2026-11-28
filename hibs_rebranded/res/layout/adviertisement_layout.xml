@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/advertisement_icon" android:layout_width="match_parent" android:layout_height="0.0dp" android:scaleType="centerCrop" android:layout_weight="29.0" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/advertisement_logo" android:background="#5aa5ff" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="7.0">
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/logo_haibei" />
+            <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="23.0dp" android:src="@drawable/text_haibei" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/adcertisement_pass" android:background="@drawable/bg_tips" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginRight="12.0dp" android:layout_alignParentRight="true">
+        <TextView android:textSize="12.0sp" android:textColor="#7fff2841" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/adcertisement_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/skip" />
+    </LinearLayout>
+</RelativeLayout>

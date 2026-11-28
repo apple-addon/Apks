@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/skin_background" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <CheckBox android:id="@id/dsp_tiem_select" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/item_checkbox2" />
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/dsp_item_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:layout_marginTop="20.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="20.0dp" android:singleLine="true" android:layout_centerVertical="true" android:layout_alignParentStart="true" skin:enable="true" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

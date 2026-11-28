@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/sava_tuning_result" skin:enable="true" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="30.0dp">
+            <LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/text_new_create" android:background="@drawable/skin_menu_item_selector" android:layout_width="130.0dp" android:layout_height="wrap_content" android:layout_margin="15.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="@string/addtolist_mseb" skin:enable="true" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/save_to_file" android:background="@drawable/skin_menu_item_selector" android:layout_width="130.0dp" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="@string/save_to_local_file" skin:enable="true" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:background="@color/dialog_background_3" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/file_selcet_shap_background" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:id="@id/ll_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="15.0dp" android:layout_toStartOf="@id/change_in_generate_playlist">
+            <TextView android:textSize="15.0sp" android:textColor="@color/gray" android:ellipsize="start" android:gravity="center" android:layout_gravity="center" android:id="@id/path_in_generate_playlist" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/click_to_select_file" android:singleLine="true" />
+        </LinearLayout>
+        <TextView android:textSize="15.0sp" android:textColor="@color/text_audio_information_primary_color" android:id="@id/change_in_generate_playlist" android:background="@color/dialog_background_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/motify" android:layout_marginEnd="6.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

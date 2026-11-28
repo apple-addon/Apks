@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/head" android:background="@color/skin_background" android:paddingTop="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/container_playbar">
+        <include android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginStart="15.0dp" layout="@layout/widget_head_activity_cayin" />
+        <View android:background="@color/line_bottom" android:layout_width="match_parent" android:layout_height="1.0sp" android:layout_marginTop="15.0dp" />
+        <FrameLayout android:id="@id/fragment_fram_online" android:focusable="false" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <fragment android:name="com.auraudio.music.ui.fragment3.LocalFragment" android:id="@id/localframment" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <FrameLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <fragment android:name="com.auraudio.music.Cayin.ListCayinFragment" android:id="@id/listframment" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/container_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include android:id="@id/container_selector_bottom" android:visibility="gone" layout="@layout/bottom_selector_3_small" />
+    </FrameLayout>
+</RelativeLayout>

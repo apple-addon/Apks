@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#242424" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/topbar" layout="@layout/widget_head_activity_3" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/topbar">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="34.0px" android:layout_marginBottom="34.0px" android:src="@drawable/list_login_ic_default_icon" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/user_name_layout" android:layout_width="match_parent" android:layout_height="82.0px">
+        <ImageView android:id="@id/acount_pic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0px" android:src="@drawable/list_registered_ic_email" android:layout_centerVertical="true" />
+        <EditText android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:textColorHint="@color/item_secondary_text" android:id="@id/edit_email" android:background="@null" android:layout_width="match_parent" android:layout_height="42.0px" android:layout_marginLeft="10.0px" android:layout_marginRight="28.0px" android:hint="@string/input_other_email" android:singleLine="true" android:layout_toLeftOf="@id/imgb_show_password_switch" android:layout_toRightOf="@id/acount_pic" android:layout_centerVertical="true" android:imeOptions="actionNext" />
+    </RelativeLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/user_pwd_layout" android:layout_width="match_parent" android:layout_height="82.0px">
+        <ImageView android:id="@id/pwd_pic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="28.0px" android:src="@drawable/list_registered_ic_new_password" android:layout_centerVertical="true" />
+        <Button android:textSize="@dimen/item_secondary_textsize" android:textColor="#cccccc" android:id="@id/get_securitycode" android:background="@drawable/selector_btn_login" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="30.0px" android:text="获取" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <EditText android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:textColorHint="@color/item_secondary_text" android:id="@id/edit_securitycode" android:background="@null" android:layout_width="match_parent" android:layout_height="42.0px" android:layout_marginLeft="10.0px" android:hint="@string/user_rights_transfer_step3" android:singleLine="true" android:layout_toLeftOf="@id/get_securitycode" android:layout_toRightOf="@id/pwd_pic" android:layout_centerVertical="true" android:imeOptions="actionDone" />
+    </RelativeLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <TextView android:textSize="16.0px" android:textColor="#26ffffff" android:id="@id/error_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="25.0px" android:layout_marginTop="16.0px" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <Button android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/ensure" android:background="@drawable/selector_btn_login" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="30.0dp" android:text="@string/ensure" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

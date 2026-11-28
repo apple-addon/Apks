@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:paddingBottom="0.8000001dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ImageButton android:id="@id/cancle_button" android:background="@color/transparent" android:src="@drawable/skin_selector_btn_download_delete" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_cancel" style="@style/StatusBarButton" skin:enable="true" />
+    <ImageButton android:id="@id/pause_button" android:background="@color/transparent" android:src="@drawable/skin_selector_btn_download_continue" android:layout_toLeftOf="@id/cancle_button" android:layout_centerVertical="true" android:contentDescription="@string/cd_start_or_pause" style="@style/StatusBarButton" skin:enable="true" />
+    <ImageView android:id="@id/imgv_item_cover" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="@dimen/item_cover_image_size" android:layout_height="@dimen/item_cover_image_size" android:layout_marginTop="15.0dp" android:src="@drawable/skin_default_music_small" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/container_listview_item_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_toLeftOf="@id/pause_button" android:layout_toRightOf="@id/imgv_item_cover" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/content_view_text2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/loading" android:singleLine="true" skin:enable="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_marginBottom="5.0dp">
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:id="@id/content_view_text_waitdownload" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/waiting_download" android:singleLine="true" skin:enable="true" />
+            <ProgressBar android:id="@id/content_view_progress" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxHeight="3.0dp" android:max="100" android:progressDrawable="@drawable/sleep_bar" android:minHeight="3.0dp" android:thumb="@null" android:layout_weight="10.0" style="@android:style/Widget.ProgressBar.Horizontal" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:gravity="right|center" android:id="@id/content_view_text1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:text="0.0B/0.0B" android:singleLine="true" android:layout_weight="6.0" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_alignLeft="@id/container_listview_item_text" android:layout_alignBottom="@id/imgv_item_cover">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

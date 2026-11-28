@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/skin_selector_item_translation" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ImageView android:id="@id/userinfo_item_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/item_settingsmenu_margin_left" android:src="@drawable/ico_advanced_settings" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/user_info_text_size" android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:id="@id/userinfo_item_text" android:layout_width="wrap_content" android:layout_height="58.0dp" android:layout_marginLeft="5.0dp" android:text="@string/scan_song" android:layout_toLeftOf="@id/userinfo_item_checkbox" android:layout_toRightOf="@id/userinfo_item_icon" android:layout_centerVertical="true" skin:enable="true" />
+    <ImageView android:id="@id/userinfo_item_arrows" android:layout_width="30.0dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/item_settingsmenu_margin_left" android:src="@drawable/icon_guide_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+    <CheckBox android:id="@id/userinfo_item_checkbox" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_toLeftOf="@id/userinfo_item_arrows" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/user_info_text_size" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:gravity="right" android:id="@id/userinfo_item_info" android:layout_width="100.0dp" android:layout_height="wrap_content" android:layout_marginRight="8.0dp" android:singleLine="true" android:layout_toLeftOf="@id/userinfo_item_arrows" android:layout_centerVertical="true" skin:enable="true" />
+    <FrameLayout android:id="@id/top_lines" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/bottom_lines" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

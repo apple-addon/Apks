@@ -1,0 +1,49 @@
+.class public LG3/z$a;
+.super LG3/z$f;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LG3/z;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, LG3/z$f;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public e(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const/16 v0, 0x2d
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LG3/z$f;->f(Ljava/lang/String;C)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method

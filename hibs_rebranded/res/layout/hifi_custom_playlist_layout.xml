@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include layout="@layout/widget_head_activity_3" />
+            </FrameLayout>
+            <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+                <ProgressBar android:id="@id/singerclassify_mBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <ListView android:id="@id/singerclassify_lv" android:paddingLeft="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

@@ -1,0 +1,1 @@
+create table if not exists NewPlaylist (_id INTEGER PRIMARY KEY AUTOINCREMENT,UseCache INTEGER,Name TEXT,ImplClassName TEXT,SaveFile TEXT);

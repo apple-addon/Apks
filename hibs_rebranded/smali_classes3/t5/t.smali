@@ -1,0 +1,58 @@
+.class public interface abstract Lt5/t;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lt5/t$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract getSongCount(Lcom/auraudio/music/smartplayer/medialist/MediaList;)I
+.end method
+
+.method public abstract onBackPressed()V
+.end method
+
+.method public abstract onClickBackButton()V
+.end method
+
+.method public abstract onClickBatchModeButton()V
+.end method
+
+.method public abstract onClickCloseButton()V
+.end method
+
+.method public abstract onClickOptionButton(Landroid/view/View;)V
+.end method
+
+.method public abstract onClickPlayAllMusicButton()V
+.end method
+
+.method public abstract onClickPlayRandomButton()V
+.end method
+
+.method public abstract onDestroy()V
+.end method
+
+.method public abstract onItemClick(Landroid/view/View;I)V
+.end method
+
+.method public abstract onItemLongClick(Landroid/view/View;I)V
+.end method
+
+.method public abstract onLongClickInInvalidPosition()V
+.end method
+
+.method public abstract onStart()V
+.end method
+
+.method public abstract onStop()V
+.end method
+
+.method public abstract setView(Lt5/t$a;Landroid/app/Activity;)V
+.end method

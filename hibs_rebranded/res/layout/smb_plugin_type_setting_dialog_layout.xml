@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:layout_gravity="center" android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RadioGroup android:orientation="vertical" android:id="@id/rg_smb" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp">
+        <RadioButton android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/rb_jcifs_ng" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:button="@drawable/skin_selector_checkbox_circle_3" android:text="@string/plugin_type_jcifs_ng" skin:enable="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="30.0dp" skin:enable="true" />
+        <RadioButton android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/rb_jcifs" android:background="@null" android:layout_width="match_parent" android:layout_height="40.0dp" android:button="@null" android:text="@string/plugin_type_jcifs" android:drawableLeft="@drawable/skin_selector_checkbox_circle_3" android:drawablePadding="10.0dp" skin:enable="true" />
+        <RadioButton android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/rb_smbj_rpc" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:button="@drawable/skin_selector_checkbox_circle_3" android:text="@string/plugin_type_smbj_rpc" skin:enable="true" />
+    </RadioGroup>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

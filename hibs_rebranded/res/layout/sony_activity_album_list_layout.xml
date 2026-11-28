@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/widget_head_activity_3" />
+                </FrameLayout>
+                <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+                    <ProgressBar android:id="@id/singerclassify_mBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                    <include android:id="@id/sort_head_view" layout="@layout/sony_album_head_filter_view" />
+                    <ListView android:id="@id/singerclassify_lv" android:paddingLeft="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:layout_below="@id/sort_head_view" />
+                </RelativeLayout>
+            </LinearLayout>
+            <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" />
+        </LinearLayout>
+    </com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>
+    <LinearLayout android:layout_gravity="end" android:orientation="vertical" android:id="@id/drawer_content" android:background="@color/skin_background" android:clickable="true" android:layout_width="300.0dp" android:layout_height="match_parent" skin:enable="true">
+        <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:textColor="@color/skin_primary_text" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="35.0dp" android:text="会员类型" skin:enable="true" />
+                <com.auraudio.music.onlinesource.sonyhires.uibean.SonyFilterGridView android:id="@id/processed_state_gv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:horizontalSpacing="10.0dp" android:verticalSpacing="10.0dp" android:numColumns="2" />
+                <TextView android:textColor="@color/skin_primary_text" android:id="@id/album_type" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="音乐类型" skin:enable="true" />
+                <com.auraudio.music.onlinesource.sonyhires.uibean.SonyFilterGridView android:id="@id/album_type_grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:horizontalSpacing="10.0dp" android:verticalSpacing="10.0dp" android:numColumns="2" />
+                <TextView android:textColor="@color/skin_primary_text" android:id="@id/bitrate_type" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="采样频率/比特深度" skin:enable="true" />
+                <com.auraudio.music.onlinesource.sonyhires.uibean.SonyFilterGridView android:id="@id/rate_type_grid" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:horizontalSpacing="10.0dp" android:verticalSpacing="10.0dp" android:numColumns="2" />
+                <TextView android:textColor="@color/skin_primary_text" android:id="@id/bround_type_grid" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="厂牌" skin:enable="true" />
+                <com.auraudio.music.onlinesource.sonyhires.uibean.SonyFilterGridView android:id="@id/processed_time_gv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:horizontalSpacing="10.0dp" android:verticalSpacing="10.0dp" android:numColumns="2" />
+            </LinearLayout>
+        </ScrollView>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+            <Button android:textColor="@color/skin_button_text" android:id="@id/drawer_btn_reset" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="重置" android:layout_weight="1.0" skin:enable="true" />
+            <Button android:textColor="@color/skin_button_text" android:id="@id/drawer_btn_ok" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="确定" android:layout_weight="1.0" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.drawerlayout.widget.DrawerLayout>

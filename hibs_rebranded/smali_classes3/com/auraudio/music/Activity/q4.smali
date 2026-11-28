@@ -1,0 +1,48 @@
+.class public final synthetic Lcom/auraudio/music/Activity/q4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/auraudio/music/Activity/UsbHidActivity$f;
+
+.field public final synthetic b:Landroid/widget/CompoundButton;
+
+.field public final synthetic c:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/auraudio/music/Activity/UsbHidActivity$f;Landroid/widget/CompoundButton;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/auraudio/music/Activity/q4;->a:Lcom/auraudio/music/Activity/UsbHidActivity$f;
+
+    iput-object p2, p0, Lcom/auraudio/music/Activity/q4;->b:Landroid/widget/CompoundButton;
+
+    iput-object p3, p0, Lcom/auraudio/music/Activity/q4;->c:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/Activity/q4;->a:Lcom/auraudio/music/Activity/UsbHidActivity$f;
+
+    iget-object v1, p0, Lcom/auraudio/music/Activity/q4;->b:Landroid/widget/CompoundButton;
+
+    iget-object v2, p0, Lcom/auraudio/music/Activity/q4;->c:Ljava/lang/String;
+
+    invoke-static {v0, v1, v2}, Lcom/auraudio/music/Activity/UsbHidActivity$f;->a(Lcom/auraudio/music/Activity/UsbHidActivity$f;Landroid/widget/CompoundButton;Ljava/lang/String;)V
+
+    return-void
+.end method

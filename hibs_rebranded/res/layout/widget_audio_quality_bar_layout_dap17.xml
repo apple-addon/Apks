@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/white_00" android:id="@id/tv_outputinfo_samplerate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="44KHz" />
+    <View android:background="@color/white_00" android:layout_width="1.0px" android:layout_height="10.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white_00" android:id="@id/tv_outputinfo_samplebit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="16bits" />
+    <View android:id="@id/bitrate_c" android:background="@color/white_00" android:layout_width="1.0px" android:layout_height="10.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white_00" android:id="@id/tv_outputinfo_bitrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="192Kbps" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/online_homepage_lv_item_title_rl" android:layout_width="match_parent" android:layout_height="25.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="5.0dp">
+        <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:id="@id/rank_lv_item_titletv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="35.0px" android:text="Hi-Res" skin:enable="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/rank_lv_item_two_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="单曲热播" android:layout_toRightOf="@id/rank_lv_item_titletv" android:layout_centerVertical="true" skin:enable="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/rank_lv_item_three_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/rank_lv_item_two_tv" android:layout_centerVertical="true" skin:enable="true" />
+        <ImageView android:id="@id/online_homepage_iv_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0px" android:src="@drawable/right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/rank_track_list_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/online_homepage_lv_item_title_rl" />
+</RelativeLayout>

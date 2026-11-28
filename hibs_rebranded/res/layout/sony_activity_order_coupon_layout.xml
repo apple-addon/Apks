@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:adavabced="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include layout="@layout/widget_head_activity_3" />
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/background_fragment_3" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <ExpandableListView android:id="@id/singerclassify_lv" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <Button android:textSize="16.0sp" android:textColor="@color/button_text" android:id="@id/btn_ensure" android:background="@drawable/selector_btn_login" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="10.0dp" android:text="确认选择" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

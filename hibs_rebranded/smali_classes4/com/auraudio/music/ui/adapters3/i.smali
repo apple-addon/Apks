@@ -1,0 +1,658 @@
+.class public Lcom/auraudio/music/ui/adapters3/i;
+.super Lcom/auraudio/music/ui/adapters/BaseRecyclerAdapter;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+.implements Landroid/view/View$OnLongClickListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/auraudio/music/ui/adapters3/i$a;,
+        Lcom/auraudio/music/ui/adapters3/i$b;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/auraudio/music/ui/adapters/BaseRecyclerAdapter<",
+        "Landroidx/recyclerview/widget/RecyclerView$E;",
+        ">;",
+        "Landroid/view/View$OnClickListener;",
+        "Landroid/view/View$OnLongClickListener;"
+    }
+.end annotation
+
+
+# instance fields
+.field public a:Landroid/content/Context;
+
+.field public b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+.field public c:Lcom/auraudio/music/ui/adapters3/i$a;
+
+.field public d:Lcom/auraudio/music/ui/adapters3/i$b;
+
+.field public e:Landroid/view/View$OnClickListener;
+
+.field public f:LS7/c;
+
+.field public g:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;LS7/c;)V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/auraudio/music/ui/adapters/BaseRecyclerAdapter;-><init>(Landroid/content/Context;)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x1
+
+    .line 5
+    iput v0, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 6
+    .line 7
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 8
+    .line 9
+    iput-object p2, p0, Lcom/auraudio/music/ui/adapters3/i;->f:LS7/c;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public c(Lcom/auraudio/music/smartplayer/medialist/MediaList;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iput v0, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$g;->notifyDataSetChanged()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public d(Lcom/auraudio/music/smartplayer/medialist/MediaList;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    iput v0, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$g;->notifyDataSetChanged()V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+.end method
+
+.method public getItemCount()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/ui/adapters3/i;->b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Lcom/auraudio/music/smartplayer/medialist/MediaList;->size()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    :goto_0
+    return v0
+.end method
+
+.method public onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$E;I)V
+    .locals 12
+
+    .line 1
+    check-cast p1, LH4/u;
+
+    .line 2
+    .line 3
+    iget-object v0, p1, LH4/u;->a:Landroid/view/View;
+
+    .line 4
+    .line 5
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    invoke-virtual {v0, v1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+
+    .line 10
+    .line 11
+    .line 12
+    iget-object v0, p1, LH4/u;->e:Lcom/auraudio/music/ui/widgets/AlwaysMarqueeTextView;
+
+    .line 13
+    .line 14
+    iget-object v1, p1, LH4/u;->c:Landroid/widget/TextView;
+
+    .line 15
+    .line 16
+    iget-object v2, p1, LH4/u;->f:Landroid/widget/ImageView;
+
+    .line 17
+    .line 18
+    iget-object v3, p1, LH4/u;->g:Landroid/widget/ImageView;
+
+    .line 19
+    .line 20
+    iget-object v4, p1, LH4/u;->h:Landroid/widget/CheckBox;
+
+    .line 21
+    .line 22
+    iget-object v5, p1, LH4/u;->j:Lcom/auraudio/music/ui/widgets/BlockingImageView;
+
+    .line 23
+    .line 24
+    iget-object v6, p1, LH4/u;->k:Landroid/widget/ProgressBar;
+
+    .line 25
+    .line 26
+    iget-object v7, p0, Lcom/auraudio/music/ui/adapters3/i;->e:Landroid/view/View$OnClickListener;
+
+    .line 27
+    .line 28
+    invoke-static {p2, v4, v3, v7}, LH4/u;->b(ILandroid/widget/CheckBox;Landroid/widget/ImageView;Landroid/view/View$OnClickListener;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget v3, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 32
+    .line 33
+    const/4 v4, 0x1
+
+    .line 34
+    if-ne v3, v4, :cond_0
+
+    .line 35
+    .line 36
+    iget-object v3, p0, Lcom/auraudio/music/ui/adapters3/i;->b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 37
+    .line 38
+    invoke-virtual {v3, p2}, Lcom/auraudio/music/smartplayer/medialist/MediaList;->get(I)Lcom/auraudio/music/smartplayer/mediaprovider/IMediaInfo;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p2
+
+    .line 42
+    check-cast p2, Lcom/auraudio/music/smartplayer/mediaprovider/MediaFile;
+
+    .line 43
+    .line 44
+    new-instance v3, Lcom/auraudio/music/smartplayer/model/ItemModel;
+
+    .line 45
+    .line 46
+    invoke-direct {v3, p2}, Lcom/auraudio/music/smartplayer/model/ItemModel;-><init>(Lcom/auraudio/music/smartplayer/mediaprovider/MediaFile;)V
+
+    .line 47
+    .line 48
+    .line 49
+    invoke-virtual {v3}, Lcom/auraudio/music/smartplayer/model/ItemModel;->isMmqMusic()Z
+
+    .line 50
+    .line 51
+    .line 52
+    move-result v4
+
+    .line 53
+    iget-object v7, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 54
+    .line 55
+    iget-object v8, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mName:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    invoke-static {v7, v0, v8}, LH4/u;->j(Landroid/content/Context;Lcom/auraudio/music/ui/widgets/AlwaysMarqueeTextView;Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iget-object v7, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mArtist:Ljava/lang/String;
+
+    .line 61
+    .line 62
+    iget-boolean v8, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->isDir:Z
+
+    .line 63
+    .line 64
+    iget v9, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 65
+    .line 66
+    invoke-static {v1, v7, v8, v9}, LH4/u;->d(Landroid/widget/TextView;Ljava/lang/String;ZI)V
+
+    .line 67
+    .line 68
+    .line 69
+    iget v1, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mQuality:I
+
+    .line 70
+    .line 71
+    iget v7, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mSampleSize:I
+
+    .line 72
+    .line 73
+    iget-wide v8, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mSampleRate:J
+
+    .line 74
+    .line 75
+    long-to-int v9, v8
+
+    .line 76
+    invoke-static {v2, v1, v7, v9, v4}, LH4/u;->k(Landroid/widget/ImageView;IIIZ)V
+
+    .line 77
+    .line 78
+    .line 79
+    iget-object v1, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 80
+    .line 81
+    invoke-static {v1, v0, p2}, LH4/u;->h(Landroid/content/Context;Lcom/auraudio/music/ui/widgets/AlwaysMarqueeTextView;Lcom/auraudio/music/smartplayer/mediaprovider/MediaFile;)Z
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p2
+
+    .line 85
+    iget-object v0, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mPath:Ljava/lang/String;
+
+    .line 86
+    .line 87
+    iget-object v1, p0, Lcom/auraudio/music/ui/adapters/BaseRecyclerAdapter;->mLoadingUuid:Ljava/lang/String;
+
+    .line 88
+    .line 89
+    invoke-static {p2, v6, v0, v1}, LH4/u;->i(ZLandroid/widget/ProgressBar;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 90
+    .line 91
+    .line 92
+    iget-boolean p2, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->isDir:Z
+
+    .line 93
+    .line 94
+    invoke-static {v5, p2}, LH4/u;->e(Landroid/widget/ImageView;Z)V
+
+    .line 95
+    .line 96
+    .line 97
+    iget-object p1, p1, LH4/u;->l:Landroid/widget/ImageView;
+
+    .line 98
+    .line 99
+    invoke-static {v4, p1}, LH4/u;->initMmqShow(ZLandroid/widget/ImageView;)V
+
+    .line 100
+    .line 101
+    .line 102
+    goto :goto_0
+
+    .line 103
+    :cond_0
+    const/4 v4, 0x2
+
+    .line 104
+    if-ne v3, v4, :cond_1
+
+    .line 105
+    .line 106
+    iget-object v3, p0, Lcom/auraudio/music/ui/adapters3/i;->b:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 107
+    .line 108
+    invoke-virtual {v3, p2}, Lcom/auraudio/music/smartplayer/medialist/MediaList;->get(I)Lcom/auraudio/music/smartplayer/mediaprovider/IMediaInfo;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object p2
+
+    .line 112
+    check-cast p2, Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;
+
+    .line 113
+    .line 114
+    new-instance v3, Lcom/auraudio/music/smartplayer/model/ItemModel;
+
+    .line 115
+    .line 116
+    invoke-direct {v3, p2}, Lcom/auraudio/music/smartplayer/model/ItemModel;-><init>(Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;)V
+
+    .line 117
+    .line 118
+    .line 119
+    invoke-virtual {v3}, Lcom/auraudio/music/smartplayer/model/ItemModel;->isMmqMusic()Z
+
+    .line 120
+    .line 121
+    .line 122
+    move-result v4
+
+    .line 123
+    iget-object v7, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 124
+    .line 125
+    iget-object v8, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mName:Ljava/lang/String;
+
+    .line 126
+    .line 127
+    invoke-static {v7, v0, v8}, LH4/u;->j(Landroid/content/Context;Lcom/auraudio/music/ui/widgets/AlwaysMarqueeTextView;Ljava/lang/String;)V
+
+    .line 128
+    .line 129
+    .line 130
+    iget-object v7, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mArtist:Ljava/lang/String;
+
+    .line 131
+    .line 132
+    iget v8, p0, Lcom/auraudio/music/ui/adapters3/i;->g:I
+
+    .line 133
+    .line 134
+    const/4 v9, 0x0
+
+    .line 135
+    invoke-static {v1, v7, v9, v8}, LH4/u;->d(Landroid/widget/TextView;Ljava/lang/String;ZI)V
+
+    .line 136
+    .line 137
+    .line 138
+    iget v1, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mQuality:I
+
+    .line 139
+    .line 140
+    iget v7, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mSampleSize:I
+
+    .line 141
+    .line 142
+    iget-wide v10, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mSampleRate:J
+
+    .line 143
+    .line 144
+    long-to-int v8, v10
+
+    .line 145
+    invoke-static {v2, v1, v7, v8, v4}, LH4/u;->k(Landroid/widget/ImageView;IIIZ)V
+
+    .line 146
+    .line 147
+    .line 148
+    iget-object v1, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 149
+    .line 150
+    invoke-static {v1, v0, p2}, LH4/u;->g(Landroid/content/Context;Landroid/widget/TextView;Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;)Z
+
+    .line 151
+    .line 152
+    .line 153
+    move-result p2
+
+    .line 154
+    iget-object v0, v3, Lcom/auraudio/music/smartplayer/model/ItemModel;->mUuid:Ljava/lang/String;
+
+    .line 155
+    .line 156
+    iget-object v1, p0, Lcom/auraudio/music/ui/adapters/BaseRecyclerAdapter;->mLoadingUuid:Ljava/lang/String;
+
+    .line 157
+    .line 158
+    invoke-static {p2, v6, v0, v1}, LH4/u;->i(ZLandroid/widget/ProgressBar;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 159
+    .line 160
+    .line 161
+    invoke-static {v5, v9}, LH4/u;->e(Landroid/widget/ImageView;Z)V
+
+    .line 162
+    .line 163
+    .line 164
+    iget-object p1, p1, LH4/u;->l:Landroid/widget/ImageView;
+
+    .line 165
+    .line 166
+    invoke-static {v4, p1}, LH4/u;->initMmqShow(ZLandroid/widget/ImageView;)V
+
+    .line 167
+    .line 168
+    .line 169
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public onClick(Landroid/view/View;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/ui/adapters3/i;->c:Lcom/auraudio/music/ui/adapters3/i$a;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    invoke-interface {v0, p1, v1}, Lcom/auraudio/music/ui/adapters3/i$a;->onItemClick(Landroid/view/View;I)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    return-void
+.end method
+
+.method public onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$E;
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->a:Landroid/content/Context;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const p2, 0x7f0d01a2
+
+    .line 8
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    invoke-virtual {p1, p2, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1, p0}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
+    .line 19
+    .line 20
+    .line 21
+    new-instance p2, LH4/u;
+
+    .line 22
+    .line 23
+    invoke-direct {p2, p1}, LH4/u;-><init>(Landroid/view/View;)V
+
+    .line 24
+    .line 25
+    .line 26
+    return-object p2
+.end method
+
+.method public onLongClick(Landroid/view/View;)Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/ui/adapters3/i;->d:Lcom/auraudio/music/ui/adapters3/i$b;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    check-cast v1, Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    invoke-interface {v0, p1, v1}, Lcom/auraudio/music/ui/adapters3/i$b;->onItemLongClick(Landroid/view/View;I)V
+
+    .line 16
+    .line 17
+    .line 18
+    :cond_0
+    const/4 p1, 0x1
+
+    .line 19
+    return p1
+.end method
+
+.method public setOnItemClickListener(Lcom/auraudio/music/ui/adapters3/i$a;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->c:Lcom/auraudio/music/ui/adapters3/i$a;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setOnItemLongClickListener(Lcom/auraudio/music/ui/adapters3/i$b;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->d:Lcom/auraudio/music/ui/adapters3/i$b;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setOnOptionClickListener(Landroid/view/View$OnClickListener;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/ui/adapters3/i;->e:Landroid/view/View$OnClickListener;
+
+    .line 2
+    .line 3
+    return-void
+.end method

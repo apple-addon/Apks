@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/item_group_name" android:background="@color/skin_head" android:paddingLeft="16.0dp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" skin:enable="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/item_group_recycler" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="150.0dp" android:layout_below="@id/item_group_name" />
+</RelativeLayout>

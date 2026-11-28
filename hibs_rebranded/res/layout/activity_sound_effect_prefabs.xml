@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_activity_head" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/layout_nav_top" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_temp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_custom" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_custom_title" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/plg_custom" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tvExpandIcCustom" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▽" skin:enable="true" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rl_custom" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/tv_custom_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_sys" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_sys_title" android:padding="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/plg_prefabs" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tvExpandIcSys" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="▽" skin:enable="true" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rl_system" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/tv_system_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_onserver" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/tv_onserver_title" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="服务器端" />
+                <ImageView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/right_arrow" android:rotationY="90.0" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="adavanced_item_m_top">8.0dp</dimen>
+    <dimen name="eq_pBar">0.0dp</dimen>
+    <dimen name="eq_textmagin">5.0dp</dimen>
+    <dimen name="eq_width">36.0dp</dimen>
+    <dimen name="gridview_album_art">110.0dp</dimen>
+    <dimen name="gridview_album_songname">108.0dp</dimen>
+    <dimen name="peq_line_view_label_font_size">8.0sp</dimen>
+    <dimen name="playbar_helght">204.0dp</dimen>
+    <dimen name="sldingmenu_itemsize">18.0sp</dimen>
+    <dimen name="song_name_padingtop">28.0dp</dimen>
+    <dimen name="version">16.0sp</dimen>
+</resources>

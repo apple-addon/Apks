@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/album_head" android:paddingBottom="10.0dp" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ProgressBar android:layout_gravity="center" android:id="@id/a_progressbar" android:focusable="false" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+    <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+    <FrameLayout android:id="@id/container_line" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/container_selector_head">
+        <include android:id="@id/line" android:visibility="gone" layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+    <com.auraudio.music.ui.widgets.indexable.IndexableRecyclerView android:id="@id/mgridview" android:focusable="false" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="11.0dp" android:horizontalSpacing="10.0dp" android:verticalSpacing="30.0dp" android:stretchMode="columnWidth" android:columnWidth="110.0dp" android:numColumns="auto_fit" android:layout_below="@id/container_line" />
+    <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog" android:background="@drawable/cirlcle_blue" android:focusable="false" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+    <com.auraudio.music.ui.widgets.PlayPositioningView android:id="@id/iv_play_positioning" android:padding="25.0dp" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ic_current_play_song_positioning_nor" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" skin:enable="true" />
+</RelativeLayout>

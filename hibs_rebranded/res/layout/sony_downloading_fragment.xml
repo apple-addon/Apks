@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_ing" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"> qwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww 
+        <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+    </FrameLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/list_ing" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:drawSelectorOnTop="false" android:cacheColorHint="@color/transparent" android:divider="@null" android:dividerHeight="0.5dp" style="@style/listview_style" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/list_null_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前无下载内容" />
+    </FrameLayout>
+</LinearLayout>

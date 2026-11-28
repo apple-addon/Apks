@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include android:id="@id/layout_top" layout="@layout/widget_head_activity_3_with_action" />
+    <include android:id="@id/l_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/layout_top" layout="@layout/widget_line_3_layout" />
+    <FrameLayout android:id="@id/fl_search" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/l_line">
+        <include layout="@layout/widget_head_activity_lan_search" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/vgTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/fl_search">
+        <include layout="@layout/widget_head_activity_lan_list" />
+    </FrameLayout>
+    <include android:id="@id/vline" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/vgTitle" layout="@layout/widget_line_3_layout" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:background="@color/skin_background" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_below="@id/vline" skin:enable="true" />
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="30.0dp">
+        <ImageView android:id="@id/playbar_imageview_cover_blur" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/container_playbar" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+            <ImageView android:id="@id/playbar_imageview_cover" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/skin_default_music_small" android:scaleType="centerCrop" android:layout_alignParentLeft="true" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/playbar_imageview_cover">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="8.0dp" android:layout_weight="3.0" android:layout_centerVertical="true">
+                    <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/playbar_textview_songname" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/company" android:singleLine="true" android:layout_weight="1.0" skin:enable="true" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/playbar_textview_artistname" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/def_arist_name" android:singleLine="true" android:layout_weight="1.0" skin:enable="true" />
+                </LinearLayout>
+                <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <com.auraudio.music.ui.widgets.ArcView android:layout_gravity="center" android:id="@id/playbar_arcview_progress" android:layout_width="42.0dp" android:layout_height="42.0dp" app:progress_background="@color/skin_item_line" skin:enable="true" />
+                    <ImageButton android:id="@id/playbar_button_play" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_selector_btn_playbar_play" android:layout_centerVertical="true" android:contentDescription="@string/cd_play_or_pause" skin:enable="true" />
+                </FrameLayout>
+                <ImageButton android:id="@id/playbar_button_next" android:background="@color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/skin_selector_btn_playbar_next" android:layout_weight="1.0" android:layout_centerVertical="true" android:contentDescription="@string/cd_next_song" skin:enable="true" />
+                <ImageButton android:id="@id/playbar_button_songlist" android:background="@color/transparent" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/skin_selector_btn_playbar_songlist" android:layout_weight="1.0" android:layout_centerVertical="true" android:contentDescription="@string/cd_playlist" skin:enable="true" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

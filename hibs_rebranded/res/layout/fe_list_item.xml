@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/diver_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="@dimen/line_marginleft" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.auraudio.music.ui.widgets.BlockingImageView android:layout_gravity="center_vertical" android:id="@id/itemIcon" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="@dimen/listview_album_art" android:layout_height="@dimen/listview_album_art" android:src="@drawable/file_icon" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+        <ProgressBar android:layout_gravity="center_vertical" android:id="@id/s_progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:progressBarStyleSmall" />
+        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:ellipsize="middle" android:gravity="center_vertical" android:id="@id/itemTitle" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/pic_text_marginleft" android:layout_marginRight="35.0dp" android:singleLine="true" />
+    </LinearLayout>
+    <CheckBox android:id="@id/f_checkbox" android:visibility="invisible" style="@style/item_checkbox" />
+    <ImageView android:id="@id/tip_information" android:src="@drawable/right_arrow" style="@style/bottom_arrow_view" />
+</RelativeLayout>

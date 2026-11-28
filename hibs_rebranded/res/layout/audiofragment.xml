@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/relative_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app1="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/songinfo" android:layout_width="match_parent" android:layout_height="90.0dp">
+        <ImageView android:id="@id/songUi" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/audiofragment_marginright" android:layout_marginTop="@dimen/audiofragment_margintop" android:src="@drawable/share_selector" />
+        <ImageView android:id="@id/share_iv" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/share_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:layout_marginBottom="6.0dp" android:layout_toLeftOf="@id/share_iv" android:layout_toRightOf="@id/songUi" android:layout_alignTop="@id/share_iv">
+            <TextView android:textSize="@dimen/text_size_medium" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center" android:id="@id/a_artrist" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="0.0dp" android:text="@string/company" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="marquee_forever" style="@style/shadow_text" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:gravity="center|bottom" android:id="@id/a_album" android:layout_width="match_parent" android:layout_height="0.0dp" android:singleLine="true" android:layout_weight="1.0" android:alpha="0.8" style="@style/shadow_text" />
+            <LinearLayout android:gravity="center|bottom" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/output_audio_info" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <ImageView android:layout_gravity="bottom" android:id="@id/a_usb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" />
+                <TextView android:textSize="@dimen/text_size_small" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/usb_line" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="12.0dp" android:text=" | " android:singleLine="true" android:alpha="0.8" style="@style/shadow_text" />
+                <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/af_audio_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:alpha="0.8" style="@style/shadow_text" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/circle_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/songinfo">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/r1" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="2.5">
+                <ImageView android:id="@id/cover_pic" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_center_cover" android:scaleType="centerCrop" />
+                <ImageView android:id="@id/cover_pic_shadow" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/album_shadow" android:scaleType="centerCrop" />
+                <ImageView android:id="@id/a_plalist" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="@dimen/audiofragment_marginright" android:src="@drawable/playlist_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" />
+                <ImageButton android:id="@id/a_model" android:background="@color/transparent" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="@dimen/audiofragment_marginright" android:src="@drawable/repeat_order_selector" android:scaleType="centerInside" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/bottom_layout" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="0.8">
+                <com.auraudio.music.ui.widgets.RepeatingImageButton android:id="@id/audio_player_prev" android:background="@drawable/holo_selector_transparent" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="30.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/previous_selector" android:scaleType="centerInside" android:layout_alignParentLeft="true" />
+                <com.auraudio.music.ui.widgets.RepeatingImageButton android:id="@id/audio_player_next" android:background="@drawable/holo_selector_transparent" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="30.0dp" android:src="@drawable/next_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <com.auraudio.music.ui.widgets.CircularSeekBar android:id="@id/circularSeekBar1" android:layout_width="200.0dp" android:layout_height="200.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" app1:circle_color="@color/light_grey" app1:circle_progress_color="#FFB90F" app1:circle_stroke_width="1.0" app1:circle_x_radius="20.0" app1:circle_y_radius="20.0" app1:end_angle="260.0" app1:pointer_alpha_ontouch="100" app1:pointer_color="#bbFFFFFF" app1:pointer_halo_color="#FFFFFF" app1:pointer_radius="2.3" app1:start_angle="-80.0" app1:use_custom_radii="true" />
+    </RelativeLayout>
+</RelativeLayout>

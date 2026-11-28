@@ -1,0 +1,108 @@
+.class Lcom/auraudio/music/smartplayer/user/UserCall$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lra/g;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/auraudio/music/smartplayer/user/UserCall;->call(Lcom/auraudio/music/smartplayer/user/Callback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lra/g<",
+        "Ljava/lang/Throwable;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/auraudio/music/smartplayer/user/UserCall;
+
+.field final synthetic val$callback:Lcom/auraudio/music/smartplayer/user/Callback;
+
+
+# direct methods
+.method public constructor <init>(Lcom/auraudio/music/smartplayer/user/UserCall;Lcom/auraudio/music/smartplayer/user/Callback;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/smartplayer/user/UserCall$2;->this$0:Lcom/auraudio/music/smartplayer/user/UserCall;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/auraudio/music/smartplayer/user/UserCall$2;->val$callback:Lcom/auraudio/music/smartplayer/user/Callback;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic accept(Ljava/lang/Object;)V
+    .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation build Lna/f;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 1
+    check-cast p1, Ljava/lang/Throwable;
+
+    invoke-virtual {p0, p1}, Lcom/auraudio/music/smartplayer/user/UserCall$2;->accept(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method public accept(Ljava/lang/Throwable;)V
+    .locals 1
+    .param p1    # Ljava/lang/Throwable;
+        .annotation build Lna/f;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .line 2
+    invoke-static {}, Lcom/auraudio/music/smartplayer/user/UserManager;->getInstance()Lcom/auraudio/music/smartplayer/user/UserManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/auraudio/music/smartplayer/user/UserManager;->updateLoginStatusFailed()V
+
+    .line 3
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/user/UserCall$2;->val$callback:Lcom/auraudio/music/smartplayer/user/Callback;
+
+    invoke-interface {v0, p1}, Lcom/auraudio/music/smartplayer/user/Callback;->onError(Ljava/lang/Throwable;)V
+
+    return-void
+.end method

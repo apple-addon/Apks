@@ -1,0 +1,216 @@
+.class public Lu7/q$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lu7/q;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<F:",
+        "Ljava/lang/Object;",
+        "T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# instance fields
+.field public a:Lu7/q$g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu7/q$g<",
+            "TF;>;"
+        }
+    .end annotation
+.end field
+
+.field public b:Lu7/q$g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu7/q$g<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public c:I
+
+.field public d:Lu7/d0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu7/d0<",
+            "TT;TF;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ILu7/d0;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Class<",
+            "TF;>;",
+            "Ljava/lang/String;",
+            "Ljava/lang/Class<",
+            "TT;>;",
+            "Ljava/lang/String;",
+            "I",
+            "Lu7/d0<",
+            "TT;TF;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, Lu7/q$g;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1, p2}, Lu7/q$g;-><init>(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, p0, Lu7/q$b;->a:Lu7/q$g;
+
+    .line 10
+    .line 11
+    new-instance p1, Lu7/q$g;
+
+    .line 12
+    .line 13
+    invoke-direct {p1, p3, p4}, Lu7/q$g;-><init>(Ljava/lang/Class;Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lu7/q$b;->b:Lu7/q$g;
+
+    .line 17
+    .line 18
+    iput p5, p0, Lu7/q$b;->c:I
+
+    .line 19
+    .line 20
+    iput-object p6, p0, Lu7/q$b;->d:Lu7/d0;
+
+    .line 21
+    .line 22
+    return-void
+.end method
+
+
+# virtual methods
+.method public equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    .line 1
+    check-cast p1, Lu7/q$b;
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lu7/q$b;->a:Lu7/q$g;
+
+    .line 4
+    .line 5
+    iget-object v1, p1, Lu7/q$b;->a:Lu7/q$g;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, v1}, Lu7/q$g;->equals(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    iget-object v0, p0, Lu7/q$b;->b:Lu7/q$g;
+
+    .line 14
+    .line 15
+    iget-object p1, p1, Lu7/q$b;->b:Lu7/q$g;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, p1}, Lu7/q$g;->equals(Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-eqz p1, :cond_0
+
+    .line 22
+    .line 23
+    const/4 p1, 0x1
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 26
+    :goto_0
+    return p1
+.end method
+
+.method public hashCode()I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lu7/q$b;->a:Lu7/q$g;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lu7/q$g;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    iget-object v1, p0, Lu7/q$b;->b:Lu7/q$g;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Lu7/q$g;->hashCode()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    xor-int/2addr v0, v1
+
+    .line 14
+    return v0
+.end method

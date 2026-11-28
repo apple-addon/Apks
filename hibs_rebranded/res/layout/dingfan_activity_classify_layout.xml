@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+            <include android:id="@id/topbar" layout="@layout/widget_head_activity_3" />
+            <RelativeLayout android:id="@id/head_layout" android:layout_width="match_parent" android:layout_height="70.0dp">
+                <ImageView android:id="@id/mode_iv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/i5_listview_title_backicon_right_padding" android:src="@drawable/dingfan_i5_mode" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/switch_btn" android:padding="5.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="15.0dp" android:src="@drawable/skin_selector_btn_sortlist_by_album" android:layout_toLeftOf="@id/mode_iv" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_switch_list_style" skin:enable="true" />
+                <FrameLayout android:id="@id/imageview_sdcard" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/i5_listview_left_padding" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+                    <ImageView android:layout_width="@dimen/i5_listview_title_imageview_widthandheight" android:layout_height="@dimen/i5_listview_title_imageview_widthandheight" android:src="@drawable/dingfan_secondary_ic_tfcard" android:alpha="1.0" />
+                </FrameLayout>
+                <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/switch_btn" android:layout_toRightOf="@id/imageview_sdcard" android:layout_centerVertical="true">
+                    <ImageView android:id="@id/classify_title_iv" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginLeft="13.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" />
+                    <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/type_name" android:layout_width="match_parent" android:layout_height="25.0dp" android:layout_marginLeft="@dimen/login_mode_text_top" android:singleLine="true" android:layout_toRightOf="@id/classify_title_iv" android:layout_alignTop="@id/classify_title_iv" skin:enable="true" />
+                    <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:gravity="center_vertical" android:id="@id/type_num" android:layout_width="match_parent" android:layout_height="25.0dp" android:layout_marginLeft="@dimen/login_mode_text_top" android:singleLine="true" android:layout_toRightOf="@id/classify_title_iv" android:layout_below="@id/type_name" skin:enable="true" />
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                    <include layout="@layout/widget_line_3_layout" />
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <ProgressBar android:id="@id/classifyactivity_mBar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <ListView android:id="@id/classifyacticity_lv" android:padding="0.0dp" android:focusable="true" android:visibility="gone" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:drawSelectorOnTop="false" android:divider="@null" />
+                <GridView android:id="@id/mgridview" android:padding="0.0dp" android:focusable="true" android:visibility="gone" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:drawSelectorOnTop="false" android:verticalSpacing="20.0px" android:numColumns="3" />
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

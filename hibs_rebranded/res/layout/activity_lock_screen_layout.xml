@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/cover" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_center_cover" android:scaleType="centerCrop" />
+    <com.auraudio.music.ui.view.RoundAngleImageView android:id="@id/cover_background" android:visibility="gone" android:layout_width="200.0dp" android:layout_height="200.0dp" android:src="@drawable/skin_center_cover" android:scaleType="centerInside" app:radius="@dimen/round_angle_imageview_radius" />
+    <View android:background="#99000000" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="50.0sp" android:textColor="#b8ffffff" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="100.0dp" android:text="20:20" />
+        <TextView android:textSize="16.0sp" android:textColor="#9affffff" android:id="@id/tv_song" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:text="20:20" android:layout_below="@id/tv_time" />
+        <TextView android:textSize="15.0sp" android:textColor="#89ffffff" android:id="@id/tv_artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="2.0dp" android:text="20:20" android:layout_below="@id/tv_song" />
+        <RelativeLayout android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="30.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <ImageView android:id="@id/tip_ic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lock_screen_tips_slide" android:layout_centerVertical="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="@string/lock_screen_tips" android:layout_toRightOf="@id/tip_ic" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center" android:id="@id/container_control" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="50.0dp" android:layout_marginRight="50.0dp" android:layout_above="@id/tv_tips">
+            <ImageButton android:id="@id/imgb_play_previous" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_previous_sel" android:scaleType="fitCenter" android:contentDescription="@string/cd_play_previous" />
+            <ImageButton android:id="@id/imgb_play_or_pause" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/btn_play_nor" android:scaleType="fitCenter" android:contentDescription="@string/cd_play_or_pause" />
+            <ImageButton android:id="@id/imgb_play_next" android:background="?android:selectableItemBackground" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/btn_next_sel" android:scaleType="fitCenter" android:contentDescription="@string/cd_play_next" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

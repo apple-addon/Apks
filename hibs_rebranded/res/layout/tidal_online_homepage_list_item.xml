@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/online_homepage_lv_item_title_rl" android:layout_width="match_parent" android:layout_height="35.0dp" android:layout_marginTop="5.0dp">
+        <TextView android:textSize="13.0sp" android:textColor="#80ffffff" android:id="@id/online_homepage_lv_item_titletv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="35.0px" android:text="Hi-Res" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/online_homepage_iv_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0px" android:src="@drawable/right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.auraudio.music.onlinesource.tidal.TidalHomeScrollview android:id="@id/scrollView_content" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:paddingBottom="12.0dp" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/online_homepage_lv_item_title_rl">
+        <LinearLayout android:orientation="horizontal" android:id="@id/list_content_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </com.auraudio.music.onlinesource.tidal.TidalHomeScrollview>
+</RelativeLayout>

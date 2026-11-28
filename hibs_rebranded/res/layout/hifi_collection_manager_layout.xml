@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/l1" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" skin:enable="true">
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_select" android:gravity="center" android:id="@id/album_btn" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/albumString" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_nor" android:gravity="center" android:id="@id/song_btn" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/song" android:layout_weight="1.0" skin:enable="true" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/selet_layout">
+                <include layout="@layout/widget_line_3_layout" />
+            </FrameLayout>
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/download_file_page" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:id="@id/vPager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <RelativeLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

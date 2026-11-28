@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:background="@color/transparent_black" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/white" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/black" android:gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" />
+        <View android:background="#10000000" android:layout_width="match_parent" android:layout_height="2.0px" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/black" android:ellipsize="start" android:id="@id/loadingfilename_textview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="15.0dp" android:text="显示当前操作文件路径" android:singleLine="true" />
+        <ProgressBar android:id="@id/progressbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:max="1000" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/black" android:id="@id/loading_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="20.0dp" android:text="加载中" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <Button android:id="@id/skip" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="40.0dp" android:text="@string/skip" />
+            <Button android:id="@id/continures" android:visibility="gone" android:layout_width="100.0dp" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:text="@string/stop" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="15.0sp" android:textColor="@color/skin_secondary_text" android:layout_gravity="center_vertical" android:id="@id/dsd_sample_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="88.2kHz PCM" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin" />

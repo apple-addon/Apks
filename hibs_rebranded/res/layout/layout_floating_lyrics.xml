@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rlFrame" android:background="#88666666" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="20.0sp" android:textColor="#ee229922" android:gravity="center" android:id="@id/tvLyricLine1PlaceHolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="20.0sp" android:textColor="#ee229922" android:gravity="center" android:id="@id/tvLyricLine2PlaceHolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="" android:layout_below="@id/tvLyricLine1PlaceHolder" android:layout_centerHorizontal="true" />
+        <LinearLayout android:id="@id/llControl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/tvLyricLine2PlaceHolder" android:layout_centerHorizontal="true">
+            <FrameLayout android:id="@id/flToLock" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/ibLock" android:background="@color/transparent" android:padding="16.0dp" android:focusable="false" android:clickable="false" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/skin_selector_btn_lock" android:scaleType="centerCrop" android:contentDescription="lock" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flPrev" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/ibPrev" android:background="@color/transparent" android:padding="16.0dp" android:focusable="false" android:clickable="false" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/skin_selector_btn_previous2" android:scaleType="centerCrop" android:contentDescription="@string/cd_play_previous" />
+            </FrameLayout>
+            <FrameLayout android:layout_gravity="center" android:id="@id/flPlay" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/ibPlay" android:background="@color/transparent" android:padding="12.0dp" android:clickable="false" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/skin_selector_btn_play2" android:scaleType="centerCrop" android:adjustViewBounds="true" android:contentDescription="@string/cd_play_or_pause" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flNext" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/ibNext" android:background="@color/transparent" android:padding="16.0dp" android:focusable="false" android:nextFocusLeft="@id/imgb_audioplay_playbar_play" android:clickable="false" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/skin_selector_btn_next2" android:scaleType="centerCrop" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flToSettings" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/ibSettings" android:background="@color/transparent" android:padding="14.0dp" android:focusable="false" android:clickable="false" android:layout_width="52.0dp" android:layout_height="52.0dp" android:src="@drawable/skin_selector_btn_settings" android:scaleType="centerCrop" android:contentDescription="settings" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/llSettings" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:layout_below="@id/llControl" android:layout_centerHorizontal="true">
+            <FrameLayout android:id="@id/flColor1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vColor1" android:background="@drawable/shape_color_item_1" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flColor2" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vColor2" android:background="@drawable/shape_color_item_2" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flColor3" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vColor3" android:background="@drawable/shape_color_item_3" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flColor4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vColor4" android:background="@drawable/shape_color_item_4" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flColor5" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vColor5" android:background="@drawable/shape_color_item_5" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flFontSizeBigger" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vFontSizeBigger" android:background="@drawable/ic_font_add" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/flFontSizeSmaller" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <View android:layout_gravity="center" android:id="@id/vFontSizeSmaller" android:background="@drawable/ic_font_sub" android:focusable="false" android:clickable="false" android:layout_width="32.0dp" android:layout_height="32.0dp" />
+            </FrameLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/ivClose" android:layout_width="34.0dp" android:layout_height="34.0dp" android:src="@drawable/ic_nav_close_nor_white" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.auraudio.music.widget.StrokeTextView android:textSize="20.0sp" android:textColor="#ee54c6f2" android:ellipsize="marquee" android:gravity="center" android:id="@id/tvLyric1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/app_name" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+        <com.auraudio.music.widget.StrokeTextView android:textSize="20.0sp" android:textColor="#fffbfbfc" android:ellipsize="marquee" android:gravity="center" android:id="@id/tvLyric2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="MAKE MUSIC MORE MUSICAL" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+    </LinearLayout>
+</RelativeLayout>

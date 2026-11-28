@@ -1,0 +1,46 @@
+.class public final synthetic LP6/n2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:LP6/r2;
+
+
+# direct methods
+.method public synthetic constructor <init>(LP6/r2;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, LP6/n2;->a:LP6/r2;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LP6/n2;->a:LP6/r2;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p1}, LP6/r2;->d(LP6/r2;Landroid/view/View;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

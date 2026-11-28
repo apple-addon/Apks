@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gridview_album_art">160.0dp</dimen>
+    <dimen name="peq_line_view_label_font_size">10.0sp</dimen>
+    <dimen name="sldingmenu_itemsize">23.0sp</dimen>
+    <dimen name="version">20.0sp</dimen>
+</resources>

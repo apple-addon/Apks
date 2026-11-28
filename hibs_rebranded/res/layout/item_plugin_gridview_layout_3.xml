@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/r_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/imgv_cover" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_plugin_add_nor" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="12.0dp" android:text="PlugIn" android:singleLine="true" android:layout_below="@id/imgv_cover" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/imgv_remove" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_plugin_remove_nor" android:layout_alignLeft="@id/imgv_cover" android:layout_alignTop="@id/imgv_cover" />
+</RelativeLayout>

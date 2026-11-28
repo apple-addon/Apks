@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="220.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/peq_enter_a_new_set_name" skin:enable="true" />
+        <EditText android:theme="@style/MyEditText" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/editText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="30.0dp" android:layout_marginRight="16.0dp" android:singleLine="true" android:maxLength="30" skin:enable="true" />
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+            <RelativeLayout android:gravity="center_vertical" android:id="@id/re_range_low" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+                <TextView android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:id="@id/mseb_name" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/save_to_local_file" android:layout_toStartOf="@id/checkbox_save" skin:enable="true" />
+                <CheckBox android:id="@id/checkbox_save" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" style="@style/mseb_sava_local_checkbox" />
+            </RelativeLayout>
+            <TextView android:textColor="@color/skin_primary_text" android:id="@id/commit" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ensure" android:layout_below="@id/re_range_low" android:layout_marginEnd="10.0dp" android:layout_alignParentEnd="true" skin:enable="true" />
+            <TextView android:textColor="@color/skin_primary_text" android:id="@id/cancl" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="30.0dp" android:text="@string/cancle" android:layout_toLeftOf="@id/commit" android:layout_below="@id/re_range_low" skin:enable="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

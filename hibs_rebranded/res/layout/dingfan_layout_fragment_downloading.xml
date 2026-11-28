@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_ing" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/widget_listview_downloading_top_layout" />
+        <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+    </FrameLayout>
+    <include layout="@layout/widget_line_3_layout" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/list_ing" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:scrollbars="vertical" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="@color/transparent" android:divider="#ffffff" style="@style/listview_style" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/skin_background" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="5.0dp" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_margin="8.0dp">
+        <com.auraudio.music.ui.widgets.ArcView android:id="@id/arcview_storage_size" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/imgv_storage_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/list_folder_ic_memory" />
+    </FrameLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="66.0dp">
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/tv_storage_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/storage_external" skin:enable="true" />
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:id="@id/tv_division" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:text="/" android:layout_toRightOf="@id/tv_storage_name" android:layout_alignBaseline="@id/tv_storage_name" android:importantForAccessibility="no" skin:enable="true" />
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:id="@id/tv_storage_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="共64G，剩余16G" android:layout_below="@id/tv_storage_name" android:layout_alignLeft="@id/tv_storage_name" skin:enable="true" />
+            <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_secondary_text" android:id="@id/tv_song_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="163首" android:layout_toRightOf="@id/tv_division" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" skin:enable="true" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="right|center" android:id="@id/imgv_right_arrows" android:background="@color/transparent" android:focusable="false" android:clickable="false" android:layout_width="45.0dp" android:layout_height="45.0dp" android:src="@drawable/right_arrow" android:scaleType="centerInside" android:contentDescription="@string/cd_enter" android:importantForAccessibility="no" />
+        <FrameLayout android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>

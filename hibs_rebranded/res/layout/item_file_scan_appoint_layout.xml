@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:layout_width="match_parent" android:layout_height="58.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:orientation="horizontal" android:focusable="false" android:nextFocusLeft="@id/itemIcon" android:nextFocusRight="@id/checkbox_container" android:layout_width="match_parent" android:layout_height="58.0dp">
+        <com.auraudio.music.ui.widgets.BlockingImageView android:layout_gravity="center_vertical" android:id="@id/itemIcon" android:focusable="false" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="18.0dp" android:layout_marginRight="18.0dp" android:src="@drawable/list_ic_folder" android:scaleType="centerInside" android:adjustViewBounds="true" android:layout_centerVertical="true" />
+        <RelativeLayout android:id="@id/checkbox_container" android:focusable="false" android:layout_width="@dimen/back_button_size" android:layout_height="@dimen/back_button_size" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <CheckBox android:id="@id/f_checkbox2" android:background="#00000000" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/skin_selector_checkbox_circle_3" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/itemTitle" android:focusable="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="5.0dp" android:singleLine="true" android:layout_toLeftOf="@id/checkbox_container" android:layout_toRightOf="@id/itemIcon" skin:enable="true" />
+        <FrameLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/itemIcon" android:layout_alignParentBottom="true">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

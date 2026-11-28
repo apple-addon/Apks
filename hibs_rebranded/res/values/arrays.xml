@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bill_status">
+        <item>未支付</item>
+        <item>支付中</item>
+        <item>支付成功</item>
+        <item>支付失败</item>
+        <item>已退款</item>
+        <item>已取消</item>
+    </string-array>
+    <string-array name="dsps">
+        <item>Advanced Limiter</item>
+        <item>Convert mono to stereo</item>
+        <item>Convert stereo to 4 channels</item>
+        <item>Crossfader</item>
+        <item>Downmix channels to mono</item>
+        <item>Downmic channels to stereo</item>
+        <item>Equalizer</item>
+        <item>Hard -6dB limiter</item>
+        <item>Move stereo to rear channels</item>
+        <item>Resampler (dBpoweramp/SSRC)</item>
+        <item>Resampler (PPHS)</item>
+        <item>Reverse stereo channels</item>
+        <item>Skip Silence</item>
+    </string-array>
+    <string-array name="guide_subtitle">
+        <item>"Lossless music
+A Listening perfectly"</item>
+        <item>"Free to choose
+A Classic reappeared"</item>
+        <item>"Premium music library
+Enjog lossless music"</item>
+        <item>"Featuring music library
+Lossless CD quality"</item>
+        <item>"Multiple MQA unfolding
+Take you there"</item>
+        <item>Choice of over 5 million users</item>
+        <item>Native DSD512</item>
+        <item>Make music more musical</item>
+    </string-array>
+    <string-array name="guide_title">
+        <item>SD or USB drives support</item>
+        <item>Added custom theme function</item>
+        <item>Built-in Hi-Res Music</item>
+        <item>TIDAL Hi-Fi Music Streaming</item>
+        <item>MQA supported</item>
+        <item>Mature USB Audio architecture</item>
+        <item>"Wide lossless/lossy audio
+format support"</item>
+        <item>HiByMusic</item>
+    </string-array>
+    <string-array name="jazzy_effects">
+        <item>Standard</item>
+        <item>Tablet</item>
+        <item>CubeIn</item>
+        <item>CubeOut</item>
+        <item>FlipVertical</item>
+        <item>FlipHorizontal</item>
+        <item>Stack</item>
+        <item>ZoomIn</item>
+        <item>ZoomOut</item>
+        <item>RotateUp</item>
+        <item>RotateDown</item>
+        <item>Accordion</item>
+    </string-array>
+    <string-array name="oauth_scopes">
+        <item>onedrive.readwrite</item>
+        <item>onedrive.appfolder</item>
+        <item>wl.offline_access</item>
+    </string-array>
+    <string-array name="oauth_scopes2">
+        <item>User.Read</item>
+        <item>Files.Read</item>
+    </string-array>
+    <string-array name="sony_album_type">
+        <item>全部</item>
+        <item>古典</item>
+        <item>爵士</item>
+        <item>流行</item>
+        <item>其他</item>
+    </string-array>
+    <string-array name="sony_album_type_value">
+        <item></item>
+        <item>7</item>
+        <item>1</item>
+        <item>4</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="sony_bit_rate_type">
+        <item>全部</item>
+        <item>192kHz/24bit</item>
+        <item>96kHz/24bit</item>
+        <item>88.2kHz/24bit</item>
+        <item>48kHz/24bit</item>
+        <item>44.1kHz/24bit</item>
+        <item>44.1kHz/16bit</item>
+        <item>48kHz/16bit</item>
+    </string-array>
+    <string-array name="sony_bit_rate_type_value">
+        <item></item>
+        <item>192kHz/24bit</item>
+        <item>96kHz/24bit</item>
+        <item>88.2kHz/24bit</item>
+        <item>48kHz/24bit</item>
+        <item>44.1kHz/24bit</item>
+        <item>44.1kHz/16bit</item>
+        <item>48kHz/16bit</item>
+    </string-array>
+    <string-array name="sony_bround_type">
+        <item>全部</item>
+        <item>Tundra</item>
+        <item>Antarctica</item>
+        <item>Loft</item>
+        <item>Kings Collegeca</item>
+    </string-array>
+    <string-array name="sony_format_type">
+        <item>全部</item>
+        <item>FLAC</item>
+    </string-array>
+    <string-array name="sony_member_type">
+        <item>全部</item>
+        <item>PLUS会员</item>
+        <item>Premium会员</item>
+    </string-array>
+</resources>

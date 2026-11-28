@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/shape_bottom_sheet_dialog" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="start" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/audio_out" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="start" android:id="@id/tvAll" android:background="@color/black_01" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HiBy Audio Core: xx\nApp 版本: 1.0.0\n输入采样率: 48000Hz\n输出采样率: 48000Hz" android:paddingStart="16.0dp" />
+    <androidx.core.widget.NestedScrollView android:background="@color/black_01" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/llAudioPath" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

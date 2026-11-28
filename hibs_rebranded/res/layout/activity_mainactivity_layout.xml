@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/main_activity_head" android:background="@color/skin_main_head" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:setting="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:gravity="center|bottom" android:id="@id/container_head" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/container_user_icon" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:contentDescription="@string/cd_user_info_icon">
+            <ImageView android:layout_gravity="center|bottom" android:id="@id/main_img_login" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:importantForAccessibility="no" setting:type="circle" setting:usersrc="@drawable/list_login_ic_default_icon" />
+        </FrameLayout>
+        <ImageView android:id="@id/main_img_set" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/selector_btn_set" android:layout_weight="1.0" />
+        <ImageView android:id="@id/main_img_local" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/tab_btn_localmusic_nor" android:layout_weight="1.0" android:contentDescription="@string/cd_local_songs" skin:enable="true" />
+        <ImageView android:id="@id/main_img_list" android:background="@color/transparent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/tab_btn_songlist_nor" android:layout_weight="1.0" android:contentDescription="@string/cd_songs_list" skin:enable="true" />
+        <ImageView android:id="@id/main_img_online_source" android:background="@color/transparent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/tab_btn_onlinemusic_nor" android:layout_weight="1.0" android:contentDescription="@string/cd_songs_online" skin:enable="true" />
+        <RelativeLayout android:gravity="center" android:id="@id/main_container_hibylink" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:contentDescription="@string/cd_auraudio_link">
+            <ImageView android:id="@id/main_img_hibylink" android:background="@color/transparent" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:src="@drawable/tab_btn_auraudiolink_nor" skin:enable="true" />
+            <ImageView android:id="@id/main_img_battery" android:background="@color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:src="@drawable/batt_100" android:layout_toRightOf="@id/main_img_hibylink" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="right|bottom" android:id="@id/main_img_search" android:paddingTop="10.0dp" android:paddingRight="10.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/tab_btn_search_nor" android:layout_weight="1.0" android:contentDescription="@string/cd_search" skin:enable="true" />
+        <ImageView android:layout_gravity="right|bottom" android:id="@id/iv_qr_scan" android:paddingTop="10.0dp" android:paddingRight="0.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_scan" android:layout_weight="1.0" android:contentDescription="@string/cd_search" skin:enable="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/close_button" android:background="#0000ff00" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="match_parent" android:src="@drawable/open_button_image" android:scaleType="centerInside" android:contentDescription="@string/cd_close" />
+    <FrameLayout android:id="@id/container_playbar" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_alignParentBottom="true" skin:enable="true">
+        <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <include android:id="@id/container_selector_bottom" android:visibility="gone" layout="@layout/bottom_selector_3" />
+    </FrameLayout>
+    <RelativeLayout android:orientation="horizontal" android:id="@id/fragment_background" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/container_playbar" android:layout_below="@id/container_head" skin:enable="true">
+        <FrameLayout android:id="@id/container_content_resouse" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:id="@id/viewpager_main_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

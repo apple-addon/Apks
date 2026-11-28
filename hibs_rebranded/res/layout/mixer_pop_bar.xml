@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/dialog_background_3" android:layout_width="match_parent" android:layout_height="300.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/tv_range" android:background="@color/dialog_background_3" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:text="@string/tv_slider_range_setting" />
+    </LinearLayout>
+    <ImageView android:id="@id/image_range" android:background="#eee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@id/tv_range" />
+    <LinearLayout android:orientation="vertical" android:id="@id/online_list_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/bt" android:layout_below="@id/image_range">
+        <TextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/network_tips" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="@string/networkError" />
+        <ListView android:id="@id/mseb_online_listview" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null" />
+    </LinearLayout>
+    <RadioGroup android:id="@id/radio_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_below="@id/image_range" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+        <RadioButton android:textSize="15.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/radio_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tv_fine_tuning" />
+        <RadioButton android:textSize="15.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/radio_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tv_middling" />
+        <RadioButton android:textSize="15.0sp" android:textColor="#ffffff" android:layout_gravity="center_vertical" android:id="@id/radio_wide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tv_excessive" />
+    </RadioGroup>
+    <ImageView android:background="#eee" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_above="@id/bt" />
+    <LinearLayout android:id="@id/bt" android:background="@color/dialog_background_3" android:layout_width="match_parent" android:layout_height="58.0dp" android:weightSum="3.0" android:layout_alignParentBottom="true" android:layout_alignParentStart="true">
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/eq_save" android:background="@color/dialog_background_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/peq_store" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/mesb_online" android:background="@color/dialog_background_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/on_line" android:layout_weight="1.0" />
+        <TextView android:textSize="15.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/eq_Import" android:background="@color/dialog_background_3" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/peq_import" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

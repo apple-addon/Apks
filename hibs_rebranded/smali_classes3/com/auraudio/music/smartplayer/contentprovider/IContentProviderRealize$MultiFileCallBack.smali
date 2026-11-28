@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/auraudio/music/smartplayer/contentprovider/IContentProviderRealize$MultiFileCallBack;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/auraudio/music/smartplayer/contentprovider/IContentProviderRealize;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "MultiFileCallBack"
+.end annotation
+
+
+# virtual methods
+.method public abstract callback(Lcom/auraudio/music/smartplayer/contentprovider/MultiFileImpl;)V
+.end method

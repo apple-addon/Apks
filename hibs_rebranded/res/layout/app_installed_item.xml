@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="14.0sp" android:id="@id/uninstall_bt" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/uninstall" android:layout_centerVertical="true" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" android:layout_marginEnd="15.0dp" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="@dimen/strage_text_size" android:textColor="@color/skin_primary_text" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="应用名称" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/app_icon" skin:enable="true" />
+    <com.auraudio.music.ui.view.RoundAngleImageView android:layout_gravity="center_horizontal" android:id="@id/app_icon" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="20.0dp" android:layout_marginBottom="20.0dp" android:src="@drawable/hifi_music_icon" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" app:radius="50.0dp" />
+</RelativeLayout>

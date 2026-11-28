@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="200.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/name" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" />
+    <RelativeLayout android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="200.0dp" android:layout_height="wrap_content">
+        <ProgressBar android:layout_width="70.0dp" android:layout_height="70.0dp" android:indeterminateDrawable="@anim/circle_progress_animation" android:layout_centerInParent="true" />
+        <TextView android:textSize="15.0sp" android:textColor="#fb802b" android:gravity="center" android:id="@id/count" android:paddingBottom="20.0dp" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/count_song" android:paddingTop="20.0dp" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="add_to_local_db_prompt">
+        <item quantity="one">發現 %d 個新檔案，是否新增至本機資料庫？</item>
+        <item quantity="other">發現 %d 個新檔案，是否新增至本機資料庫？</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 則新通知</item>
+        <item quantity="other">%d 則新通知</item>
+    </plurals>
+</resources>

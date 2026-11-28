@@ -1,0 +1,25 @@
+{
+  "id": "lrc_tt",
+  "name": "TH",
+  "type": "lrc",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "http://musicapi.taihe.com/v1/restserver/ting?method=baidu.ting.search.catalogSug&query={keyword}",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "song",
+      "urlPath": "songid"
+    }
+  },
+  "detail": {
+    "url": "http://musicapi.taihe.com/v1/restserver/ting?method=baidu.ting.song.lry&songid={id}",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": ".",
+      "urlPath": "lrcContent"
+    }
+  }
+}

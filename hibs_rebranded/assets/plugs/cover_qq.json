@@ -1,0 +1,22 @@
+{
+  "id": "cover_qq",
+  "name": "BQ",
+  "type": "cover",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp?w={title}-{artist}&p=1&n=10&format=json",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "data.song.list",
+      "urlPath": "albummid",
+      "extraPaths": {
+        "albummid": "albummid"
+      }
+    }
+  },
+  "detail": {
+    "url": "https://y.gtimg.cn/music/photo_new/T002R500x500M000{id}.jpg"
+  }
+}

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/curplay_view" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:focusable="false" android:layout_width="@dimen/item_cover_image_size" android:layout_height="@dimen/item_cover_image_size" android:layout_marginLeft="10.0dp" android:scaleType="centerCrop" android:layout_alignParentLeft="true" android:layout_centerVertical="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

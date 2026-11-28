@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/skin_selector_item_translation" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/container_waitplay_item" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/dialog_play_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ProgressBar android:layout_gravity="center_vertical" android:id="@id/s_progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:progressBarStyleSmall" />
+            <TextView android:id="@id/tv_curplay" android:layout_width="wrap_content" android:layout_height="10.0dp" android:text="" />
+        </LinearLayout>
+        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="middle" android:id="@id/tv_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="5.0dp" android:text="null" android:singleLine="true" android:layout_toLeftOf="@id/dialog_play_container" android:layout_alignParentLeft="true" skin:enable="true" />
+        <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:ellipsize="middle" android:id="@id/tv_second_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="10.0dp" android:text="null" android:singleLine="true" android:layout_toLeftOf="@id/dialog_play_container" android:layout_below="@id/tv_primary_text" android:layout_alignParentLeft="true" skin:enable="true" />
+        <View android:id="@id/dialogadapter_line" android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/tv_second_text" skin:enable="true" />
+    </RelativeLayout>
+</FrameLayout>

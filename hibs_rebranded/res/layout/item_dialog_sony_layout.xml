@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="46.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="46.0dp" android:alpha="1.0">
+        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="@dimen/dialog_textitem_size_3" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:id="@id/d_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="15.0dp" android:text="null" android:singleLine="true" android:layout_toLeftOf="@id/tv_curplay" android:layout_centerVertical="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+        <TextView android:textColor="@color/skin_primary_text" android:id="@id/tv_curplay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="" android:layout_toLeftOf="@id/d_pic" android:layout_centerVertical="true" skin:enable="true" />
+        <ImageView android:id="@id/d_pic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:src="@drawable/right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+        <View android:id="@id/dialogadapter_line" android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignLeft="@id/d_item" android:layout_alignParentBottom="true" skin:enable="true" />
+    </RelativeLayout>
+</FrameLayout>

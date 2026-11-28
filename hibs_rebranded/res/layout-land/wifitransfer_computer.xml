@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/top_banner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="90.0px" android:layout_marginBottom="90.0px" android:scaleType="center" />
+            <View android:layout_gravity="center_horizontal" android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="40.0dp" android:layout_marginRight="40.0dp" android:layout_marginBottom="50.0px" skin:enable="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:text="@string/operation_guide" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:text="@string/wifi_transfer_factor1" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:text="@string/wifi_transfer_factor2" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/wifitransfer_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:text="@string/wifi_transfer_com_factor3" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:text="@string/wifi_transfer_com_factor4" skin:enable="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="40.0dp" android:layout_marginBottom="50.0dp" android:text="@string/wifi_transfer_com_factor5" skin:enable="true" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

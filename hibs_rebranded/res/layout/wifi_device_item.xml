@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ImageView android:id="@id/userinfo_item_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/auraudiolink_icon_wifi" android:layout_centerVertical="true" skin:enable="true" />
+    <TextView android:textSize="@dimen/user_info_text_size" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/device_item_text" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="@string/scan_song" android:layout_toLeftOf="@id/userinfo_item_arrows" android:layout_toRightOf="@id/userinfo_item_icon" skin:enable="true" />
+    <ImageView android:id="@id/userinfo_item_arrows" android:layout_width="30.0dp" android:layout_height="wrap_content" android:src="@drawable/icon_guide_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+</RelativeLayout>

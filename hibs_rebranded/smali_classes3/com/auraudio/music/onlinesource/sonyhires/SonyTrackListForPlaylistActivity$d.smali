@@ -1,0 +1,65 @@
+.class public Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity$d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Li6/g$b;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;->W3(Lcom/auraudio/music/smartplayer/online/sony/bean/SonyPlaylistBean;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity$d;->a:Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public onOptionClick(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity$d;->a:Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;->x3(Lcom/auraudio/music/onlinesource/sonyhires/SonyTrackListForPlaylistActivity;)Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-static {v0, v1, p1}, Lcom/auraudio/music/onlinesource/sonyhires/d;->L(Landroid/content/Context;Lcom/auraudio/music/smartplayer/medialist/MediaList;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method

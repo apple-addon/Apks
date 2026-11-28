@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="100.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:gravity="right" android:id="@id/device" android:layout_width="@dimen/output_info_dialog_text_with" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/device" skin:enable="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:id="@id/device_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/sampleRatess" android:layout_width="@dimen/output_info_dialog_text_with" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/sampleRate" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:id="@id/sampleRatess_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/bitRate" android:layout_width="@dimen/output_info_dialog_text_with" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/_bitdepth" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:id="@id/bitRate_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/format" android:layout_width="@dimen/output_info_dialog_text_with" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/format" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+            <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:id="@id/format_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

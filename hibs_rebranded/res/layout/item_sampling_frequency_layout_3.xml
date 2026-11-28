@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="50.0dp">
+        <RelativeLayout android:id="@id/samping_frequency_f" android:focusable="false" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+                <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:id="@id/sampling_item_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="44100" skin:enable="true" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/nonsupport_sampling" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:text="@string/nonsupport" skin:enable="true" />
+            </LinearLayout>
+        </RelativeLayout>
+        <CheckBox android:enabled="false" android:id="@id/check_sampling" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:button="@drawable/checkdtextview_spinner_item" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/float_bar_layout" android:background="@drawable/float_play_bar_background" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/song_album_image" android:layout_width="45.0dp" android:layout_height="45.0dp" android:layout_marginLeft="7.0dp" android:layout_marginRight="5.0dp" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="18.0sp" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/song_name" android:focusable="false" android:layout_width="120.0dp" android:layout_height="match_parent" android:text="@string/company" android:singleLine="true" />
+    <ImageButton android:gravity="center_vertical" android:id="@id/play_button" android:background="@color/transparent" android:padding="18.0dp" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/float_bar_button_play" android:scaleType="centerInside" android:adjustViewBounds="true" />
+</LinearLayout>

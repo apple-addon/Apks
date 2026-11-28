@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <include android:id="@id/container_nav_head" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/widget_head_activity_3" />
+    <FrameLayout android:id="@id/fl_container" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/container_nav_head" />
+</androidx.constraintlayout.widget.ConstraintLayout>

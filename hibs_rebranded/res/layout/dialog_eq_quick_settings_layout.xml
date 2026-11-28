@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_custom" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_custom" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_custom" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_pop" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_pop" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_pop" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_blues" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_blues" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_blues" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_classic" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_classic" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_classic" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_jazz" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_jazz" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_jazz" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_rock" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_rock" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_rock" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_dance" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_dance" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_dance" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_metal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_metal" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_metal" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_eq_voice" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="33.0dp" android:src="@drawable/skin_selector_pop_eq_voice" skin:enable="true" />
+                <TextView android:textSize="12.0dp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="18.0dp" android:text="@string/equalizer_voice" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

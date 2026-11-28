@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/diver_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/right_arrow" android:src="@drawable/right_arrow" style="@style/bottom_arrow_view" />
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/curplay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/right_arrow" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/a_container" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art" android:layout_marginLeft="10.0dp" android:layout_marginRight="50.0dp" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/a_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:text="null" android:singleLine="true" />
+        <TextView android:textSize="@dimen/text_size_list_item" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/a_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="null" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

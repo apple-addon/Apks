@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/background_fragment_3" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/widget_head_activity_3" />
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="10.0dp" android:layout_weight="2.0">
+            <CheckBox android:id="@id/checkbox_suggest_product" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:button="@drawable/skin_selector_checkbox_style_1" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="@string/suggest_product" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="2.0">
+            <CheckBox android:id="@id/checkbox_app_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:button="@drawable/skin_selector_checkbox_style_1" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="@string/app_error" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="2.0">
+            <CheckBox android:id="@id/checkbox_recommend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:button="@drawable/skin_selector_checkbox_style_1" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="@string/equipment_recommended" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:id="@id/container_edittext" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="10.0">
+            <EditText android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_secondary_text" android:gravity="top" android:id="@id/edittext_suggest" android:background="@drawable/selector_edittext_bg" android:padding="5.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/feedback_hint" android:maxLines="10" android:minLines="5" android:inputType="textMultiLine" android:textCursorDrawable="@null" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="6.0">
+            <Button android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/btn_submit" android:background="@drawable/selector_btn_login" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="40.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="40.0dp" android:text="@string/submit" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

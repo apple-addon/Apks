@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/lan_searching_001" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_002" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_003" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_004" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_005" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_006" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_007" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_008" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_009" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_010" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_011" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_012" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_013" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_014" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_015" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_016" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_017" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_018" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_019" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_020" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_021" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_022" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_023" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_024" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_025" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_026" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_027" />
+    <item android:duration="50" android:drawable="@drawable/lan_searching_028" />
+</animation-list>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@drawable/bg_default" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/imag_icon" android:layout_width="180.0dp" android:layout_height="180.0dp" android:layout_marginTop="5.0dp" android:src="@drawable/album_default_pic" android:scaleType="centerInside" android:layout_below="@id/infomation" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/infomation" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/head" android:layout_centerHorizontal="true">
+            <TextView android:textSize="17.0sp" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/play_music_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌曲名" android:singleLine="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/play_music_artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌手" android:singleLine="true" />
+            <TextView android:textSize="13.0sp" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/play_music_album" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专辑" android:singleLine="true" />
+        </LinearLayout>
+        <include android:id="@id/head" layout="@layout/widget_head_activity_3" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/fomart" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/imag_icon">
+            <LinearLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10.0dp">
+                    <ImageView android:id="@id/mmq_play_log" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="4.0dp" android:src="@drawable/mmq_show_log" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/mmq_play_flag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginBottom="1.0dp" android:text="OFS" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/playview_artist_text_size" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_outputinfo_samplerate" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="0KHz" />
+                <View android:background="#ffffff" android:visibility="gone" android:layout_width="1.0px" android:layout_height="10.0dp" android:layout_marginLeft="6.0dp" android:layout_marginRight="6.0dp" />
+                <TextView android:textSize="@dimen/playview_artist_text_size" android:textColor="#ffffff" android:id="@id/tv_outputinfo_samplebit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0bits" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/music_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/fomart">
+            <SeekBar android:id="@id/music_seerbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:thumbOffset="5.0dp" />
+            <RelativeLayout android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/current_posiiotn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="11" android:layout_marginStart="5.0dp" android:layout_alignParentStart="true" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/total_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="45" android:layout_marginEnd="5.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/ll_contrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/music_ll">
+            <Button android:textSize="10.0sp" android:id="@id/previous" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="上一曲" android:layout_weight="1.0" />
+            <Button android:textSize="10.0sp" android:id="@id/play_pause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放/暂停" android:layout_weight="1.0" />
+            <Button android:textSize="10.0sp" android:id="@id/roon_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="播放" android:layout_weight="1.0" />
+            <Button android:textSize="10.0sp" android:id="@id/roon_pause" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="暂停" android:layout_weight="1.0" />
+            <Button android:textSize="10.0sp" android:id="@id/next" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="下一曲" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_contrl">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/play_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="当前播放状态：" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/play_state_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="playing" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:textSize="10.0sp" android:id="@id/roon_toggleshuffle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="随机播放" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/shuffle_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="5.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:textSize="10.0sp" android:id="@id/roon_toggleloop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="循环播放" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/loop_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关闭" android:layout_weight="5.0" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/address_context" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/padding_bottom" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textColor="@color/white" android:layout_gravity="center_horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/networking_tips" />
+            <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/wifi_address" android:background="@color/sorttext" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/item_margin_bottom" android:layout_marginBottom="@dimen/item_margin_top" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/download_explorer_page" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="78.0dp">
+            <FrameLayout android:id="@id/container_button" android:background="@color/background_fragment_3_lan" android:layout_width="match_parent" android:layout_height="90.0dp" android:layout_alignParentBottom="true">
+                <Button android:textSize="16.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_ensure" android:background="@drawable/selector_btn_login" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:text="@string/select" android:layout_centerVertical="true" />
+            </FrameLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

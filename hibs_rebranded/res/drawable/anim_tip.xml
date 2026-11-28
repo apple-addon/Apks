@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/tip001" />
+    <item android:duration="50" android:drawable="@drawable/tip002" />
+    <item android:duration="50" android:drawable="@drawable/tip003" />
+    <item android:duration="50" android:drawable="@drawable/tip004" />
+    <item android:duration="50" android:drawable="@drawable/tip005" />
+    <item android:duration="50" android:drawable="@drawable/tip006" />
+    <item android:duration="50" android:drawable="@drawable/tip007" />
+    <item android:duration="50" android:drawable="@drawable/tip008" />
+    <item android:duration="50" android:drawable="@drawable/tip009" />
+    <item android:duration="50" android:drawable="@drawable/tip010" />
+    <item android:duration="50" android:drawable="@drawable/tip011" />
+    <item android:duration="50" android:drawable="@drawable/tip012" />
+    <item android:duration="50" android:drawable="@drawable/tip013" />
+    <item android:duration="50" android:drawable="@drawable/tip014" />
+    <item android:duration="50" android:drawable="@drawable/tip015" />
+    <item android:duration="50" android:drawable="@drawable/tip016" />
+    <item android:duration="50" android:drawable="@drawable/tip017" />
+    <item android:duration="50" android:drawable="@drawable/tip018" />
+</animation-list>

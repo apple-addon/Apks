@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:gravity="right" android:id="@id/device" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/device" skin:enable="true" />
+                    <TextView android:textColor="@color/skin_primary_text" android:id="@id/device_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/sampleRatess" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/sampleRate" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:id="@id/sampleRatess_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/bitRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/_bitdepth" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:id="@id/bitRate_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:gravity="right" android:id="@id/format" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:text="@string/format" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" skin:enable="true" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:id="@id/format_content" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/llAudioPathHeader" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="From" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="To" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Info" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Latency" android:singleLine="true" android:layout_weight="0.5" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/llAudioPath" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rv" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

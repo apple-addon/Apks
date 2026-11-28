@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="16.0px" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/member_privilege_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:text="@string/member_privilege" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/explain1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:text="@string/member_privilege_1" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/explain2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:text="@string/member_privilege_2" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+    <TextView android:textSize="11.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/explain3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:layout_marginBottom="8.0px" android:text="@string/member_privilege_3" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/member_prolocol" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:textSize="11.0sp" android:id="@id/agree_prolocol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0px" android:text="@string/agree" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/skin_background_main_activity_head" android:id="@id/protocol_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/protocol" />
+    </LinearLayout>
+</LinearLayout>

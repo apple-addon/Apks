@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3" />
+        <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/about_app_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:src="@drawable/appicon" android:layout_centerHorizontal="true" android:contentDescription="@string/cd_logo" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/about_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="4.0dp" android:text="@string/app_name" android:layout_below="@id/about_app_icon" android:layout_centerHorizontal="true" skin:enable="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:gravity="center_horizontal" android:id="@id/about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="V3.0.1" android:layout_below="@id/about_app_name" android:layout_centerHorizontal="true" skin:enable="true" />
+                <TextView android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/check_update_tv" android:background="@drawable/skin_button_background_selector_10dp" android:paddingLeft="8.0dp" android:paddingTop="5.0dp" android:paddingRight="8.0dp" android:paddingBottom="5.0dp" android:layout_width="150.0dp" android:layout_height="38.0dp" android:layout_marginBottom="10.0dp" android:text="@string/checkupdate" skin:enable="true" />
+                <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <include layout="@layout/widget_line_3_layout" />
+                </FrameLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/text_go_email_fu_layout" android:layout_width="match_parent" android:layout_height="58.0dp">
+                    <TextView android:textSize="19.0sp" android:textColor="@color/skin_primary_text" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/item_settingsmenu_margin_left" android:text="@string/email_about" skin:enable="true" />
+                    <com.auraudio.music.ui.widgets.MyTextView android:textSize="19.0sp" android:textColor="@color/skin_primary_text" android:textColorLink="@color/skin_icon_select" android:gravity="center_vertical" android:autoLink="email" android:id="@id/text_go_email" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="service@hiby.com" android:singleLine="true" android:layout_weight="4.0" skin:enable="true" />
+                </LinearLayout>
+                <FrameLayout android:paddingLeft="@dimen/item_settingsmenu_margin_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                    <include layout="@layout/widget_line_3_layout" />
+                </FrameLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/tv_go_web_fu_layout" android:layout_width="match_parent" android:layout_height="58.0dp">
+                    <TextView android:textSize="19.0sp" android:textColor="@color/skin_primary_text" android:gravity="right|center" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/item_settingsmenu_margin_left" android:text="@string/official_website" skin:enable="true" />
+                    <com.auraudio.music.ui.widgets.MyTextView android:textSize="19.0sp" android:textColor="@color/skin_primary_text" android:textColorLink="@color/skin_icon_select" android:gravity="center_vertical" android:autoLink="web" android:id="@id/tv_go_web" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="www.hiby.com" android:singleLine="true" android:layout_weight="4.0" skin:enable="true" />
+                </LinearLayout>
+                <FrameLayout android:paddingLeft="@dimen/item_settingsmenu_margin_left" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                    <include layout="@layout/widget_line_3_layout" />
+                </FrameLayout>
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/about_user_guide" android:visibility="gone" android:layout_width="match_parent" android:layout_height="58.0dp" app:user_line_bottom_long="false" app:user_text="@string/user_guide" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/about_suggest_feedback" android:visibility="gone" android:layout_width="match_parent" android:layout_height="58.0dp" app:user_line_bottom_long="false" app:user_line_top_show="false" app:user_text="@string/suggest_feedback" />
+                <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/about_recommend" android:visibility="gone" android:layout_width="match_parent" android:layout_height="58.0dp" app:user_line_bottom_long="true" app:user_text="@string/recommend" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="19.0sp" android:textColor="@color/skin_primary_text" android:id="@id/test_mode" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/item_settingsmenu_margin_left" android:layout_marginTop="10.0dp" android:text="@string/attention" skin:enable="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:paddingTop="13.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="5.0">
+                        <View android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+                        <RelativeLayout android:id="@id/layout_facebook" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0">
+                            <ImageView android:id="@id/facebook_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_pop_ic_facebook" android:layout_centerHorizontal="true" skin:enable="true" />
+                            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/facebook" android:layout_below="@id/facebook_icon" android:layout_centerHorizontal="true" skin:enable="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/layout_wechat" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0" android:contentDescription="@string/wechat_pub_auraudio">
+                            <ImageView android:id="@id/iv_wechat_pub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_pop_ic_wechat_pub" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_wechat_pub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/wechat_pub_auraudio" android:layout_below="@id/iv_wechat_pub" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/layout_weibo" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0" android:contentDescription="@string/weibo">
+                            <ImageView android:id="@id/weibo_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_pop_ic_weibo" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_weibo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/weibo" android:layout_below="@id/weibo_icon" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/layout_bilibili" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0" android:contentDescription="@string/weibo">
+                            <ImageView android:id="@id/iv_bilibili" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_pop_ic_bilibili" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:importantForAccessibility="no" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_bilibili" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/bilibili" android:layout_below="@id/iv_bilibili" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/layout_post_bar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="4.0" android:contentDescription="@string/post_bar">
+                            <ImageView android:id="@id/post_bar_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_pop_ic_post_bar" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_post_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0dp" android:text="@string/post_bar" android:layout_below="@id/post_bar_icon" android:layout_centerHorizontal="true" android:importantForAccessibility="no" skin:enable="true" />
+                        </RelativeLayout>
+                        <View android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_icon_select" android:gravity="center" android:id="@id/tv_statemenu" android:paddingTop="10.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auraudio_terms_of_service_legal_statement" skin:enable="true" />
+                <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/tv_icp" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ipc_number" skin:enable="true" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <include android:id="@id/layoutFullImageView" android:visibility="gone" layout="@layout/layout_imageview_with_transparent_bg" />
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

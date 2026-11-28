@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/music_choose_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/layout1" android:layout_width="match_parent" android:layout_height="49.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@drawable/textcolor_selector" android:gravity="center" android:id="@id/sldingmenu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/option_margingright" android:src="@drawable/ic_launcher" android:text="@string/app_name" android:drawableLeft="@drawable/mymusic" android:drawablePadding="4.0dp" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/search" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="2.0dp" android:src="@drawable/search" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <Button android:id="@id/jump_first" android:background="@color/transparent" android:layout_width="80.0dp" android:layout_height="40.0dp" android:layout_toLeftOf="@id/search" android:layout_toRightOf="@id/sldingmenu" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.auraudio.music.horizontalscrollview.CenterLockHorizontalScrollview android:id="@id/scrollView" android:background="#f0f0f0" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_toLeftOf="@id/xiala" android:layout_below="@id/layout1">
+        <FrameLayout android:background="#f0f0f0" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/select_view" android:background="@color/menuitem_color" android:layout_width="80.0dp" android:layout_height="3.5dp" android:layout_marginTop="36.5dp" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/hs_linerLayout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </com.auraudio.music.horizontalscrollview.CenterLockHorizontalScrollview>
+    <View android:id="@id/line" android:background="@color/diver_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_below="@id/scrollView" />
+    <FrameLayout android:id="@id/m_content_fl" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/line" />
+    <ImageView android:id="@id/xiala" android:background="#f0f0f0" android:layout_width="30.0dp" android:layout_height="40.0dp" android:src="@drawable/bottom_arrow" android:scaleType="centerInside" android:layout_below="@id/layout1" android:layout_alignParentRight="true" android:contentDescription="@string/cd_open_or_close_drap" />
+    <RelativeLayout android:id="@id/drop_dialog" android:background="#f0f0f0" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_below="@id/layout1">
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:text="@string/resize_sort" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/top_arrow" android:layout_width="30.0dp" android:layout_height="55.0dp" android:src="@drawable/top_arrow" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</RelativeLayout>

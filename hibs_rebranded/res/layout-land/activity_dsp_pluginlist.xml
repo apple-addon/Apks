@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include android:id="@id/pluginlist_title_layout" layout="@layout/widget_head_activity_3" />
+        <LinearLayout android:orientation="vertical" android:id="@id/pluginlist_content" android:focusable="false" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/pluginlist_l1" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_select" android:gravity="center" android:id="@id/pluginlist_local" android:focusable="true" android:nextFocusLeft="@id/pluginlist_online" android:nextFocusRight="@id/pluginlist_online" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/dsp_pluginlist_local" android:layout_weight="1.0" skin:enable="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="@color/skin_title_nor" android:gravity="center" android:id="@id/pluginlist_online" android:focusable="true" android:nextFocusLeft="@id/pluginlist_local" android:nextFocusRight="@id/pluginlist_local" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/dsp_pluginlist_online" android:layout_weight="1.0" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/select_layout" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/pluginlist_l1" android:layout_centerHorizontal="true">
+                    <ImageView android:id="@id/iv_bottom_line" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:src="@drawable/bg_select" android:layout_weight="0.5" skin:enable="true" />
+                    <ImageView android:focusable="false" android:layout_width="0.0dp" android:layout_height="3.0dp" android:scaleType="matrix" android:layout_weight="0.5" />
+                </LinearLayout>
+                <FrameLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/select_layout">
+                    <include layout="@layout/widget_line_3_layout" />
+                </FrameLayout>
+            </RelativeLayout>
+            <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:layout_gravity="center" android:id="@id/pluginlist_vPager" android:focusable="false" android:persistentDrawingCache="animation" android:layout_width="wrap_content" android:layout_height="match_parent" android:flipInterval="30" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

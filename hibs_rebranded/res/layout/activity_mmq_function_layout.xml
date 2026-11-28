@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3" />
+        <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginBottom="30.0dp" android:src="@drawable/mmq_title_icon" skin:enable="true" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp">
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_gravity="center_horizontal" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/mmq_icon1" android:scaleType="centerInside" />
+                        <TextView android:textSize="13.0dp" android:textColor="@color/skin_secondary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mmq_description_1" skin:enable="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_gravity="center_horizontal" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/mmq_icon2" android:scaleType="centerInside" />
+                        <TextView android:textSize="13.0dp" android:textColor="@color/skin_secondary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mmq_description_2" skin:enable="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_gravity="center_horizontal" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/mmq_icon3" android:scaleType="centerInside" />
+                        <TextView android:textSize="13.0dp" android:textColor="@color/skin_secondary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mmq_description_3" skin:enable="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_gravity="center_horizontal" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginBottom="10.0dp" android:src="@drawable/mmq_icon4" android:scaleType="centerInside" />
+                        <TextView android:textSize="13.0dp" android:textColor="@color/skin_secondary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mmq_description_4" />
+                    </LinearLayout>
+                </LinearLayout>
+                <FrameLayout android:id="@id/mmq_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </LinearLayout>
+        </ScrollView>
+        <TextView android:textColor="@color/skin_primary_text" android:gravity="center_horizontal" android:id="@id/mqa_tip_tv" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/mqa_support_tip" skin:enable="true" />
+        <Button android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:layout_gravity="bottom" android:id="@id/btn_subscribe" android:background="@drawable/skin_button_background_selector_10dp" android:focusable="true" android:nextFocusUp="@id/userinfoitem_user_change_password" android:nextFocusDown="@id/userinfoitem_user_change_icon" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="16.0dp" android:text="@string/r8_baidu_logout" skin:enable="true" />
+        <TextView android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/auraudio_url" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="www.hiby.com" skin:enable="true" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

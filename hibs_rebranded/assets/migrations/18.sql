@@ -1,0 +1,1 @@
+ALTER TABLE DownloadWaitList ADD realDownloadPath datatype TEXT

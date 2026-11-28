@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="@string/cd_play_cover">
+        <ImageView android:id="@id/imgv_cover_default" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/skin_center_cover" android:scaleType="centerCrop" android:contentDescription="@string/cd_play_cover" android:importantForAccessibility="no" />
+        <ImageView android:id="@id/imgv_cover" android:visibility="invisible" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:adjustViewBounds="true" android:contentDescription="歌曲封面" android:importantForAccessibility="no" />
+    </RelativeLayout>
+    <com.auraudio.music.ui.view.PointerTable android:id="@id/vumeter" android:background="@mipmap/uv_background" android:visibility="invisible" android:layout_width="480.0px" android:layout_height="340.0px" android:layout_centerInParent="true" />
+    <View android:background="@drawable/img_mask_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true" />
+    <ImageView android:id="@id/imgv_cover_background" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="@string/cd_play_cover" android:importantForAccessibility="no" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/backgound_cover" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/back2" android:background="@drawable/bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:id="@id/jazzyviewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

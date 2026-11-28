@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/listview_items_padding_left_top" android:paddingTop="20.0px" android:paddingRight="@dimen/listview_items_padding_left_top" android:paddingBottom="20.0px" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="right" android:id="@id/moretextview_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bottom_arrow" skin:enable="true" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/moretextview_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0px" android:lineSpacingMultiplier="1.6" android:alpha="0.5" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="name" android:layout_weight="2.0" skin:enable="true" />
+    <RadioButton android:id="@id/radio_button" android:background="@color/transparent" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="5.0" style="@style/item_checkbox3" />
+</LinearLayout>

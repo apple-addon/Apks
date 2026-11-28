@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/gridview_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <androidx.cardview.widget.CardView android:id="@id/cvImg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" app:cardCornerRadius="10.0dp">
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/a_img" android:layout_width="110.0dp" android:layout_height="110.0dp" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+    </androidx.cardview.widget.CardView>
+    <View android:id="@id/line_divid" android:background="@color/skin_item_line" android:layout_width="110.0dp" android:layout_height="1.0px" android:layout_below="@id/cvImg" skin:enable="true" />
+    <RelativeLayout android:gravity="center" android:id="@id/backgrundtoset" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/line_divid">
+        <RelativeLayout android:id="@id/l1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/curplay" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            <CheckBox android:id="@id/checkbox" android:background="@color/transparent" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@null" android:drawableLeft="@drawable/checkbox_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center" android:id="@id/a_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total 0" android:singleLine="true" android:layout_centerVertical="true" android:layout_toStartOf="@id/checkbox" android:layout_toEndOf="@id/curplay" android:layout_alignParentStart="true" skin:enable="true" />
+        </RelativeLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:layout_below="@id/l1">
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:gravity="center" android:id="@id/a_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total 0" android:singleLine="true" android:layout_centerVertical="true" android:layout_toStartOf="@id/gridview_item_mmqshow" android:layout_alignParentStart="true" skin:enable="true" />
+            <ImageView android:gravity="center" android:id="@id/gridview_item_mmqshow" android:visibility="gone" android:layout_width="15.0dp" android:layout_height="17.0dp" android:layout_marginTop="1.0dp" android:src="@drawable/mmq_show_log" android:scaleType="centerInside" android:layout_marginEnd="2.0dp" android:layout_alignParentEnd="true" skin:enable="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container_nav_head" android:background="@color/skin_activity_head" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/imgb_nav_back_f" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageButton android:id="@id/imgb_nav_back" android:background="@color/transparent" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_selector_btn_nav_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:contentDescription="@string/cd_back" android:layout_alignParentStart="true" skin:enable="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/tv_action" android:background="@color/transparent" android:padding="6.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:text="action" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/tv_action" android:layout_toRightOf="@id/imgb_nav_back">
+            <ImageView android:layout_gravity="center" android:id="@id/imgv_nav_icon" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="25.0dp" android:layout_marginRight="5.0dp" android:scaleType="centerInside" />
+            <com.auraudio.music.ui.widgets.MarqueeTextView android:textSize="@dimen/head_title_textsize" android:textColor="@color/skin_activity_title" android:gravity="center" android:id="@id/tv_nav_title" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

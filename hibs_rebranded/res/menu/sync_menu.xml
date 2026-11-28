@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@mipmap/ic_save_photo" android:id="@id/item_search" android:title="@string/stream_sync" />
+</menu>

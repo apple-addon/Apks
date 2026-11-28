@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/head" android:background="@color/skin_background" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/widget_head_activity_cayin" />
+    <View android:background="@color/line_bottom" android:layout_width="match_parent" android:layout_height="1.0sp" android:layout_marginTop="15.0dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/listview" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/line_bottom" android:dividerHeight="1.0sp" />
+    </LinearLayout>
+    <FrameLayout android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</LinearLayout>

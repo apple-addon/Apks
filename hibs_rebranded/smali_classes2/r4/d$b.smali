@@ -1,0 +1,44 @@
+.class public Lr4/d$b;
+.super Lcom/google/gson/reflect/TypeToken;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lr4/d;->f(Ljava/lang/Integer;Ljava/lang/String;)Lq4/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/reflect/TypeToken<",
+        "Lt4/x2;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lr4/d;
+
+
+# direct methods
+.method public constructor <init>(Lr4/d;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lr4/d$b;->a:Lr4/d;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Lcom/google/gson/reflect/TypeToken;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

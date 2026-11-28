@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ad_layout" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:paddingBottom="0.8000001dp" android:layout_width="match_parent" android:layout_height="@dimen/i5_listview_item_height">
+        <include android:id="@id/curplay_view" android:visibility="gone" layout="@layout/dingfan_curplay_view" />
+        <CheckBox android:id="@id/listview_item_checkbox" android:visibility="invisible" style="@style/item_checkbox" />
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/quick_context_tip" android:clickable="true" android:layout_width="50.0dp" android:layout_height="match_parent" android:src="@drawable/list_btn_more_nor" android:scaleType="center" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_show_item_contextmenu" skin:enable="true" />
+        <LinearLayout android:orientation="vertical" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toLeftOf="@id/quick_context_tip" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginLeft="@dimen/listview_album_margin" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/listview_item_line_one" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="5.0dp" android:maxWidth="280.0dp" android:text="songname" android:singleLine="true" skin:enable="true" />
+                <ImageView android:id="@id/song_SampleSize" android:visibility="gone" android:layout_width="25.0dp" android:layout_height="12.0dp" android:adjustViewBounds="true" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/listview_item_line_two" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/listview_album_margin" android:layout_marginTop="@dimen/i5_listview_name_artist_padding" android:text="artrist" android:singleLine="true" skin:enable="true" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/mmq_icon" android:padding="3.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/mmq_show_log" android:adjustViewBounds="true" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </RelativeLayout>
+</RelativeLayout>

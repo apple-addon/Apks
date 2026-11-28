@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/background_fragment_3" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/topbar" layout="@layout/widget_head_activity_3" />
+        <ImageView android:id="@id/acrivation_vip_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0px" android:layout_marginTop="40.0px" android:src="@drawable/dingfan_member_musicpackage_ic_vip" android:layout_below="@id/topbar" />
+        <LinearLayout android:orientation="vertical" android:id="@id/activation_text_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0px" android:layout_marginTop="40.0px" android:layout_toRightOf="@id/acrivation_vip_icon" android:layout_below="@id/topbar">
+            <TextView android:textSize="21.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/celebrate_you" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0px" android:text="@string/become_vip" />
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0px" android:layout_marginRight="30.0px" android:text="@string/vip_privilege" android:lineSpacingExtra="5.0px" />
+        </LinearLayout>
+        <Button android:textSize="14.0sp" android:textColor="#ffffff" android:gravity="center" android:id="@id/renew_vip" android:background="@drawable/selector_btn_login" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="40.0dp" android:layout_marginRight="20.0dp" android:text="@string/renew_membership" android:layout_below="@id/activation_text_info" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/play_bar_layout" android:layout_width="match_parent" android:layout_height="84.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

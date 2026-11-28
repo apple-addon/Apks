@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dslv="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:id="@id/heda_dsp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/widget_head_activity_3" />
+    </FrameLayout>
+    <com.auraudio.music.ui.widgets.dragsortlistview.DragSortListView android:id="@id/mlistview" android:padding="3.0dp" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="3.0dp" android:layout_marginBottom="3.0dp" android:drawSelectorOnTop="false" android:divider="@null" android:layout_above="@id/select_path" android:layout_below="@id/heda_dsp" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp" dslv:collapsed_height="2.0dp" dslv:drag_enabled="true" dslv:drag_scroll_start="0.33" dslv:float_alpha="0.6" dslv:max_drag_scroll_speed="0.5" dslv:slide_shuffle_speed="0.3" dslv:track_drag_sort="false" dslv:use_default_controller="false" />
+    <Button android:textSize="16.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/select_path" android:background="@drawable/skin_button_background_selector_10dp" android:focusable="true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="10.0dp" android:text="@string/select" android:layout_alignParentBottom="true" android:layout_centerVertical="true" skin:enable="true" />
+</RelativeLayout>

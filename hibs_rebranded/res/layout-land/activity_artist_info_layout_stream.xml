@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <FrameLayout android:id="@id/container_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+            <include android:id="@id/container_selector_bottom" android:visibility="gone" layout="@layout/bottom_selector_3" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/container_bottom">
+            <RelativeLayout android:id="@id/layout_toolbar" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                <ImageButton android:layout_gravity="left" android:id="@id/btn_nav_back" android:background="@color/transparent" android:layout_width="60.0dp" android:layout_height="48.0dp" android:src="@drawable/skin_selector_btn_nav_back" android:contentDescription="@string/cd_back" android:layout_alignParentStart="true" skin:enable="true" />
+                <com.auraudio.music.ui.widgets.MarqueeTextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:gravity="center" android:id="@id/layout_toolbar_title" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="邓丽君" android:maxLines="2" skin:enable="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+                <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+                <com.auraudio.music.ui.widgets.indexable.IndexableRecyclerView android:id="@id/recycleview" android:paddingLeft="10.0dp" android:paddingTop="10.0dp" android:paddingRight="10.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/container_selector_head" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

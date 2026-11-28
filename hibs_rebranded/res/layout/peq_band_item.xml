@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.peq.view.IndTextView android:textSize="16.0sp" android:textColor="@color/skin_secondary_text" android:orientation="vertical" android:id="@id/tv_title" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Band0" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin" />

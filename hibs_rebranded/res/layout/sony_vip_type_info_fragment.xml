@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/online_homepage_rl" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_48k_icon" android:layout_weight="1.0" skin:enable="true" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_96k_icon" android:layout_weight="1.0" skin:enable="true" />
+                <ImageView android:id="@id/sony_vip_description_img_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_192k_icon" android:layout_weight="1.0" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/sony_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_vip_icon" android:layout_weight="1.0" skin:enable="true" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_360_icon" android:layout_weight="1.0" skin:enable="true" />
+                <ImageView android:id="@id/sony_vip_description_img_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sony_plus_icon" android:layout_weight="1.0" skin:enable="true" />
+            </LinearLayout>
+            <com.auraudio.music.onlinesource.sonyhires.uibean.SonyFullListView android:id="@id/online_homepage_lv" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp" android:divider="@null" />
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:padding="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <CheckBox android:id="@id/login_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/tv_terms_of_service" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="会员服务协议" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/title" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="@string/terms_of_service_title" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" />
+    <ScrollView android:scrollbarSize="3.0dp" android:id="@id/scrrll" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="280.0dp" android:layout_marginTop="2.0dp" android:layout_below="@id/title">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:autoLink="web|email|phone" android:id="@id/text_server_lagel" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="@string/user_argument_message1" android:layout_marginStart="22.0dp" android:layout_marginEnd="22.0dp" />
+    </ScrollView>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/scrrll">
+        <Button android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/cancle_button" android:background="@drawable/skin_settingmenu_selector" android:padding="5.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/user_argument_cancel" android:layout_weight="1.0" />
+        <Button android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/ensure_button" android:background="@drawable/skin_settingmenu_selector" android:padding="5.0dp" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/user_argument_accept" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

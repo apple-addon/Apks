@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/adavabced_setting_text_size" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/adavabced_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="13.0dp" android:layout_marginTop="12.0dp" android:text="@string/scan_song" android:layout_centerVertical="true" />
+    <CheckBox android:id="@id/adavabced_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginRight="10.0dp" android:button="@drawable/selector_scanf_file_checkbox" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:id="@id/bottom_lines" android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

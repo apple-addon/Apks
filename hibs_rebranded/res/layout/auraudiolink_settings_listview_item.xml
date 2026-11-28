@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="5.0dp" android:paddingEnd="5.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/menu_name" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="name" android:paddingEnd="10.0dp" skin:enable="true" />
+    <com.kyleduo.switchbutton.SwitchButton android:id="@id/check_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp" android:layout_centerVertical="true" android:layout_marginEnd="12.0dp" android:layout_alignParentEnd="true" app:kswThumbDrawable="@drawable/switch_thumb_drawable" app:kswThumbHeight="18.0dp" app:kswThumbMargin="@dimen/switch_back_height" app:kswThumbRangeRatio="2.1" app:kswThumbWidth="18.0dp" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/fu_layout_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+        <TextView android:textSize="16.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/menu_value" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_guide_arrow" skin:enable="true" />
+    </LinearLayout>
+</RelativeLayout>

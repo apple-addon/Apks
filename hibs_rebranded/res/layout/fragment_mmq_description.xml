@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/container_audio_play_bottom_playbar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.auraudio.music.ui.widgets.UserInfoItem3 android:id="@id/mmq_description_title" android:layout_width="match_parent" android:layout_height="58.0dp" android:layout_marginTop="10.0dp" app:user_line_bottom_long="false" app:user_line_top_show="false" app:user_text="@string/mmq_description_title" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/mmq_description_ic" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:scaleType="centerInside" android:adjustViewBounds="true" />
+                <TextView android:textSize="14.0dp" android:textColor="@color/skin_primary_text" android:id="@id/mmq_description_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp" android:text="@string/mmq_description" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

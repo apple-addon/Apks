@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:background="#f6f6f6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:adavabced="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="#f6f6f6" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <com.auraudio.music.ui.widgets.UserInfoItem android:id="@id/dsp_manager" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="15.0dp" adavabced:user_line_bottom_long="true" adavabced:user_text="@string/dsp_manager" />
+        <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    </LinearLayout>
+</ScrollView>

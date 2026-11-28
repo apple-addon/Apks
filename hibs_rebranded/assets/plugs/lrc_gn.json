@@ -1,0 +1,36 @@
+{
+  "id": "lrc_gn",
+  "name": "GN",
+  "type": "lrc",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://api.genius.com/search?q={artist} {title}&per_page=5",
+    "method": "GET",
+    "headers": {
+      "Authorization": "Bearer d4bIv2FoRzGL5YOxnMkRq31wsb4Mk9d0J4f17UVArtji88W-PaAalcGk5Ie9QSD-"
+    },
+    "parser": {
+      "type": "json",
+      "listPath": "response.hits",
+      "urlPath": "result.id"
+    }
+  },
+  "detail": {
+    "url": "https://api.genius.com/songs/{id}",
+    "method": "GET",
+    "headers": {
+      "Authorization": "Bearer d4bIv2FoRzGL5YOxnMkRq31wsb4Mk9d0J4f17UVArtji88W-PaAalcGk5Ie9QSD-"
+    },
+    "parser": {
+      "type": "json",
+      "listPath": "response.song",
+      "extraPaths": {
+         "title": "title",
+         "artist": "primary_artist.name",
+         "lyrics": "lyrics"
+      },
+      "resultTemplate": "[ti:{title}]\n[ar:{artist}]\n[00:00.00]{title}\n[00:05.00]Artist: {artist}\n{lyrics}"
+    }
+  }
+}

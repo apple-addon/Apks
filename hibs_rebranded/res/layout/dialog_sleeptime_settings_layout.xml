@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="320.0dp" android:layout_height="220.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="320.0dp" android:layout_height="220.0dp" skin:enable="true">
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/name" android:visibility="gone" android:layout_width="200.0px" android:layout_height="40.0dp" android:layout_marginTop="5.0dp" skin:enable="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/scanning" skin:enable="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/contentlayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="33.0dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp">
+                <FrameLayout android:id="@id/container_d" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="center" android:id="@id/imgv_cursor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_pop_timebg" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/tv_sleeptime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="80" skin:enable="true" />
+                </FrameLayout>
+            </FrameLayout>
+            <SeekBar android:theme="@style/newColorStyle" android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginRight="9.0dp" />
+            <EditText android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/et_setting_sleeptime" android:focusable="false" android:visibility="gone" android:layout_width="84.0dp" android:layout_height="match_parent" android:text="30 min" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:paddingLeft="20.0dp" android:paddingRight="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp">
+                <TextView android:textSize="10.0sp" android:textColor="@color/skin_primary_text" android:id="@id/start_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" skin:enable="true" />
+                <TextView android:textSize="8.0sp" android:textColor="@color/skin_primary_text" android:id="@id/unit_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(min)" skin:enable="true" />
+                <TextView android:textSize="10.0sp" android:textColor="@color/skin_primary_text" android:gravity="right" android:id="@id/end_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="120" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/checkbox_linerlayout" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+            <CheckBox android:id="@id/checkbox" android:importantForAccessibility="no" style="@style/item_checkbox_play_complete" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:id="@id/checkbox_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/timing_play_complete_stop" skin:enable="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="right|bottom" android:id="@id/btn_cancel" android:background="@color/transparent" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancle" skin:enable="true" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="right|bottom" android:id="@id/btn_ensure" android:background="@color/transparent" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ensure" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

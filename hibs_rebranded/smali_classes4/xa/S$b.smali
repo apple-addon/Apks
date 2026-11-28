@@ -1,0 +1,662 @@
+.class public final Lxa/S$b;
+.super LFa/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lxa/S;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LFa/b<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final f:Lra/g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lra/g<",
+            "-TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public final g:Lra/g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lra/g<",
+            "-",
+            "Ljava/lang/Throwable;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final h:Lra/a;
+
+.field public final i:Lra/a;
+
+
+# direct methods
+.method public constructor <init>(Lorg/reactivestreams/Subscriber;Lra/g;Lra/g;Lra/a;Lra/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/reactivestreams/Subscriber<",
+            "-TT;>;",
+            "Lra/g<",
+            "-TT;>;",
+            "Lra/g<",
+            "-",
+            "Ljava/lang/Throwable;",
+            ">;",
+            "Lra/a;",
+            "Lra/a;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0, p1}, LFa/b;-><init>(Lorg/reactivestreams/Subscriber;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p2, p0, Lxa/S$b;->f:Lra/g;
+
+    .line 5
+    .line 6
+    iput-object p3, p0, Lxa/S$b;->g:Lra/g;
+
+    .line 7
+    .line 8
+    iput-object p4, p0, Lxa/S$b;->h:Lra/a;
+
+    .line 9
+    .line 10
+    iput-object p5, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 11
+    .line 12
+    return-void
+.end method
+
+
+# virtual methods
+.method public e(I)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, LFa/b;->j(I)I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    return p1
+.end method
+
+.method public onComplete()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, LFa/b;->d:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    :try_start_0
+    iget-object v0, p0, Lxa/S$b;->h:Lra/a;
+
+    .line 7
+    .line 8
+    invoke-interface {v0}, Lra/a;->run()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 9
+    .line 10
+    .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    iput-boolean v0, p0, LFa/b;->d:Z
+
+    .line 13
+    .line 14
+    iget-object v0, p0, LFa/b;->a:Lorg/reactivestreams/Subscriber;
+
+    .line 15
+    .line 16
+    invoke-interface {v0}, Lorg/reactivestreams/Subscriber;->onComplete()V
+
+    .line 17
+    .line 18
+    .line 19
+    :try_start_1
+    iget-object v0, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 20
+    .line 21
+    invoke-interface {v0}, Lra/a;->run()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 22
+    .line 23
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :catchall_0
+    move-exception v0
+
+    .line 26
+    invoke-static {v0}, Lpa/b;->b(Ljava/lang/Throwable;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-static {v0}, LLa/a;->Y(Ljava/lang/Throwable;)V
+
+    .line 30
+    .line 31
+    .line 32
+    :goto_0
+    return-void
+
+    .line 33
+    :catchall_1
+    move-exception v0
+
+    .line 34
+    invoke-virtual {p0, v0}, LFa/b;->i(Ljava/lang/Throwable;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 6
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    iget-boolean v1, p0, LFa/b;->d:Z
+
+    .line 3
+    .line 4
+    if-eqz v1, :cond_0
+
+    .line 5
+    .line 6
+    invoke-static {p1}, LLa/a;->Y(Ljava/lang/Throwable;)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    iput-boolean v0, p0, LFa/b;->d:Z
+
+    .line 11
+    .line 12
+    :try_start_0
+    iget-object v1, p0, Lxa/S$b;->g:Lra/g;
+
+    .line 13
+    .line 14
+    invoke-interface {v1, p1}, Lra/g;->accept(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, LFa/b;->a:Lorg/reactivestreams/Subscriber;
+
+    .line 18
+    .line 19
+    invoke-interface {v0, p1}, Lorg/reactivestreams/Subscriber;->onError(Ljava/lang/Throwable;)V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :catchall_0
+    move-exception v1
+
+    .line 24
+    invoke-static {v1}, Lpa/b;->b(Ljava/lang/Throwable;)V
+
+    .line 25
+    .line 26
+    .line 27
+    iget-object v2, p0, LFa/b;->a:Lorg/reactivestreams/Subscriber;
+
+    .line 28
+    .line 29
+    new-instance v3, Lpa/a;
+
+    .line 30
+    .line 31
+    const/4 v4, 0x2
+
+    .line 32
+    new-array v4, v4, [Ljava/lang/Throwable;
+
+    .line 33
+    .line 34
+    const/4 v5, 0x0
+
+    .line 35
+    aput-object p1, v4, v5
+
+    .line 36
+    .line 37
+    aput-object v1, v4, v0
+
+    .line 38
+    .line 39
+    invoke-direct {v3, v4}, Lpa/a;-><init>([Ljava/lang/Throwable;)V
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-interface {v2, v3}, Lorg/reactivestreams/Subscriber;->onError(Ljava/lang/Throwable;)V
+
+    .line 43
+    .line 44
+    .line 45
+    :goto_0
+    :try_start_1
+    iget-object p1, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 46
+    .line 47
+    invoke-interface {p1}, Lra/a;->run()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 48
+    .line 49
+    .line 50
+    goto :goto_1
+
+    .line 51
+    :catchall_1
+    move-exception p1
+
+    .line 52
+    invoke-static {p1}, Lpa/b;->b(Ljava/lang/Throwable;)V
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-static {p1}, LLa/a;->Y(Ljava/lang/Throwable;)V
+
+    .line 56
+    .line 57
+    .line 58
+    :goto_1
+    return-void
+.end method
+
+.method public onNext(Ljava/lang/Object;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    .line 1
+    iget-boolean v0, p0, LFa/b;->d:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    iget v0, p0, LFa/b;->e:I
+
+    .line 7
+    .line 8
+    if-eqz v0, :cond_1
+
+    .line 9
+    .line 10
+    iget-object p1, p0, LFa/b;->a:Lorg/reactivestreams/Subscriber;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    invoke-interface {p1, v0}, Lorg/reactivestreams/Subscriber;->onNext(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_1
+    :try_start_0
+    iget-object v0, p0, Lxa/S$b;->f:Lra/g;
+
+    .line 18
+    .line 19
+    invoke-interface {v0, p1}, Lra/g;->accept(Ljava/lang/Object;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 20
+    .line 21
+    .line 22
+    iget-object v0, p0, LFa/b;->a:Lorg/reactivestreams/Subscriber;
+
+    .line 23
+    .line 24
+    invoke-interface {v0, p1}, Lorg/reactivestreams/Subscriber;->onNext(Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :catchall_0
+    move-exception p1
+
+    .line 29
+    invoke-virtual {p0, p1}, LFa/b;->i(Ljava/lang/Throwable;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method public poll()Ljava/lang/Object;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    .annotation build Lna/g;
+    .end annotation
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    const/4 v1, 0x2
+
+    .line 3
+    const/4 v2, 0x1
+
+    .line 4
+    :try_start_0
+    iget-object v3, p0, LFa/b;->c:Lua/l;
+
+    .line 5
+    .line 6
+    invoke-interface {v3}, Lua/o;->poll()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v3
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_3
+
+    .line 10
+    if-eqz v3, :cond_0
+
+    .line 11
+    .line 12
+    :try_start_1
+    iget-object v4, p0, Lxa/S$b;->f:Lra/g;
+
+    .line 13
+    .line 14
+    invoke-interface {v4, v3}, Lra/g;->accept(Ljava/lang/Object;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 18
+    .line 19
+    invoke-interface {v0}, Lra/a;->run()V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_1
+
+    .line 23
+    :catchall_0
+    move-exception v3
+
+    .line 24
+    :try_start_2
+    invoke-static {v3}, Lpa/b;->b(Ljava/lang/Throwable;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 25
+    .line 26
+    .line 27
+    :try_start_3
+    iget-object v4, p0, Lxa/S$b;->g:Lra/g;
+
+    .line 28
+    .line 29
+    invoke-interface {v4, v3}, Lra/g;->accept(Ljava/lang/Object;)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    .line 30
+    .line 31
+    .line 32
+    :try_start_4
+    invoke-static {v3}, LHa/k;->d(Ljava/lang/Throwable;)Ljava/lang/Exception;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    throw v0
+
+    .line 37
+    :catchall_1
+    move-exception v0
+
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :catchall_2
+    move-exception v4
+
+    .line 40
+    new-instance v5, Lpa/a;
+
+    .line 41
+    .line 42
+    new-array v1, v1, [Ljava/lang/Throwable;
+
+    .line 43
+    .line 44
+    aput-object v3, v1, v0
+
+    .line 45
+    .line 46
+    aput-object v4, v1, v2
+
+    .line 47
+    .line 48
+    invoke-direct {v5, v1}, Lpa/a;-><init>([Ljava/lang/Throwable;)V
+
+    .line 49
+    .line 50
+    .line 51
+    throw v5
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 52
+    :goto_0
+    iget-object v1, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 53
+    .line 54
+    invoke-interface {v1}, Lra/a;->run()V
+
+    .line 55
+    .line 56
+    .line 57
+    throw v0
+
+    .line 58
+    :cond_0
+    iget v0, p0, LFa/b;->e:I
+
+    .line 59
+    .line 60
+    if-ne v0, v2, :cond_1
+
+    .line 61
+    .line 62
+    iget-object v0, p0, Lxa/S$b;->h:Lra/a;
+
+    .line 63
+    .line 64
+    invoke-interface {v0}, Lra/a;->run()V
+
+    .line 65
+    .line 66
+    .line 67
+    iget-object v0, p0, Lxa/S$b;->i:Lra/a;
+
+    .line 68
+    .line 69
+    invoke-interface {v0}, Lra/a;->run()V
+
+    .line 70
+    .line 71
+    .line 72
+    :cond_1
+    :goto_1
+    return-object v3
+
+    .line 73
+    :catchall_3
+    move-exception v3
+
+    .line 74
+    invoke-static {v3}, Lpa/b;->b(Ljava/lang/Throwable;)V
+
+    .line 75
+    .line 76
+    .line 77
+    :try_start_5
+    iget-object v4, p0, Lxa/S$b;->g:Lra/g;
+
+    .line 78
+    .line 79
+    invoke-interface {v4, v3}, Lra/g;->accept(Ljava/lang/Object;)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_4
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-static {v3}, LHa/k;->d(Ljava/lang/Throwable;)Ljava/lang/Exception;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v0
+
+    .line 86
+    throw v0
+
+    .line 87
+    :catchall_4
+    move-exception v4
+
+    .line 88
+    new-instance v5, Lpa/a;
+
+    .line 89
+    .line 90
+    new-array v1, v1, [Ljava/lang/Throwable;
+
+    .line 91
+    .line 92
+    aput-object v3, v1, v0
+
+    .line 93
+    .line 94
+    aput-object v4, v1, v2
+
+    .line 95
+    .line 96
+    invoke-direct {v5, v1}, Lpa/a;-><init>([Ljava/lang/Throwable;)V
+
+    .line 97
+    .line 98
+    .line 99
+    throw v5
+.end method

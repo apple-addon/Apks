@@ -1,0 +1,1 @@
+create table if not exists nativedb_audiostatistical (_id INTEGER PRIMARY KEY AUTOINCREMENT,uri TEXT,album TEXT,artist TEXT,start_time INTEGER,end_time INTEGER,iso_index INTEGER,time LONG);

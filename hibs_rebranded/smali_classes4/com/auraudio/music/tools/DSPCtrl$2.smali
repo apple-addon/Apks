@@ -1,0 +1,68 @@
+.class Lcom/auraudio/music/tools/DSPCtrl$2;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnDismissListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/auraudio/music/tools/DSPCtrl;->creatView(ILE4/b;Landroid/content/Context;LP6/A;Z)Landroid/view/View;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/auraudio/music/tools/DSPCtrl;
+
+.field final synthetic val$fileSelectView:LO6/j;
+
+
+# direct methods
+.method public constructor <init>(Lcom/auraudio/music/tools/DSPCtrl;LO6/j;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/tools/DSPCtrl$2;->this$0:Lcom/auraudio/music/tools/DSPCtrl;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/auraudio/music/tools/DSPCtrl$2;->val$fileSelectView:LO6/j;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public onDismiss(Landroid/content/DialogInterface;)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lcom/auraudio/music/tools/DSPCtrl$2;->val$fileSelectView:LO6/j;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, LO6/j;->j()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

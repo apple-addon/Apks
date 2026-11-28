@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/skin_background_item_3" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/bottom_selector_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/bottom_selector" />
+    </FrameLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/a_progressbar" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+    <RelativeLayout android:id="@id/head_layout" android:background="@color/skin_background_item_3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art">
+        <ImageView android:id="@id/backicon" android:paddingLeft="@dimen/song_item_margin_left" android:paddingRight="@dimen/song_item_margin_left" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/file_back_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/backicon" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:id="@id/type_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:text="null" android:singleLine="true" />
+            <TextView android:textSize="@dimen/text_size_list_item" android:textColor="@color/item_secondary_text" android:id="@id/type_num" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:text="null" android:singleLine="true" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="match_parent" android:layout_height="2.0px" android:layout_alignParentBottom="true">
+            <include layout="@layout/widget_line_3_layout" />
+        </FrameLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/head_all_item" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art" android:layout_below="@id/head_layout">
+        <View android:background="@color/diver_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/right_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:src="@drawable/list_btn_more_nor" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/cd_show_item_contextmenu" />
+        <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/curplay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_toLeftOf="@id/right_arrow" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/listview_album_art" android:layout_marginLeft="10.0dp" android:layout_marginRight="50.0dp" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/a_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="3.0dp" android:text="@string/allsongString" android:singleLine="true" />
+            <TextView android:textSize="@dimen/text_size_list_item" android:textColor="@color/skin_secondary_text" android:ellipsize="end" android:id="@id/a_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.auraudio.music.ui.widgets.indexable.IndexableListView android:id="@id/mlistview" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:drawSelectorOnTop="false" android:layout_above="@id/bottom_selector_view" android:layout_below="@id/head_all_item" style="@style/listview_style" />
+    <com.auraudio.music.sortlistview.SideBar android:id="@id/sidrbar" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="match_parent" android:layout_below="@id/head_all_item" android:layout_alignParentRight="true" />
+    <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog" android:background="@drawable/cirlcle_blue" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+</RelativeLayout>

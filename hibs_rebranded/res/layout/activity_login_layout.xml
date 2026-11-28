@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_activity_head" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_top" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/imgb_nav_back" android:background="@color/transparent" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:src="@drawable/skin_selector_btn_nav_back" android:contentDescription="@string/cd_back" skin:enable="true" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/scan_show_style" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/ll_top" android:contentDescription="@string/login_tips">
+            <ImageView android:id="@id/qr_code_imgview" android:layout_width="300.0dp" android:layout_height="300.0dp" android:layout_marginTop="40.0dp" android:layout_marginBottom="40.0dp" android:scaleType="centerCrop" android:layout_centerInParent="true" android:contentDescription="@string/cd_qrcode" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp" />
+            <TextView android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/tips_forlogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/login_tips" android:layout_below="@id/qr_code_imgview" android:importantForAccessibility="no" skin:enable="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/input_style" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/ll_top" skin:enable="true">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="5.0">
+                <ImageView android:layout_width="90.0dp" android:layout_height="90.0dp" android:src="@drawable/list_login_ic_default_icon" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                <TextView android:textColor="@color/skin_primary_text" android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/auraudio_music_login_tips" android:layout_alignParentBottom="true" skin:enable="true" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/user_name" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.5">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:src="@drawable/list_login_ic_account" skin:enable="true" />
+                <View android:background="@color/skin_primary_text" android:layout_width="1.0px" android:layout_height="14.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="10.0dp" skin:enable="true" />
+                <EditText android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_secondary_text" android:id="@id/edittext_account" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/mobile_location" android:singleLine="true" android:digits="0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ@._-" android:textCursorDrawable="@null" skin:enable="true" />
+            </LinearLayout>
+            <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" skin:enable="true" />
+            <FrameLayout android:id="@id/user_pwd" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.5">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:src="@drawable/list_login_ic_password" skin:enable="true" />
+                    <View android:background="@color/skin_primary_text" android:layout_width="1.0px" android:layout_height="14.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="10.0dp" skin:enable="true" />
+                    <EditText android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_secondary_text" android:id="@id/edittext_password" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/input_pwds" android:singleLine="true" android:textCursorDrawable="@null" skin:enable="true" />
+                </LinearLayout>
+                <ImageButton android:layout_gravity="right|center" android:id="@id/imgb_show_password_switch" android:background="@color/transparent" android:padding="5.0dp" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginRight="26.0dp" android:src="@drawable/list_login_ic_password_show" android:contentDescription="@string/cd_toggle_pwd" skin:enable="true" />
+            </FrameLayout>
+            <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" skin:enable="true" />
+            <LinearLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp">
+                <CheckBox android:id="@id/login_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textColor="@color/skin_primary_text" android:id="@id/login_privacy" android:layout_width="wrap_content" android:layout_height="wrap_content" skin:enable="true" />
+            </LinearLayout>
+            <Button android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/btn_login" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:text="@string/login" skin:enable="true" />
+            <Button android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/btn_registration" android:background="@drawable/skin_button_background_selector_10dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="20.0dp" android:text="@string/register_user_auraudiomusic" skin:enable="true" />
+            <FrameLayout android:gravity="center_vertical" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="14.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/tv_forget_password" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forget_password" skin:enable="true" />
+                <LinearLayout android:gravity="center" android:layout_gravity="right|center" android:orientation="horizontal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:id="@id/tv_register_by_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/register_email" />
+                    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:text=">" android:importantForAccessibility="no" />
+                </LinearLayout>
+            </FrameLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <View android:background="#b3ffffff" android:layout_width="0.0dp" android:layout_height="1.0px" android:layout_weight="1.0" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:text="@string/register_or_login_by_social" skin:enable="true" />
+                <View android:background="@color/skin_item_line" android:layout_width="0.0dp" android:layout_height="1.0px" android:layout_weight="1.0" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="3.0">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_layout_login_wx" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_wx_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_btn_bottom_login_wechat" android:importantForAccessibility="no" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/weixin" android:importantForAccessibility="no" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_layout_login_qq" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_qq_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_btn_bottom_login_qq" android:importantForAccessibility="no" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/qq" android:importantForAccessibility="no" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_layout_login_sina" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_sina_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_btn_bottom_login_sina" android:importantForAccessibility="no" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/sina" android:importantForAccessibility="no" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_layout_login_facebook" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_facebook_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_btn_bottom_login_facebook" android:importantForAccessibility="no" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/facebook" android:importantForAccessibility="no" skin:enable="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="18.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pls_follow_us_wechatpub" skin:enable="true" />
+    <ImageView android:layout_gravity="center" android:id="@id/ivFull" android:layout_width="180.0dp" android:layout_height="180.0dp" android:src="@drawable/wechat_pub_auraudio" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/commit" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ensure" skin:enable="true" />
+</LinearLayout>

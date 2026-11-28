@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3" />
+        </FrameLayout>
+        <ListView android:id="@id/listview" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+            <include layout="@layout/widget_line_3_layout" />
+            <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:text="@string/dsd_to_pcm_title" android:layout_marginStart="17.0dp" skin:enable="true" />
+            <include layout="@layout/widget_line_3_layout" />
+            <com.auraudio.music.ui.view.D2pItemSampleRateView android:id="@id/dsd64_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:dsd_sampleRate="DSD64" />
+            <include layout="@layout/widget_line_3_layout" />
+            <com.auraudio.music.ui.view.D2pItemSampleRateView android:id="@id/dsd128_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:dsd_sampleRate="DSD128" />
+            <include layout="@layout/widget_line_3_layout" />
+            <com.auraudio.music.ui.view.D2pItemSampleRateView android:id="@id/dsd256_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:dsd_sampleRate="DSD256" />
+            <include layout="@layout/widget_line_3_layout" />
+            <com.auraudio.music.ui.view.D2pItemSampleRateView android:id="@id/dsd512_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="20.0dp" app:dsd_sampleRate="DSD512" />
+            <include layout="@layout/widget_line_3_layout" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

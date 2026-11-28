@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/web_title" android:background="@drawable/s_nt_background" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="18.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/advertisement_title" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:gravity="center" android:id="@id/web_back" android:layout_width="50.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/eq_textmagin" android:text="@string/back" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <com.auraudio.music.ui.widgets.ProgressWebView android:id="@id/advertisement_web" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/web_title" />
+</RelativeLayout>

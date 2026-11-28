@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="8.0dp" android:layout_marginStart="30.0dp" android:layout_marginEnd="8.0dp">
+        <ImageView android:id="@id/imgv_storage_cover" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/list_folder_ic_memory" android:layout_centerInParent="true" skin:enable="true" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="66.0dp" android:layout_marginStart="15.0dp">
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/tv_storage_name_re" android:layout_width="180.0dp" android:layout_height="match_parent">
+                <TextView android:textSize="@dimen/strage_text_size" android:textColor="@color/skin_primary_text" android:ellipsize="marquee" android:id="@id/tv_storage_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/storage_external" android:singleLine="true" android:layout_centerVertical="true" skin:enable="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" android:layout_toEndOf="@id/tv_storage_name_re">
+                <TextView android:textSize="@dimen/strage_text_size" android:textColor="@color/skin_primary_text" android:id="@id/tv_storage_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="共64G/剩余16G" android:layout_centerVertical="true" skin:enable="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

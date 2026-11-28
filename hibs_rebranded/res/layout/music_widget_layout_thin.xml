@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/llRoot" android:background="@drawable/ui_widget_bg_round" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" android:paddingEnd="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/ivCover" android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/appicon" android:scaleType="centerCrop" android:contentDescription="@string/desc_no_cover" />
+        <LinearLayout android:orientation="vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="16.569977sp" android:textStyle="bold" android:textColor="@color/white_00" android:ellipsize="marquee" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/company" android:singleLine="true" />
+            <TextView android:textSize="13.709991sp" android:textColor="@color/white_02" android:ellipsize="marquee" android:id="@id/tvArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/ivPlayOrPause" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/ic_play" android:scaleType="centerInside" android:layout_centerInParent="true" android:contentDescription="@string/desc_play_pause" />
+    <ImageView android:id="@id/ivPlayPrev" android:background="?android:selectableItemBackgroundBorderless" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_prev" android:scaleType="centerInside" android:contentDescription="@string/desc_skip_prev" />
+    <ImageView android:id="@id/ivPlayNext" android:background="?android:selectableItemBackgroundBorderless" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_next" android:scaleType="centerInside" android:contentDescription="@string/desc_skip_next" />
+</RelativeLayout>

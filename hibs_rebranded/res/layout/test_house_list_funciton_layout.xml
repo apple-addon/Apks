@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:adavabced="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <FrameLayout android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3" />
+        </FrameLayout>
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/land_screen_set" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="true" adavabced:user_text="@string/force_land_show" />
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/float_output_set" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="true" adavabced:user_text="@string/output_float" />
+                <com.auraudio.music.ui.widgets.AdavabcedItem3 android:id="@id/audio_focus_set" android:layout_width="match_parent" android:layout_height="58.0dp" adavabced:user_line_bottom_long="true" adavabced:user_line_top_show="true" adavabced:user_text="@string/focus_play_other" />
+                <View android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="15.0dp" />
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

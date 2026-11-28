@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rl" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:paddingTop="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <androidx.cardview.widget.CardView android:id="@id/cvCover" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                            <ImageView android:id="@id/ivCover" android:layout_width="120.0dp" android:layout_height="120.0dp" android:src="@mipmap/app_icon" />
+                        </androidx.cardview.widget.CardView>
+                        <TextView android:textSize="22.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我喜欢的音乐" android:paddingStart="20.0dp" app:layout_constraintLeft_toRightOf="@id/cvCover" app:layout_constraintTop_toTopOf="@id/cvCover" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/llData" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+                    <LinearLayout android:orientation="vertical" android:id="@id/container_widget_listview_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" skin:enable="true">
+                        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <include android:id="@id/layout_widget_listview_top" android:visibility="visible" layout="@layout/widget_listview_top_layout" />
+                            <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+                        </FrameLayout>
+                        <include android:id="@id/widget_line" layout="@layout/widget_line_3_layout" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginBottom="0.0dp" android:layout_alignParentBottom="true" />
+    <include android:id="@id/l_empty" android:visibility="gone" layout="@layout/layout_empty" />
+</RelativeLayout>

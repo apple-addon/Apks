@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/black" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:id="@id/fl_line" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_centerInParent="true" android:layout_toStartOf="@id/iv_action" android:layout_toEndOf="@id/ll_title" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="150.0dp" android:layout_height="match_parent" android:layout_centerHorizontal="true" android:layout_alignParentStart="true">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_check" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_margin="5.0dp" android:src="@drawable/ic_rig" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_cloud" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_cloud" android:tint="@color/black" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="middle" android:layout_gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="蓝调蓝调蓝调蓝调蓝调" android:singleLine="true" skin:enable="true" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_action" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/skin_selector_btn_more" android:layout_centerHorizontal="true" android:layout_alignParentEnd="true" skin:enable="true" />
+</RelativeLayout>

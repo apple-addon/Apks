@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp" android:layout_marginBottom="5.0dp" android:layout_below="@id/download_title">
+            <EditText android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:textColorHint="@color/skin_secondary_text" android:id="@id/redeem_edit" android:background="@drawable/skin_background_edittext_corner" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:hint="请输入优惠券兑换码" android:singleLine="true" android:layout_toLeftOf="@id/redeem_btn" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:id="@id/redeem_btn" android:background="@drawable/skin_button_background_selector_5dp" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="20.0dp" android:text="@string/sony_exchange" android:layout_alignParentRight="true" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" skin:enable="true" />
+            <ListView android:id="@id/coupon_listview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="0.0dp" android:layout_below="@id/redeem_edit" />
+            <TextView android:textColor="@color/skin_primary_text" android:id="@id/coupon_tips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未查询到优惠劵" android:layout_centerInParent="true" skin:enable="true" />
+            <ProgressBar android:id="@id/web_browser_pb" android:background="@color/transparent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

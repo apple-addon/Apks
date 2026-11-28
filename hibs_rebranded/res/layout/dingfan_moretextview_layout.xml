@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/listview_items_padding_left_top" android:paddingTop="20.0px" android:paddingRight="@dimen/listview_items_padding_left_top" android:paddingBottom="20.0px" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:background="@color/skin_icon_select" android:layout_width="2.0px" android:layout_height="2.0px" android:layout_marginRight="10.0px" />
+            <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_title_select" android:id="@id/moretextview_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/album_introduction" android:layout_weight="1.0" skin:enable="true" />
+            <ImageView android:id="@id/moretextview_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bottom_arrow" skin:enable="true" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/skin_secondary_text" android:id="@id/moretextview_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0px" android:lineSpacingMultiplier="1.6" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

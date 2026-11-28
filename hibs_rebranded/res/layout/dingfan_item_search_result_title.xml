@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <FrameLayout android:focusable="false" android:layout_width="match_parent" android:layout_height="30.0dp">
+        <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/tv_result" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="@string/search_result_count" skin:enable="true" />
+    </FrameLayout>
+</RelativeLayout>

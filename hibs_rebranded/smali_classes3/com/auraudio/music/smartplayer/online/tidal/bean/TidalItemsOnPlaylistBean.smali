@@ -1,0 +1,191 @@
+.class public Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;
+.super Lcom/auraudio/music/smartplayer/online/SimpleOnlinePlaylist;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean$ItemsBean;
+    }
+.end annotation
+
+
+# instance fields
+.field private items:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean$ItemsBean;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private limit:I
+
+.field private offset:I
+
+.field private totalNumberOfItems:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/auraudio/music/smartplayer/online/SimpleOnlinePlaylist;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public getItem(I)Lcom/auraudio/music/online/onlinesource/a;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->items:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    check-cast p1, Lcom/auraudio/music/online/onlinesource/a;
+
+    .line 8
+    .line 9
+    return-object p1
+.end method
+
+.method public getItems()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean$ItemsBean;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->items:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public getLimit()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->limit:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public getOffset()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->offset:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public getSize()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->items:Ljava/util/List;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getTotalNumberOfItems()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->totalNumberOfItems:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public setItems(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean$ItemsBean;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->items:Ljava/util/List;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setLimit(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->limit:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setOffset(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->offset:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public setTotalNumberOfItems(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcom/auraudio/music/smartplayer/online/tidal/bean/TidalItemsOnPlaylistBean;->totalNumberOfItems:I
+
+    .line 2
+    .line 3
+    return-void
+.end method

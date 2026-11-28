@@ -1,0 +1,1 @@
+ALTER TABLE AudioItem ADD Codec datatype TEXT

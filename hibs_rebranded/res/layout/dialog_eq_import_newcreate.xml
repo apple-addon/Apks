@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="170.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/dialog_background_3" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textColor="#ccffffff" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/peq_enter_a_new_set_name" />
+        <EditText android:theme="@style/MyEditText" android:textColor="#ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/editText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="30.0dp" android:layout_marginRight="16.0dp" android:singleLine="true" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:layout_marginRight="26.0dp" android:layout_marginBottom="20.0dp">
+            <TextView android:textColor="#ffffff" android:id="@id/commit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ensure" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+            <TextView android:textColor="#ffffff" android:id="@id/cancl" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:text="@string/cancle" android:layout_toLeftOf="@id/commit" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

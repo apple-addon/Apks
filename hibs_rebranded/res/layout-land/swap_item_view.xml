@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:id="@id/layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textSize="16.0dp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/textView1" android:background="@drawable/skin_menu_item_selector" android:layout_width="103.0dp" android:layout_height="33.0dp" android:text="TextView" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" skin:enable="true" />
+</RelativeLayout>

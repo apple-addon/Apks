@@ -1,0 +1,16 @@
+.class public interface abstract LH/y;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Lf/c0;
+    value = {
+        .enum Lf/c0$a;->c:Lf/c0$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a()Landroid/app/Notification$Builder;
+.end method

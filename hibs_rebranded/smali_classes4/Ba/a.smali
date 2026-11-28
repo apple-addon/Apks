@@ -1,0 +1,281 @@
+.class public final LBa/a;
+.super LKa/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LBa/a$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        "C:",
+        "Ljava/lang/Object;",
+        ">",
+        "LKa/b<",
+        "TC;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:LKa/b;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LKa/b<",
+            "+TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public final b:Ljava/util/concurrent/Callable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/concurrent/Callable<",
+            "+TC;>;"
+        }
+    .end annotation
+.end field
+
+.field public final c:Lra/b;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lra/b<",
+            "-TC;-TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(LKa/b;Ljava/util/concurrent/Callable;Lra/b;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LKa/b<",
+            "+TT;>;",
+            "Ljava/util/concurrent/Callable<",
+            "+TC;>;",
+            "Lra/b<",
+            "-TC;-TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, LKa/b;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, LBa/a;->a:LKa/b;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, LBa/a;->b:Ljava/util/concurrent/Callable;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, LBa/a;->c:Lra/b;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public F()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LBa/a;->a:LKa/b;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, LKa/b;->F()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public Q([Lorg/reactivestreams/Subscriber;)V
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "Lorg/reactivestreams/Subscriber<",
+            "-TC;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0, p1}, LKa/b;->U([Lorg/reactivestreams/Subscriber;)Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    array-length v0, p1
+
+    .line 9
+    new-array v1, v0, [Lorg/reactivestreams/Subscriber;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    :goto_0
+    if-ge v2, v0, :cond_1
+
+    .line 13
+    .line 14
+    :try_start_0
+    iget-object v3, p0, LBa/a;->b:Ljava/util/concurrent/Callable;
+
+    .line 15
+    .line 16
+    invoke-interface {v3}, Ljava/util/concurrent/Callable;->call()Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v3
+
+    .line 20
+    const-string v4, "The initialSupplier returned a null value"
+
+    .line 21
+    .line 22
+    invoke-static {v3, v4}, Lta/b;->g(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v3
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 26
+    new-instance v4, LBa/a$a;
+
+    .line 27
+    .line 28
+    aget-object v5, p1, v2
+
+    .line 29
+    .line 30
+    iget-object v6, p0, LBa/a;->c:Lra/b;
+
+    .line 31
+    .line 32
+    invoke-direct {v4, v5, v3, v6}, LBa/a$a;-><init>(Lorg/reactivestreams/Subscriber;Ljava/lang/Object;Lra/b;)V
+
+    .line 33
+    .line 34
+    .line 35
+    aput-object v4, v1, v2
+
+    .line 36
+    .line 37
+    add-int/lit8 v2, v2, 0x1
+
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :catchall_0
+    move-exception v0
+
+    .line 41
+    invoke-static {v0}, Lpa/b;->b(Ljava/lang/Throwable;)V
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {p0, p1, v0}, LBa/a;->V([Lorg/reactivestreams/Subscriber;Ljava/lang/Throwable;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    :cond_1
+    iget-object p1, p0, LBa/a;->a:LKa/b;
+
+    .line 49
+    .line 50
+    invoke-virtual {p1, v1}, LKa/b;->Q([Lorg/reactivestreams/Subscriber;)V
+
+    .line 51
+    .line 52
+    .line 53
+    return-void
+.end method
+
+.method public V([Lorg/reactivestreams/Subscriber;Ljava/lang/Throwable;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "Lorg/reactivestreams/Subscriber<",
+            "*>;",
+            "Ljava/lang/Throwable;",
+            ")V"
+        }
+    .end annotation
+
+    .line 1
+    array-length v0, p1
+
+    .line 2
+    const/4 v1, 0x0
+
+    .line 3
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    .line 4
+    .line 5
+    aget-object v2, p1, v1
+
+    .line 6
+    .line 7
+    invoke-static {p2, v2}, LGa/g;->b(Ljava/lang/Throwable;Lorg/reactivestreams/Subscriber;)V
+
+    .line 8
+    .line 9
+    .line 10
+    add-int/lit8 v1, v1, 0x1
+
+    .line 11
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    return-void
+.end method

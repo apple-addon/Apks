@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/head" android:background="@color/skin_background" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/widget_head_activity_cayin" />
+    <View android:background="@color/line_bottom" android:layout_width="match_parent" android:layout_height="1.0sp" android:layout_marginTop="15.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/fragment_fram_install" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <fragment android:name="com.auraudio.music.ui.fragment.AppInstalledListFragment" android:id="@id/app_installed_fra" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fragment_fram_online" android:focusable="false" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/fragment_fram_install">
+            <fragment android:name="com.auraudio.music.ui.fragment.AppOlineListFragment" android:id="@id/app_online_fra" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </RelativeLayout>
+</LinearLayout>

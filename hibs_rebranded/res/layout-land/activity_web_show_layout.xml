@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_activity_head" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include layout="@layout/widget_head_activity_3" />
+    <FrameLayout android:id="@id/re_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="25.0dp" android:layout_marginEnd="10.0dp" />
+</LinearLayout>

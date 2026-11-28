@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textColor="@color/skin_primary_text" android:id="@id/file_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dialog_line_margin_left" android:layout_marginRight="@dimen/dialog_line_margin_left" android:layout_marginBottom="5.0dp" skin:attr="textColor" skin:enable="true" />
+    <ProgressBar android:id="@id/transfer_progress" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+</LinearLayout>

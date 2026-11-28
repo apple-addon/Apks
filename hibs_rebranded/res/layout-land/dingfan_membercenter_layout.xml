@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:membercenter="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/background_fragment_3_lan" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="100.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <RelativeLayout android:id="@id/membercenter_title_layout" android:background="@drawable/dingfan_member_bg" android:layout_width="match_parent" android:layout_height="200.0dp">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/i5_navbar_layout" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageButton android:id="@id/imgb_nav_back" android:background="@null" android:layout_width="65.0px" android:layout_height="65.0px" android:src="@drawable/skin_selector_btn_nav_back" android:scaleType="centerInside" android:contentDescription="@string/cd_back" />
+                        <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/tv_nav_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/member_center" android:layout_weight="1.0" />
+                    </LinearLayout>
+                    <TextView android:textColor="@color/skin_primary_text" android:id="@id/membercenter_username" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="22.0px" android:text="Amanda" android:drawableRight="@drawable/dingfan_member_ic_not_vip" android:drawablePadding="8.0px" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+                    <ImageView android:id="@id/login_logo" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginBottom="18.0px" android:scaleType="centerInside" android:layout_above="@id/membercenter_username" android:layout_centerHorizontal="true" membercenter:type="circle" membercenter:usersrc="@drawable/list_login_ic_default_icon" />
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="84.0px">
+                    <com.auraudio.music.dingfang.MemberCenterItem android:id="@id/member_disactivated" android:layout_width="match_parent" android:layout_height="wrap_content" membercenter:membercenter_buy="@string/membercenter_activate" membercenter:membercenter_month="@string/membercenter_month_text_free" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/member_activated" android:background="@color/background_fragment_3_dark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <RelativeLayout android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageButton android:id="@id/member_download" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/dingfan_member_list_ic_download" android:scaleType="center" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/member_download_songinfo" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="16.0px" android:layout_toRightOf="@id/member_download" />
+                        </RelativeLayout>
+                        <View android:background="@color/background_fragment_3_dark" android:layout_width="0.5dp" android:layout_height="match_parent" />
+                        <RelativeLayout android:gravity="center" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageButton android:id="@id/member_validityperiod" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/dingfan_member_list_ic_validityperiod" android:scaleType="center" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/member_validityoeriod_time" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="16.0px" android:layout_toRightOf="@id/member_validityperiod" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="vertical" android:id="@id/member_activated_line_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                        <include layout="@layout/widget_line_3_layout" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/items" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/member_privilege_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:text="在线音乐用户权益说明：" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:text="使用在线音乐需要请您先激活此功能;" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:text="激活后，您将获得为期3个月的VIP服务免费试用;" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:layout_marginBottom="8.0px" android:text="免费期内，您将拥有在线收听16bit音乐特权;" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:layout_marginBottom="8.0px" android:text="免费期内，您将拥有600首16bit 音乐下载特权;" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="16.0px" android:layout_marginBottom="8.0px" android:text="到期后，您可以选择继续购买VIP服务，或者作为普通用户仅可收听MP3音乐。" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                        <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:id="@id/member_privilege_title2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:text="注：" />
+                        <TextView android:textSize="@dimen/item_secondary_textsize" android:textColor="@color/item_secondary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0px" android:layout_marginTop="20.0px" android:layout_marginBottom="16.0px" android:text="24bit、高清、DSD音乐属单独付费项目，需要单独购买" android:drawableLeft="@drawable/dingfan_t2" android:drawablePadding="10.0px" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <com.auraudio.music.dingfang.MembePrivilege android:id="@id/member_privilege" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </ScrollView>
+        <RelativeLayout android:id="@id/membercenter_buttomplay_bar" android:layout_width="match_parent" android:layout_height="@dimen/bottom_playbar_height" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

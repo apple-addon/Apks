@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:id="@id/container_dialog_listview" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <ListView android:id="@id/dialog_listview" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@null" skin:enable="true" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/tv_change_style" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/change_tracks_ui_style" android:layout_weight="1.0" skin:enable="true" />
+        <TextView android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/tv_encoding_err" android:padding="2.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/meta_encoding_err" android:layout_weight="1.0" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

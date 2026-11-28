@@ -1,0 +1,1036 @@
+.class public Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;
+.super Lcom/auraudio/music/Presenter/BasePresenter;
+.source "SourceFile"
+
+# interfaces
+.implements Lt5/k0;
+
+
+# static fields
+.field private static final PAGE_SIZE:I = 0x1e
+
+
+# instance fields
+.field private mActivity:Landroid/app/Activity;
+
+.field private mView:Lt5/k0$a;
+
+.field private mediaList:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/auraudio/music/smartplayer/medialist/MediaList<",
+            "Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private pageOffset:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Lcom/auraudio/music/Presenter/BasePresenter;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->pageOffset:I
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method private getMediaList(Ljava/util/List;)Lcom/auraudio/music/smartplayer/medialist/MediaList;
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;",
+            ">;)",
+            "Lcom/auraudio/music/smartplayer/medialist/MediaList<",
+            "Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    if-eqz p1, :cond_2
+
+    .line 2
+    .line 3
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mediaList:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {v0}, Lcom/auraudio/music/smartplayer/medialist/MediaList;->size()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-eq v0, v1, :cond_2
+
+    .line 16
+    .line 17
+    :cond_0
+    new-instance v0, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamPlaylistBean;
+
+    .line 18
+    .line 19
+    invoke-direct {v0}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamPlaylistBean;-><init>()V
+
+    .line 20
+    .line 21
+    .line 22
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 25
+    .line 26
+    .line 27
+    const-string v2, ""
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-wide v3
+
+    .line 36
+    invoke-virtual {v1, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    invoke-virtual {v0, v1}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamPlaylistBean;->setId(Ljava/lang/String;)V
+
+    .line 44
+    .line 45
+    .line 46
+    new-instance v1, Ljava/util/ArrayList;
+
+    .line 47
+    .line 48
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 56
+    .line 57
+    .line 58
+    move-result v3
+
+    .line 59
+    if-eqz v3, :cond_1
+
+    .line 60
+    .line 61
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object v3
+
+    .line 65
+    check-cast v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;
+
+    .line 66
+    .line 67
+    new-instance v4, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;
+
+    .line 68
+    .line 69
+    invoke-direct {v4}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;-><init>()V
+
+    .line 70
+    .line 71
+    .line 72
+    invoke-interface {v1, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 73
+    .line 74
+    .line 75
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->album:Ljava/lang/String;
+
+    .line 76
+    .line 77
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setAlbum(Ljava/lang/String;)V
+
+    .line 78
+    .line 79
+    .line 80
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->artist:Ljava/lang/String;
+
+    .line 81
+    .line 82
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setArtist(Ljava/lang/String;)V
+
+    .line 83
+    .line 84
+    .line 85
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->albumId:Ljava/lang/String;
+
+    .line 86
+    .line 87
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setAlbumId(Ljava/lang/String;)V
+
+    .line 88
+    .line 89
+    .line 90
+    const-string v5, "1"
+
+    .line 91
+    .line 92
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setBitrate(Ljava/lang/String;)V
+
+    .line 93
+    .line 94
+    .line 95
+    iget v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->discNumber:I
+
+    .line 96
+    .line 97
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setCdNo(I)V
+
+    .line 98
+    .line 99
+    .line 100
+    iget v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->duration:I
+
+    .line 101
+    .line 102
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setDuration(I)V
+
+    .line 103
+    .line 104
+    .line 105
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->coverArt:Ljava/lang/String;
+
+    .line 106
+    .line 107
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setIcon(Ljava/lang/String;)V
+
+    .line 108
+    .line 109
+    .line 110
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->title:Ljava/lang/String;
+
+    .line 111
+    .line 112
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setDescription(Ljava/lang/String;)V
+
+    .line 113
+    .line 114
+    .line 115
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->id:Ljava/lang/String;
+
+    .line 116
+    .line 117
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setId(Ljava/lang/String;)V
+
+    .line 118
+    .line 119
+    .line 120
+    iget-object v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->title:Ljava/lang/String;
+
+    .line 121
+    .line 122
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setName(Ljava/lang/String;)V
+
+    .line 123
+    .line 124
+    .line 125
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 126
+    .line 127
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 128
+    .line 129
+    .line 130
+    iget-wide v6, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->size:J
+
+    .line 131
+    .line 132
+    invoke-virtual {v5, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 133
+    .line 134
+    .line 135
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 136
+    .line 137
+    .line 138
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v5
+
+    .line 142
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setSize(Ljava/lang/String;)V
+
+    .line 143
+    .line 144
+    .line 145
+    iget v5, v3, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->track:I
+
+    .line 146
+    .line 147
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setTrackNo(I)V
+
+    .line 148
+    .line 149
+    .line 150
+    const/4 v5, 0x1
+
+    .line 151
+    invoke-virtual {v4, v5}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setResourceExists(Z)V
+
+    .line 152
+    .line 153
+    .line 154
+    invoke-static {}, LH6/a;->e()LH6/a;
+
+    .line 155
+    .line 156
+    .line 157
+    move-result-object v5
+
+    .line 158
+    invoke-virtual {v5, v3}, LH6/a;->f(Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;)Ljava/lang/String;
+
+    .line 159
+    .line 160
+    .line 161
+    move-result-object v3
+
+    .line 162
+    invoke-virtual {v4, v3}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamAudioInfoBean;->setUrl(Ljava/lang/String;)V
+
+    .line 163
+    .line 164
+    .line 165
+    goto :goto_0
+
+    .line 166
+    :cond_1
+    invoke-virtual {v0, v1}, Lcom/auraudio/music/smartplayer/online/stream/bean/StreamPlaylistBean;->setTrackList(Ljava/util/List;)V
+
+    .line 167
+    .line 168
+    .line 169
+    invoke-static {}, Lcom/auraudio/music/smartplayer/online/stream/StreamManager;->getInstance()Lcom/auraudio/music/smartplayer/online/stream/StreamManager;
+
+    .line 170
+    .line 171
+    .line 172
+    move-result-object p1
+
+    .line 173
+    invoke-virtual {p1, v0}, Lcom/auraudio/music/smartplayer/online/stream/StreamManager;->createMediaList(Lcom/auraudio/music/smartplayer/online/SimpleOnlinePlaylist;)Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object p1
+
+    .line 177
+    iput-object p1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mediaList:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 178
+    .line 179
+    :cond_2
+    iget-object p1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mediaList:Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 180
+    .line 181
+    return-object p1
+.end method
+
+.method private synthetic lambda$updateDatas$0(Lcom/auraudio/subsonicapi/entity/PodcastChannel;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->pageOffset:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 6
+    .line 7
+    invoke-interface {v0}, Lt5/k0$a;->clearData()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 11
+    .line 12
+    iget-object p1, p1, Lcom/auraudio/subsonicapi/entity/PodcastChannel;->episodeList:Ljava/util/List;
+
+    .line 13
+    .line 14
+    invoke-interface {v0, p1}, Lt5/k0$a;->f(Ljava/util/List;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 18
+    .line 19
+    const/4 v0, 0x0
+
+    .line 20
+    invoke-interface {p1, v0}, Lt5/k0$a;->a(Z)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method
+
+.method private playSongWhenItemClick(Ljava/util/List;I)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;",
+            ">;I)V"
+        }
+    .end annotation
+
+    .line 1
+    if-nez p1, :cond_0
+
+    .line 2
+    .line 3
+    return-void
+
+    .line 4
+    :cond_0
+    const/4 v0, -0x1
+
+    .line 5
+    if-ne v0, p2, :cond_1
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_1
+    invoke-interface {p1, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    check-cast v0, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_2
+
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :cond_2
+    invoke-direct {p0, p1}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->getMediaList(Ljava/util/List;)Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    if-nez p1, :cond_3
+
+    .line 22
+    .line 23
+    return-void
+
+    .line 24
+    :cond_3
+    invoke-virtual {p1, p2}, Lcom/auraudio/music/smartplayer/medialist/MediaList;->get(I)Lcom/auraudio/music/smartplayer/mediaprovider/IMediaInfo;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    check-cast p1, Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;
+
+    .line 29
+    .line 30
+    invoke-virtual {p1}, Lcom/auraudio/music/smartplayer/mediaprovider/PlayableMedia;->play()V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-static {}, Lcom/auraudio/music/smartplayer/utils/Util;->checkAppIsProductTV()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p2
+
+    .line 37
+    if-eqz p2, :cond_4
+
+    .line 38
+    .line 39
+    new-instance p2, Landroid/content/Intent;
+
+    .line 40
+    .line 41
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 42
+    .line 43
+    const-class v1, Lcom/auraudio/music/Activity/AudioPlayTVActivity;
+
+    .line 44
+    .line 45
+    invoke-direct {p2, v0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 46
+    .line 47
+    .line 48
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 49
+    .line 50
+    invoke-virtual {v0, p2}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
+
+    .line 51
+    .line 52
+    .line 53
+    goto :goto_0
+
+    .line 54
+    :cond_4
+    iget-object p2, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 55
+    .line 56
+    invoke-static {p2}, Lcom/auraudio/music/tools/Util;->startAudioPlayActivityIfAllowed(Landroid/content/Context;)V
+
+    .line 57
+    .line 58
+    .line 59
+    :goto_0
+    iget-object p2, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 60
+    .line 61
+    invoke-virtual {p1}, Lcom/auraudio/music/smartplayer/meta/playlist/v2/AudioInfo;->uuid()Ljava/lang/String;
+
+    .line 62
+    .line 63
+    .line 64
+    move-result-object p1
+
+    .line 65
+    invoke-interface {p2, p1}, Lt5/k0$a;->m(Ljava/lang/String;)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-void
+.end method
+
+.method public static synthetic v(Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;Lcom/auraudio/subsonicapi/entity/PodcastChannel;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->lambda$updateDatas$0(Lcom/auraudio/subsonicapi/entity/PodcastChannel;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getView(Lt5/k0$a;Landroid/app/Activity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lcom/auraudio/music/Presenter/BasePresenter;->registerEventbus()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public moveToPlaySelection(IILcom/auraudio/music/smartplayer/utils/RecorderL$Move_To_Position_Type;)I
+    .locals 0
+
+    const/4 p1, -0x1
+
+    return p1
+.end method
+
+.method public onClickBackButton()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/app/Activity;->finish()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public onClickBatchModeButton()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onClickChangeSortButton()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onClickOptionButton(Landroid/view/View;I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onClickPlayAllMusicButton()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onClickPlayRandomButton()V
+    .locals 1
+
+    .line 1
+    invoke-static {}, Lcom/auraudio/music/smartplayer/player/PlayerManager;->getInstance()Lcom/auraudio/music/smartplayer/player/PlayerManager;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Lcom/auraudio/music/smartplayer/player/PlayerManager;->currentPlayer()Lcom/auraudio/music/smartplayer/player/IPlayer;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-interface {v0}, Lcom/auraudio/music/smartplayer/player/IPlayer;->nextPlayMode()V
+
+    .line 10
+    .line 11
+    .line 12
+    return-void
+.end method
+
+.method public onDestroy()V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/auraudio/music/Presenter/BasePresenter;->unregisterEventbus()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public onEvent(LH4/D;)V
+    .locals 2
+    .annotation runtime Lorg/greenrobot/eventbus/Subscribe;
+        threadMode = .enum Lorg/greenrobot/eventbus/ThreadMode;->MAIN:Lorg/greenrobot/eventbus/ThreadMode;
+    .end annotation
+
+    .line 2
+    iget-object v0, p1, LH4/D;->a:Ljava/lang/String;
+
+    sget-object v1, LH4/D;->C:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    .line 3
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    iget p1, p1, LH4/D;->b:I
+
+    invoke-interface {v0, p1}, Lt5/k0$a;->b(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onEvent(LH4/h;)V
+    .locals 0
+    .annotation runtime Lorg/greenrobot/eventbus/Subscribe;
+        sticky = true
+        threadMode = .enum Lorg/greenrobot/eventbus/ThreadMode;->MAIN:Lorg/greenrobot/eventbus/ThreadMode;
+    .end annotation
+
+    .line 1
+    return-void
+.end method
+
+.method public onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/widget/AdapterView<",
+            "*>;",
+            "Landroid/view/View;",
+            "IJ)V"
+        }
+    .end annotation
+
+    .line 1
+    iget-object p1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 2
+    .line 3
+    invoke-interface {p1}, Lt5/k0$a;->q()Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-direct {p0, p1, p3}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->playSongWhenItemClick(Ljava/util/List;I)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public onListViewScrolledBottom()V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->pageOffset:I
+
+    .line 2
+    .line 3
+    add-int/lit8 v0, v0, 0x1
+
+    .line 4
+    .line 5
+    iput v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->pageOffset:I
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->updateDatas()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public onPause()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onResume()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onStart()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onStop()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public playByRandomMode()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lt5/k0$a;->q()Ljava/util/List;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-direct {p0, v0}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->getMediaList(Ljava/util/List;)Lcom/auraudio/music/smartplayer/medialist/MediaList;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-static {v0}, Lcom/auraudio/music/tools/AudioOptionTool;->playRandomAllSongs(Lcom/auraudio/music/smartplayer/medialist/MediaList;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-void
+.end method
+
+.method public refreshData()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iput v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->pageOffset:I
+
+    .line 3
+    .line 4
+    invoke-virtual {p0}, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->updateDatas()V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public updateDatas()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Lcom/auraudio/music/Activity/StreamPodcastInfoActivity;
+
+    .line 4
+    .line 5
+    if-nez v1, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    check-cast v0, Lcom/auraudio/music/Activity/StreamPodcastInfoActivity;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lcom/auraudio/music/Activity/StreamPodcastInfoActivity;->E3()Lcom/auraudio/subsonicapi/entity/PodcastChannel;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    iget-object v1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mView:Lt5/k0$a;
+
+    .line 15
+    .line 16
+    const-string v2, ""
+
+    .line 17
+    .line 18
+    invoke-interface {v1, v2, v2, v2, v2}, Lt5/k0$a;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v1, v0, Lcom/auraudio/subsonicapi/entity/PodcastChannel;->episodeList:Ljava/util/List;
+
+    .line 22
+    .line 23
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v2
+
+    .line 31
+    if-eqz v2, :cond_1
+
+    .line 32
+    .line 33
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v2
+
+    .line 37
+    check-cast v2, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;
+
+    .line 38
+    .line 39
+    invoke-static {}, LH6/a;->e()LH6/a;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v3
+
+    .line 43
+    invoke-virtual {v3, v2}, LH6/a;->f(Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;)Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v3
+
+    .line 47
+    iput-object v3, v2, Lcom/auraudio/subsonicapi/entity/MusicDirectoryChild;->url:Ljava/lang/String;
+
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_1
+    iget-object v1, p0, Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;->mActivity:Landroid/app/Activity;
+
+    .line 51
+    .line 52
+    new-instance v2, Lcom/auraudio/music/Presenter/e5;
+
+    .line 53
+    .line 54
+    invoke-direct {v2, p0, v0}, Lcom/auraudio/music/Presenter/e5;-><init>(Lcom/auraudio/music/Presenter/StreamPodcastInfoActivityPresenter;Lcom/auraudio/subsonicapi/entity/PodcastChannel;)V
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v1, v2}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-void
+.end method
+
+.method public updateUI()V
+    .locals 0
+
+    return-void
+.end method

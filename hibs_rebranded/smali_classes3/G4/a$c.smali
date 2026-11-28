@@ -1,0 +1,124 @@
+.class public LG4/a$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/text/TextWatcher;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LG4/a;->F(Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Landroid/widget/EditText;
+
+.field public final synthetic b:LG4/a;
+
+
+# direct methods
+.method public constructor <init>(LG4/a;Landroid/widget/EditText;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, LG4/a$c;->b:LG4/a;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, LG4/a$c;->a:Landroid/widget/EditText;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public afterTextChanged(Landroid/text/Editable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public beforeTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public onTextChanged(Ljava/lang/CharSequence;III)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, LG4/a$c;->a:Landroid/widget/EditText;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    const/16 p2, 0x7d
+
+    .line 12
+    .line 13
+    if-lt p1, p2, :cond_0
+
+    .line 14
+    .line 15
+    iget-object p1, p0, LG4/a$c;->b:LG4/a;
+
+    .line 16
+    .line 17
+    invoke-static {p1}, LG4/a;->w(LG4/a;)Landroid/content/Context;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    const p2, 0x7f1302c1
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-static {p1, p2}, LG4/c;->a(Landroid/content/Context;I)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_0
+    return-void
+.end method

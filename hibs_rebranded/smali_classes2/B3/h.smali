@@ -1,0 +1,68 @@
+.class public final LB3/h;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/fasterxml/jackson/core/C;
+
+
+# static fields
+.field public static final a:Lcom/fasterxml/jackson/core/B;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const-string v0, "com.fasterxml.jackson.core"
+
+    .line 2
+    .line 3
+    const-string v1, "jackson-core"
+
+    .line 4
+    .line 5
+    const-string v2, "2.10.1"
+
+    .line 6
+    .line 7
+    invoke-static {v2, v0, v1}, LF3/p;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/fasterxml/jackson/core/B;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, LB3/h;->a:Lcom/fasterxml/jackson/core/B;
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public version()Lcom/fasterxml/jackson/core/B;
+    .locals 1
+
+    .line 1
+    sget-object v0, LB3/h;->a:Lcom/fasterxml/jackson/core/B;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

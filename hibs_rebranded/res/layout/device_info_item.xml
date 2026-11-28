@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/device_tiem_delete" android:background="@drawable/device_info_delete_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:layout_marginRight="15.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <TextView android:textSize="18.0sp" android:textColor="@android:color/black" android:ellipsize="end" android:id="@id/device_item_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/song_item_margin_left" android:layout_marginTop="20.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="20.0dp" android:singleLine="true" android:layout_toLeftOf="@id/device_tiem_delete" android:layout_centerVertical="true" />
+    <View android:background="@color/diver_color" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginLeft="@dimen/song_item_margin_left" android:layout_marginRight="10.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <ImageView android:id="@id/iv_cover_item" android:layout_width="85.0dp" android:layout_height="85.0dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" android:contentDescription="@string/cd_select_cover" />
+    <FrameLayout android:id="@id/choose_check" android:visibility="visible" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_alignRight="@id/iv_cover_item" android:layout_alignBottom="@id/iv_cover_item">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/list_ic_checkbox_circle_background" skin:enable="true" />
+        <ImageView android:id="@id/iv_check" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/list_ic_checkbox_circle_sel" skin:enable="true" />
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/allsongpar" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:id="@id/layout_toolbar" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+        <ImageButton android:layout_gravity="left" android:id="@id/btn_nav_back" android:background="@color/transparent" android:layout_width="60.0dp" android:layout_height="48.0dp" android:src="@drawable/skin_selector_btn_nav_back" android:contentDescription="@string/cd_back" android:layout_alignParentStart="true" skin:enable="true" />
+        <com.auraudio.music.ui.widgets.MarqueeTextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:id="@id/layout_toolbar_title" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="邓丽君" skin:enable="true" />
+    </RelativeLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/a_progressbar" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/container_widget_listview_top" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:layout_below="@id/layout_toolbar" skin:enable="true">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/layout_widget_listview_top" android:visibility="gone" layout="@layout/widget_listview_top_layout" />
+            <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+        </FrameLayout>
+        <include android:id="@id/widget_line" layout="@layout/widget_line_3_layout" />
+    </LinearLayout>
+    <com.auraudio.music.sortlistview.SideBar android:id="@id/sidrbar" android:focusable="false" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="match_parent" android:layout_alignParentRight="true" />
+    <TextView android:textSize="30.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/dialog" android:background="@drawable/cirlcle_blue" android:visibility="invisible" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/container_bottom" android:layout_below="@id/container_widget_listview_top">
+        <com.auraudio.music.ui.widgets.indexable.IndexableRecyclerView android:id="@id/recycleview" android:background="@color/skin_background" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <com.auraudio.music.ui.widgets.PlayPositioningView android:id="@id/iv_play_positioning" android:padding="25.0dp" android:visibility="visible" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ic_current_play_song_positioning_nor" android:layout_above="@id/container_bottom" android:layout_alignParentRight="true" skin:enable="true" />
+    <FrameLayout android:id="@id/container_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+        <include android:id="@id/container_selector_bottom" android:visibility="gone" layout="@layout/bottom_selector_3" />
+    </FrameLayout>
+</RelativeLayout>

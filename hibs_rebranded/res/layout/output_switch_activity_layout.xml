@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/head" android:background="@color/skin_background" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" skin:attrs="background" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <include android:id="@id/head_se" layout="@layout/widget_head_activity_cayin" />
+    <View android:background="@color/line_bottom" android:layout_width="match_parent" android:layout_height="1.0sp" android:layout_marginTop="15.0dp" android:layout_below="@id/head_se" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_spdif" android:focusable="true" android:clickable="true" android:longClickable="true" android:layout_width="@dimen/cayin_main_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight">
+                <ImageView android:id="@id/spdif" android:padding="5.0dp" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/spdif_icon" android:scaleType="centerCrop" android:tint="@drawable/main_text_color_selector" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="S/Pdif" android:layout_below="@id/spdif" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_iis" android:layout_width="@dimen/cayin_main_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight" android:layout_marginStart="@dimen/divide_value_local_music">
+                <ImageView android:id="@id/iis" android:padding="5.0dp" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/iis_icon" android:scaleType="centerCrop" android:tint="@drawable/main_text_color_selector" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="I²S" android:layout_below="@id/iis" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+            <RelativeLayout android:orientation="vertical" android:id="@id/rel_analog" android:layout_width="@dimen/cayin_main_icon_weight" android:layout_height="@dimen/cayin_main_icon_hight" android:layout_marginStart="@dimen/divide_value_local_music">
+                <ImageView android:id="@id/analog" android:padding="5.0dp" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/analog_icon" android:scaleType="centerCrop" android:tint="@drawable/main_text_color_selector" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="@dimen/main_lan_app_text_size" android:textColor="@drawable/main_text_color_selector" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/local_music_top" android:text="Analog" android:layout_below="@id/analog" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

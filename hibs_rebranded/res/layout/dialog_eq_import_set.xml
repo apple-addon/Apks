@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_gravity="center" android:layout_width="300.0dp" android:layout_height="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/skin_dialog_background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:text="@string/peq_import" />
+        <View android:background="#ffd200" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_margin="10.0dp" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/import_local_file" android:background="@drawable/skin_menu_item_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="@string/add_from_local_file" android:paddingStart="15.0dp" android:paddingEnd="15.0dp" />
+        <ListView android:layout_gravity="center_horizontal" android:id="@id/eq_import_set_list" android:layout_width="match_parent" android:layout_height="170.0dp" android:layout_marginTop="10.0dp" />
+    </LinearLayout>
+</FrameLayout>

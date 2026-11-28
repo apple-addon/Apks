@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@mipmap/app_icon" android:id="@id/item_search" android:title="@string/home" />
+    <item android:icon="@drawable/search" android:id="@id/item_home" android:title="@string/search" />
+    <item android:icon="@mipmap/ic_launcher" android:id="@id/item_setting" android:title="@string/about_chn" />
+</menu>

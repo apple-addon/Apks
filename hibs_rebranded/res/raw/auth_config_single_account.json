@@ -1,0 +1,13 @@
+{
+  "client_id" : "47b4ce86-9ead-4cbe-95e1-c965a5d9e8ce",
+  "authorization_user_agent" : "DEFAULT",
+  "redirect_uri" : "msauth://com.auraudio.music/4NfH%2BTQpq9cqSbZT8W6I4zP4xqo%3D",
+  "account_mode" : "SINGLE",
+  "broker_redirect_uri_registered": true,
+  "authorities" : [
+    {
+      "type": "AAD",
+      "authority_url": "https://login.microsoftonline.com/common"
+    }
+  ]
+}

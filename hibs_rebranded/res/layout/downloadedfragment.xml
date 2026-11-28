@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/layout_ed" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="30.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/list_ed" android:background="@color/skin_background" android:focusable="true" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawSelectorOnTop="false" style="@style/listview_style" />
+        <TextView android:textSize="21.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/list_null_tv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_find_any_song" android:drawableTop="@drawable/no_song_file" android:drawablePadding="10.0dp" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/bottom_selector_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/bottom_selector" />
+    </FrameLayout>
+</RelativeLayout>

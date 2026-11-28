@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:id="@id/one_row_list_item" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/online_homepage_lv_item_title_rl" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/online_homepage_lv_item_ll1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/album_img" android:layout_width="128.0dp" android:layout_height="128.0dp" android:layout_marginTop="0.0px" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/album_name" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="2.0dp" android:text="SuperloveSuperloveSuperlove" android:maxLines="2" android:alpha="0.8" skin:enable="true" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/album_singer" android:paddingLeft="1.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:text="singer" android:singleLine="true" android:alpha="0.5" skin:enable="true" />
+            <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/sony_hires" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/label_highres_audio3" />
+                <ImageView android:id="@id/sony_plus" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginLeft="3.0dp" android:src="@drawable/premium" />
+                <TextView android:textSize="8.0sp" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/album_samplerate" android:background="@color/light_yellow" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="192kHz" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

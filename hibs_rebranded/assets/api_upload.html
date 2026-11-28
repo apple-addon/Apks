@@ -1,0 +1,85 @@
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <title>FileUploader</title>
+    <style type="text/css">
+    div.progress{width:100%;height:20px;border:1px solid blue;background:red;color: white;display:none;}
+
+
+    </style>
+</head>
+
+<body>
+<div id="file">
+    <form id="_form">
+        <input type="hidden" name="path" id="path" value="{{path}}"/>
+        <input type="hidden" name="fileName" id="fileName" value="文件名"/>
+        <input type="file" name="file" id="ver"/>
+    </form>
+    <div class="progress"></div>
+    <div id="desc"></div>
+</div>
+</body>
+
+<script lang="javascript">
+    var xhr = new XMLHttpRequest();
+    var v = document.querySelector("#ver");
+
+    v.onchange = function(e){
+        //获取文件对象
+        var f = document.querySelector("#ver").files[0];
+        //填充表单参数值
+        document.querySelector("#fileName").value = f.name;
+
+        //创建FormData对象
+        var fd = new FormData(document.querySelector("#_form"));
+
+        //把文件内容追加到表单数据里
+        console.log(f);
+        console.log(f.name);
+        // 加入文件名()
+        //fd.append("fileName",f.name),
+        //fd.append('file',f);
+        xhr.open('post',"/file/upload",true);
+        xhr.upload.onprogress = function(ev) {
+            var percent = 0;
+            if(ev.lengthComputable) {
+                percent = 100 * ev.loaded / ev.total;
+                percent = parseFloat(percent).toFixed(2);
+                var p = document.querySelector(".progress");
+                p.innerText = percent+"%";
+                p.style.display = "block";
+                p.style.width = percent+"%";
+            }
+        };
+        //接收返回值
+        xhr.onreadystatechange = function(){
+            if(this.readyState == 4){
+                document.getElementById('desc').innerHTML = this.responseText;
+            }
+        }
+        xhr.send(fd);
+    };
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</html>

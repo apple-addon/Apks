@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <include layout="@layout/widget_head_activity_3_with_textview" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/img_size_30dp" android:layout_marginTop="10.0dp" android:layout_marginRight="@dimen/img_size_30dp">
+                <ImageView android:id="@id/land_head_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/hifi_not_vip_bg" />
+                <ImageView android:id="@id/land_sel_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <ImageView android:id="@id/music_ic_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ImageView android:id="@id/head_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/hifi_vip_nor" android:adjustViewBounds="true" />
+                <ImageView android:id="@id/user_icon" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="20.0dp" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_toRightOf="@id/user_icon">
+                    <TextView android:textSize="17.0sp" android:textColor="@color/white" android:id="@id/membercenter_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="用户名" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+                    <TextView android:textSize="17.0sp" android:textColor="@color/white" android:id="@id/membercenter_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未开通会员服务" android:layout_below="@id/membercenter_date" />
+                </LinearLayout>
+                <View android:id="@id/head_line" android:background="#62626c" android:layout_width="match_parent" android:layout_height="3.0px" android:layout_marginBottom="15.0dp" android:layout_above="@id/membercenter_surplus" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/membercenter_surplus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dp" android:text="剩余下载量:0首" android:layout_alignBottom="@id/head_bg" android:layout_marginEnd="25.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/download_info_content" android:background="@drawable/hifi_download_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/img_size_30dp" android:layout_marginTop="20.0dp" android:layout_marginRight="@dimen/img_size_30dp">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="13.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:text="增量包" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/download_info_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginRight="20.0dp" android:text="有效期：" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+                <TextView android:textSize="12.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/download_info_times" android:background="@drawable/hifi_vip_info_styles" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="10.0dp" android:text="剩余下载量：100首" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/l1" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true" skin:enable="true">
+                <TextView android:textSize="16.0sp" android:textColor="@color/skin_icon_select" android:gravity="center" android:id="@id/left_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_icon_nor" android:gravity="center" android:id="@id/right_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" skin:enable="true" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/skin_icon_nor" android:gravity="center" android:id="@id/three_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0" skin:enable="true" />
+            </LinearLayout>
+            <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:layout_gravity="center" android:id="@id/vPager" android:visibility="gone" android:persistentDrawingCache="animation" android:layout_width="match_parent" android:layout_height="0.0dp" android:flipInterval="30" android:layout_weight="1.0" />
+            <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/progressBar" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

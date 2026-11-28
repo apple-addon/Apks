@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/widget_head_activity_3_with_action" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_file_explorer" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <include android:id="@id/layout_widget_listview_top" layout="@layout/widget_listview_top_layout" />
+                <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+            </FrameLayout>
+            <include layout="@layout/widget_line_3_layout" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <FrameLayout android:id="@id/container_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                    <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+                    <include android:id="@id/container_selector_bottom" android:visibility="gone" layout="@layout/bottom_selector_3" />
+                </FrameLayout>
+                <ProgressBar android:id="@id/bar_nav_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+                <com.auraudio.music.ui.view.HIbyTvRecyclerView android:id="@id/recyclerview" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_above="@id/container_bottom" android:layout_alignParentTop="true" />
+                <com.auraudio.music.ui.widgets.PlayPositioningView android:id="@id/iv_play_positioning" android:padding="25.0dp" android:visibility="gone" android:layout_width="70.0dp" android:layout_height="70.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/ic_current_play_song_positioning_nor" android:layout_above="@id/container_bottom" android:layout_alignParentRight="true" skin:enable="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_to_login" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_to_login" android:padding="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cloudpan189_to_login" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/allsongpar" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <ProgressBar android:layout_gravity="center" android:id="@id/a_progressbar" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:id="@id/container_widget_listview_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/layout_widget_listview_top" android:visibility="gone" layout="@layout/widget_listview_top_layout" />
+            <include android:id="@id/container_selector_head" android:visibility="gone" layout="@layout/widget_selector_head_layout" />
+        </FrameLayout>
+        <include android:id="@id/widget_line" layout="@layout/widget_line_3_layout" />
+    </LinearLayout>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/srl" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/container_widget_listview_top">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:id="@id/llSearch" android:background="@drawable/skin_sony_search_styles" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" skin:enable="true">
+                    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/search" skin:enable="true" />
+                    <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search" android:layout_marginStart="5.0dp" skin:enable="true" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/stream_album_newest" skin:enable="true" />
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rvAlbumsNewest" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/stream_recommend_today" skin:enable="true" />
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rvRecommend" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/stream_played_most" skin:enable="true" />
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rvPlayedRecently" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="@string/stream_album_random" skin:enable="true" />
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rvAlbumsRandom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <include android:id="@id/l_empty" android:visibility="gone" layout="@layout/layout_empty" />
+</RelativeLayout>

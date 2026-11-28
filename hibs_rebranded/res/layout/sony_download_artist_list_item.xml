@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/ad_layout" android:paddingBottom="0.8000001dp" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:id="@id/container_listview_item_text" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginTop="-1.0dp" android:layout_marginBottom="1.0dp" android:layout_centerVertical="true" android:layout_marginStart="11.0dp" android:layout_marginEnd="25.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="2.0">
+            <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/listview_item_line_one" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="songname" android:maxLines="2" skin:enable="true" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="@color/item_secondary_text" android:ellipsize="end" android:layout_gravity="bottom" android:id="@id/listview_item_line_two" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="artrist" android:singleLine="true" android:layout_weight="1.0" skin:enable="true" />
+        <TextView android:textSize="11.0sp" android:textColor="@color/item_secondary_text" android:layout_gravity="bottom" android:id="@id/download_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" skin:enable="true" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:layout_alignLeft="@id/container_listview_item_text" android:layout_alignBottom="@id/container_listview_item_text">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

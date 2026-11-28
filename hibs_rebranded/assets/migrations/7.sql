@@ -1,0 +1,1 @@
+create table if not exists nativedb_peractioninfo (_id INTEGER PRIMARY KEY AUTOINCREMENT,time LONG,format INTEGER,rate INTEGER,bits INTEGER,channels INTEGER,duration INTEGER,suffix TEXT,source INTEGER);

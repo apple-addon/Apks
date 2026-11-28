@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/btu_playview_lrc_setting_bg" android:layout_width="48.0px" android:layout_height="326.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:id="@id/lrc_setting" android:background="@drawable/lrc_setting_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <Button android:id="@id/lrc_speed_up" android:background="@drawable/lrc_speed_up_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0px" android:layout_centerHorizontal="true" />
+    <Button android:id="@id/lrc_speed_cut" android:background="@drawable/lrc_speed_cut_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="13.0px" android:layout_below="@id/lrc_speed_up" android:layout_centerHorizontal="true" />
+    <Button android:id="@id/lrc_minish" android:background="@drawable/lrc_minish_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="21.0px" android:layout_above="@id/lrc_setting" android:layout_centerHorizontal="true" />
+    <Button android:id="@id/lrc_sincrease" android:background="@drawable/lrc_sincrease_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0px" android:layout_above="@id/lrc_minish" android:layout_centerHorizontal="true" />
+</RelativeLayout>

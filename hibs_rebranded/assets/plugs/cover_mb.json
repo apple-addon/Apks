@@ -1,0 +1,19 @@
+{
+  "id": "cover_mb",
+  "name": "MB",
+  "type": "cover",
+  "version": "1.0",
+  "author": "dev",
+  "search": {
+    "url": "https://musicbrainz.org/ws/2/release-group?query=artist:{artist}%20AND%20releasegroup:{album}&fmt=json",
+    "method": "GET",
+    "parser": {
+      "type": "json",
+      "listPath": "release-groups",
+      "urlPath": "id"
+    }
+  },
+  "detail": {
+    "url": "https://coverartarchive.org/release-group/{id}/front"
+  }
+}

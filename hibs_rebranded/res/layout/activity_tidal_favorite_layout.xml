@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@color/background_fragment_3" android:fitsSystemWindows="false" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/status_bar_view" android:background="@color/skin_background_main_activity_head" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0.0dp" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/download_title" android:background="@color/skin_background_main_activity_head" android:layout_width="match_parent" android:layout_height="51.0dp">
+            <ImageButton android:id="@id/imgb_nav_back" android:background="@color/transparent" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="5.0dp" android:src="@drawable/skin_selector_btn_nav_back" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <ImageView android:id="@id/download_setting" android:background="@color/transparent" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="5.0dp" android:src="@drawable/skin_menu_download_set" android:scaleType="center" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_nav_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/download_management" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/album_category_page" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:id="@id/l1" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_local_menu_text_color_normal" android:gravity="center" android:id="@id/one_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/tracks" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_local_menu_text_color_normal" android:gravity="center" android:id="@id/two_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/album" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_local_menu_text_color_normal" android:gravity="center" android:id="@id/three_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/artist" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:textColor="@color/skin_local_menu_text_color_normal" android:gravity="center" android:id="@id/four_title" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/songlistString" android:layout_weight="1.0" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <com.auraudio.music.ui.JazzyViewpager.JazzyViewPager android:layout_gravity="center" android:id="@id/vPager" android:persistentDrawingCache="animation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:flipInterval="30" android:layout_weight="1.0" />
+                <FrameLayout android:id="@id/container_bottom_playbar" android:layout_width="match_parent" android:layout_height="60.0dp" />
+            </LinearLayout>
+            <ProgressBar android:id="@id/singerclassify_mBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            <RelativeLayout android:gravity="center" android:id="@id/online_homepage_netfail_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                <ImageView android:id="@id/online_homepage_netfail_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/dingfan_online_empty_ic_loadfail" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="22.0px" android:textColor="#56ffffff" android:id="@id/online_homepage_netfail_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="@string/net_notconnect" android:layout_below="@id/online_homepage_netfail_iv" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="22.0px" android:textColor="#56ffffff" android:gravity="center" android:id="@id/online_homepage_details_tv" android:layout_width="288.0px" android:layout_height="wrap_content" android:layout_marginTop="20.0px" android:text="@string/net_notconnect_details" android:layout_below="@id/online_homepage_netfail_tv" android:layout_centerHorizontal="true" />
+                <TextView android:textSize="22.0px" android:textColor="#cccccc" android:gravity="center" android:id="@id/online_homepage_netrefresh_tv" android:background="@drawable/dingfan_online_homepage_loadfail_selector" android:clickable="true" android:layout_width="288.0px" android:layout_height="62.0px" android:layout_marginTop="30.0px" android:text="@string/click_frush" android:layout_below="@id/online_homepage_details_tv" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

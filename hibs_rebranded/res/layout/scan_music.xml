@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#f6f6f6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:scan="http://schemas.android.com/apk/res-auto">
+    <com.auraudio.music.ui.widgets.UserInfoItem android:id="@id/scan_all" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="15.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="true" scan:user_text="@string/scan_all" />
+    <TextView android:id="@id/bottom_lines" android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <com.auraudio.music.ui.widgets.UserInfoItem android:id="@id/scan_appoint" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="15.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="true" scan:user_text="@string/scan_appoint" />
+    <TextView android:id="@id/bottom_lines2" android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <com.auraudio.music.ui.widgets.AdavabcedItem android:id="@id/scan_filter_nosongfile_enable" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="15.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="true" scan:user_text="@string/scan_filter_nosongfile_enable" />
+    <com.auraudio.music.ui.widgets.AdavabcedItem android:id="@id/no_scan_size_500" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="false" scan:user_text="@string/no_scan_size_500" />
+    <com.auraudio.music.ui.widgets.AdavabcedItem android:id="@id/no_scan_length_60" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="false" scan:user_text="@string/no_scan_length_60" />
+    <com.auraudio.music.ui.widgets.AdavabcedItem android:id="@id/create_m3u_playlist" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" scan:user_line_bottom_long="false" scan:user_text="@string/create_m3u_playlist" />
+    <TextView android:id="@id/bottom_lines3" android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="5.0" />
+</LinearLayout>

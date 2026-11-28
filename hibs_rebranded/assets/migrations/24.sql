@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS QobuzAudioInfo (_id INTEGER PRIMARY KEY AUTOINCREMENT, belongto TEXT, id TEXT, name TEXT, artist TEXT, artistId INTEGER, album TEXT, albumId TEXT, coverUrl TEXT, audioQuality TEXT, duration INTEGER, allowStreaming INTEGER, trackNumber INTEGER, url TEXT, isrc TEXT, sampleRate REAL, bitDepth REAL, channel INTEGER, version TEXT, itemId TEXT)

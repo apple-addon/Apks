@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/r_container" android:focusable="true" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <com.auraudio.music.ui.widgets.BlockingImageView android:id="@id/a_img" android:focusable="false" android:layout_width="@dimen/item_private_cloud_img_size" android:layout_height="@dimen/item_private_cloud_img_size" android:src="@drawable/skin_selector_btn_cloud_add" android:scaleType="centerCrop" android:layout_centerHorizontal="true" skin:enable="true" />
+    <TextView android:textSize="@dimen/text_size_42px" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/a_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="12.0dp" android:text="Total 0" android:singleLine="true" android:layout_below="@id/a_img" android:layout_centerHorizontal="true" skin:enable="true" />
+</RelativeLayout>

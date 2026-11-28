@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true" skin:enable="true">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_icon_select" android:gravity="center" android:id="@id/downloaded_album_tv" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="专辑" android:layout_weight="1.0" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_icon_nor" android:gravity="center" android:id="@id/downloaded_artist_tv" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="艺术家" android:layout_weight="1.0" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_icon_nor" android:gravity="center" android:id="@id/downloaded_track_tv" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="单曲" android:layout_weight="1.0" skin:enable="true" />
+        </LinearLayout>
+    </RelativeLayout>
+    <com.auraudio.music.ui.widgets.ChildViewPager android:id="@id/vPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

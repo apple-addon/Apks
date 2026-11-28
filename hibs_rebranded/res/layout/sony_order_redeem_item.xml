@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/ad_layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/sony_order_redeem_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="20.0dp">
+        <TextView android:textSize="11.0sp" android:textColor="#dac1a0" android:id="@id/redeem_general_type" android:background="@drawable/sony_redeem_text_styles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="11.0dp" android:text="通用" />
+        <LinearLayout android:orientation="vertical" android:id="@id/container_listview_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_toEndOf="@id/redeem_general_type">
+            <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="13.0sp" android:textColor="@color/button_text" android:id="@id/redeem_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="测试优惠券" android:singleLine="true" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="#a0000000" android:layout_gravity="center_vertical" android:id="@id/redeem_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginRight="15.0dp" android:text="测试" android:singleLine="true" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/button_text" android:layout_gravity="center_vertical" android:id="@id/redeem_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="有效期：" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="90.0dp" android:layout_height="84.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <TextView android:textSize="24.0sp" android:layout_gravity="center" android:id="@id/redeem_discount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="打折" />
+            <TextView android:textSize="17.0sp" android:layout_gravity="center" android:id="@id/redeem_resource_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专辑劵" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

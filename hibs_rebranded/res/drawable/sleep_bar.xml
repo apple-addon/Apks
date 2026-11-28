@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+            <gradient android:startColor="#b6b6b6" android:endColor="#b6b6b6" android:angle="0.0" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <gradient android:startColor="@color/checkbox_color" android:endColor="@color/checkbox_color" android:angle="0.0" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

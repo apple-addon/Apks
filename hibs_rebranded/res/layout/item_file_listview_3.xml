@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/container_content_resouse" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.auraudio.music.ui.widgets.BlockingImageView android:layout_gravity="center_vertical" android:id="@id/itemIcon" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="@dimen/item_cover_image_size" android:layout_height="@dimen/item_cover_image_size" android:src="@drawable/file_icon" android:scaleType="centerCrop" android:adjustViewBounds="true" />
+        <ProgressBar android:layout_gravity="center_vertical" android:id="@id/s_progressBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:progressBarStyleSmall" />
+        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="@dimen/text_size_medium" android:textColor="@color/skin_primary_text" android:ellipsize="middle" android:gravity="center_vertical" android:id="@id/itemTitle" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/pic_text_marginleft" android:layout_marginRight="35.0dp" android:text="path" android:singleLine="true" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="2.0px" android:layout_marginLeft="70.0dp" android:layout_marginTop="@dimen/item_margin_top" android:layout_below="@id/container_content_resouse">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+    <CheckBox android:id="@id/f_checkbox" android:visibility="invisible" style="@style/item_checkbox" />
+    <ImageView android:id="@id/tip_information" android:src="@drawable/list_btn_more_nor" android:contentDescription="@string/cd_show_item_contextmenu" style="@style/bottom_arrow_view" />
+</RelativeLayout>

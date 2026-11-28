@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rootview" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="horizontal" android:id="@id/container_adavabced_item_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/item_settingsmenu_margin_left" android:layout_toLeftOf="@id/adavabced_check" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/adavabced_setting_text_size" android:textColor="@color/skin_primary_text" android:layout_gravity="center" android:id="@id/adavabced_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/scan_song" skin:enable="true" />
+        <ImageView android:id="@id/adavabced_item_support" android:padding="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" android:maxHeight="26.0dp" android:layout_toRightOf="@id/adavabced_item_text" android:contentDescription="@string/cd_item_help" />
+    </LinearLayout>
+    <CheckBox android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="14.0dp" android:button="@drawable/selector_scanf_file_checkbox" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <com.kyleduo.switchbutton.SwitchButton android:id="@id/adavabced_check" android:layout_width="59.0dp" android:layout_height="27.0dp" android:layout_marginRight="14.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:kswBackDrawable="@drawable/skin_switch_back_drawable" app:kswThumbDrawable="@drawable/switch_thumb_drawable" app:kswThumbHeight="22.0dp" app:kswThumbMargin="@dimen/switch_back_height" app:kswThumbRangeRatio="2.1" app:kswThumbWidth="22.0dp" />
+    <FrameLayout android:id="@id/top_lines" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+    <FrameLayout android:id="@id/bottom_lines" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <include layout="@layout/widget_line_3_layout" />
+    </FrameLayout>
+</RelativeLayout>

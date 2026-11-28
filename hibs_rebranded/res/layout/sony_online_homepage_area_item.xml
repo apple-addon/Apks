@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="horizontal" android:id="@id/one_row_list_item" android:paddingLeft="10.0dp" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/area_img" android:layout_width="58.0dp" android:layout_height="58.0dp" android:src="@drawable/skin_default_album_small" android:scaleType="centerCrop" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/online_homepage_lv_item_ll1" android:paddingRight="5.0dp" android:layout_width="150.0dp" android:layout_height="wrap_content">
+            <TextView android:textSize="13.0sp" android:textColor="@color/skin_primary_text" android:ellipsize="end" android:id="@id/area_item_title" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Superlove" android:maxLines="1" skin:enable="true" />
+            <TextView android:textSize="11.0sp" android:textColor="@color/skin_secondary_text" android:id="@id/area_item_explain" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="singer" android:maxLines="2" android:alpha="0.5" skin:enable="true" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

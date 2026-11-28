@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/llRoot" android:background="@drawable/ui_widget_bg_round" android:padding="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="3.0dp" android:layout_marginEnd="3.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="left|center" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/ivCover" android:layout_width="76.0dp" android:layout_height="76.0dp" android:src="@drawable/appicon" android:contentDescription="@string/desc_no_cover" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="17.0dp" android:layout_marginEnd="17.0dp">
+            <TextView android:textSize="16.569977sp" android:textStyle="bold" android:textColor="@color/white_00" android:ellipsize="marquee" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/company" android:singleLine="true" />
+            <TextView android:textSize="13.709991sp" android:textColor="@color/white_02" android:ellipsize="marquee" android:id="@id/tvArtist" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="40.0dp" android:layout_weight="1.0">
+        <ImageView android:id="@id/ivPlayPrev" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/ic_prev" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/desc_skip_prev" />
+        <ImageView android:id="@id/ivPlayOrPause" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/ic_play" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/desc_play_pause" />
+        <ImageView android:id="@id/ivPlayNext" android:background="?android:selectableItemBackgroundBorderless" android:layout_width="0.0dp" android:layout_height="match_parent" android:src="@drawable/ic_next" android:scaleType="centerInside" android:layout_weight="1.0" android:contentDescription="@string/desc_skip_next" />
+    </LinearLayout>
+</LinearLayout>

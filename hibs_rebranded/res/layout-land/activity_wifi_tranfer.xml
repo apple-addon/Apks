@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout android:id="@id/sliding_finish_framelayout" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <include layout="@layout/widget_head_activity_3" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/address_context" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/mobile_view" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginEnd="50.0dp">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/mobile_transfer_ic" skin:enable="true" />
+                <TextView android:textSize="18.0dp" android:textColor="@color/skin_button_text" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/mobile_btn" android:background="@drawable/skin_button_background_selector_10dp" android:padding="5.0dp" android:layout_width="240.0dp" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/wifi_transfer_mobile_use" skin:enable="true" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/computer_view" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+                <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/computer_transfer_ic" skin:enable="true" />
+                <TextView android:textSize="18.0dp" android:textColor="@color/skin_button_text" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/computer_btn" android:background="@drawable/skin_button_background_selector_10dp" android:padding="5.0dp" android:layout_width="240.0dp" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:text="@string/wifi_transfer_computer_use" skin:enable="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="19.0dp" android:textColor="@color/skin_primary_text" android:gravity="center" android:layout_gravity="center" android:id="@id/privilege_tv" android:padding="20.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/wifi_transfer_privilege" skin:enable="true" />
+        <RelativeLayout android:id="@id/download_explorer_page" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="78.0dp">
+            <FrameLayout android:id="@id/container_button" android:layout_width="match_parent" android:layout_height="90.0dp" android:layout_alignParentBottom="true">
+                <Button android:textSize="16.0sp" android:textColor="@color/skin_button_text" android:gravity="center" android:layout_gravity="center" android:id="@id/btn_ensure" android:background="@drawable/skin_button_background_selector_10dp" android:paddingTop="8.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginRight="25.0dp" android:text="@string/select" android:layout_centerVertical="true" skin:enable="true" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/container_download_path_fragment" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/container_button" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/transfer_explorer_page" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="78.0dp">
+            <FrameLayout android:id="@id/wifitransfer_fragment" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </RelativeLayout>
+    </RelativeLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForLToRLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:id="@id/l1" android:background="@color/skin_activity_head" android:layout_width="match_parent" android:layout_height="wrap_content" skin:enable="true">
+        <TextView android:textSize="16.0dp" android:textColor="@color/skin_icon_select" android:gravity="center" android:id="@id/tv_cover" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/auto_match_cover" android:layout_weight="1.0" skin:enable="true" />
+        <ImageView android:layout_gravity="center" android:id="@id/ivDsReload" android:padding="10.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/skin_selector_eq_reset" skin:enable="true" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/skin_icon_nor" android:gravity="center" android:id="@id/tv_lrc" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="@string/lyrics" android:layout_weight="1.0" skin:enable="true" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.viewpager.widget.ViewPager android:id="@id/contentPager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="@color/skin_secondary_text" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ds_tips_press_to_drag" skin:enable="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:textSize="16.0dp" android:textColor="@color/skin_button_text" android:id="@id/btn_ds_manage" android:background="@drawable/skin_button_background_selector_5dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/ds_lrc_cover" android:layout_weight="1.0" skin:enable="true" />
+        <View android:layout_width="5.0dp" android:layout_height="0.0dp" />
+        <Button android:textSize="16.0dp" android:textColor="@color/skin_button_text" android:id="@id/btn_close" android:background="@drawable/skin_button_background_selector_5dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/dialog_close" android:layout_weight="1.0" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

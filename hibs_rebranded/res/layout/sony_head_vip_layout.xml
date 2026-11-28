@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="25.0dp" android:src="@drawable/list_login_ic_default_icon" android:adjustViewBounds="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/phone_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="******1234" skin:enable="true" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/sony_vip_ic" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="25.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/sony_vip_off" android:adjustViewBounds="true" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <TextView android:textSize="12.0sp" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/sony_vip_btn" android:background="@drawable/sony_vip_info_styles" android:paddingLeft="15.0dp" android:paddingTop="5.0dp" android:paddingRight="15.0dp" android:paddingBottom="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="80.0dp" android:text="登录" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/skin_primary_text" android:layout_gravity="center_vertical" android:id="@id/sony_vip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="畅享高解析Hi-Res音乐" skin:enable="true" />
+    </LinearLayout>
+</LinearLayout>

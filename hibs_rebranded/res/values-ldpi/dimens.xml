@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="eq_pBar">0.0dp</dimen>
+    <dimen name="eq_textmagin">5.0dp</dimen>
+    <dimen name="eq_width">36.0dp</dimen>
+    <dimen name="gridview_album_art">110.0dp</dimen>
+    <dimen name="peq_line_view_label_font_size">6.0sp</dimen>
+    <dimen name="sldingmenu_itemsize">18.0sp</dimen>
+    <dimen name="version">16.0sp</dimen>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/container_audioinfo_layout" android:paddingTop="20.0dp" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp">
+            <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/name_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌曲名：" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="电灯胆" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/artist_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌 手" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/artist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="邓丽欣" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/album_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="专 辑:" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/album" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="StepFree" android:maxLines="2" />
+            </LinearLayout>
+            <View android:background="@color/diver_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginTop="30.0px" android:layout_marginBottom="30.0px" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/year_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/size_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/format_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/format" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/samplesize_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/samplesize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/channel_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/channel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/style_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/length_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/length" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/samplerate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/samplerate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                        <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/bitrate_text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/bitrate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:singleLine="true" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <View android:background="@color/diver_color" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginTop="30.0px" android:layout_marginBottom="30.0px" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14.0dp">
+                <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/path_head" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.auraudio.music.ui.widgets.AlwaysMarqueeTextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_second_color" android:ellipsize="end" android:id="@id/path" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:maxLines="2" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="@color/text_fragment_audio_information_primary_color" android:id="@id/comment" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" />
+        </LinearLayout>
+    </ScrollView>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

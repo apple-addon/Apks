@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/online_homepager_viewpager_rl" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:skin="http://schemas.android.com/android/skin">
+    <TextView android:textColor="@color/skin_secondary_text" android:gravity="center" android:id="@id/head_refresh_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="80.0px" android:text="@string/listview_release_can_refresh" android:layout_centerHorizontal="true" skin:enable="true" />
+    <include android:id="@id/hifi_head_vip_layout" layout="@layout/hifi_head_vip_layout" />
+    <include android:id="@id/hifi_head_playlist_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/hifi_head_vip_layout" layout="@layout/hifi_head_btn_layout" />
+    <com.auraudio.music.dingfang.MultiCardViewPager android:id="@id/card_view_pager" android:layout_width="match_parent" android:layout_height="250.0dp" android:layout_marginBottom="10.0dp" android:layout_below="@id/hifi_head_playlist_layout" android:layout_centerHorizontal="true" app:style="zoomin" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/online_homepager_viewpager_dot_ll" android:paddingBottom="14.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:id="@id/search_hifi" android:background="@drawable/skin_sony_search_styles" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="25.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="25.0dp" android:layout_marginBottom="5.0dp" android:layout_below="@id/card_view_pager" skin:enable="true">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/search" skin:enable="true" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="搜索" skin:enable="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.auraudio.music.ui.widgets.SlidingFinishFrameForBToTLayout android:id="@id/container_sliding_finish" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true">
+        <RelativeLayout android:id="@id/drop_dialog" android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="40.0dp" skin:enable="true">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:text="@string/resize_sort" android:layout_centerVertical="true" skin:enable="true" />
+            <ImageView android:id="@id/top_arrow" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/list_btn_bottom_up" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@string/cd_open_or_close_drap" skin:enable="true" />
+        </RelativeLayout>
+        <ca.laplanete.mobile.pageddragdropgrid.PagedDragDropGrid android:id="@id/gridview" android:paddingTop="5.0dp" android:layout_width="match_parent" android:layout_height="@dimen/local_popwods_hegiht" />
+        <View android:background="#000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="5.0dp" android:alpha="0.15" />
+        <RelativeLayout android:background="@color/skin_head" android:layout_width="match_parent" android:layout_height="40.0dp" skin:enable="true">
+            <TextView android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:text="@string/click_add" android:layout_centerVertical="true" skin:enable="true" />
+        </RelativeLayout>
+        <View android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="5.0dp" android:alpha="0.15" />
+        <GridView android:gravity="center" android:layout_gravity="bottom" android:id="@id/mgridview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:verticalSpacing="13.0dp" android:numColumns="4" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center|bottom" android:id="@id/ib_close" android:background="@color/transparent" android:padding="20.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:src="@drawable/skin_selector_btn_close" android:contentDescription="@string/cd_close" skin:enable="true" />
+    </LinearLayout>
+</com.auraudio.music.ui.widgets.SlidingFinishFrameForBToTLayout>

@@ -1,0 +1,163 @@
+.class public final Lxa/i1;
+.super Lja/l;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lxa/i1$a;,
+        Lxa/i1$b;,
+        Lxa/i1$d;,
+        Lxa/i1$c;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lja/l<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final b:Lorg/reactivestreams/Publisher;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/reactivestreams/Publisher<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public final c:Lorg/reactivestreams/Publisher;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lorg/reactivestreams/Publisher<",
+            "*>;"
+        }
+    .end annotation
+.end field
+
+.field public final d:Z
+
+
+# direct methods
+.method public constructor <init>(Lorg/reactivestreams/Publisher;Lorg/reactivestreams/Publisher;Z)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/reactivestreams/Publisher<",
+            "TT;>;",
+            "Lorg/reactivestreams/Publisher<",
+            "*>;Z)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Lja/l;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lxa/i1;->b:Lorg/reactivestreams/Publisher;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lxa/i1;->c:Lorg/reactivestreams/Publisher;
+
+    .line 7
+    .line 8
+    iput-boolean p3, p0, Lxa/i1;->d:Z
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public e6(Lorg/reactivestreams/Subscriber;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lorg/reactivestreams/Subscriber<",
+            "-TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, LPa/e;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1}, LPa/e;-><init>(Lorg/reactivestreams/Subscriber;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-boolean p1, p0, Lxa/i1;->d:Z
+
+    .line 7
+    .line 8
+    if-eqz p1, :cond_0
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lxa/i1;->b:Lorg/reactivestreams/Publisher;
+
+    .line 11
+    .line 12
+    new-instance v1, Lxa/i1$a;
+
+    .line 13
+    .line 14
+    iget-object v2, p0, Lxa/i1;->c:Lorg/reactivestreams/Publisher;
+
+    .line 15
+    .line 16
+    invoke-direct {v1, v0, v2}, Lxa/i1$a;-><init>(Lorg/reactivestreams/Subscriber;Lorg/reactivestreams/Publisher;)V
+
+    .line 17
+    .line 18
+    .line 19
+    invoke-interface {p1, v1}, Lorg/reactivestreams/Publisher;->subscribe(Lorg/reactivestreams/Subscriber;)V
+
+    .line 20
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    iget-object p1, p0, Lxa/i1;->b:Lorg/reactivestreams/Publisher;
+
+    .line 24
+    .line 25
+    new-instance v1, Lxa/i1$b;
+
+    .line 26
+    .line 27
+    iget-object v2, p0, Lxa/i1;->c:Lorg/reactivestreams/Publisher;
+
+    .line 28
+    .line 29
+    invoke-direct {v1, v0, v2}, Lxa/i1$b;-><init>(Lorg/reactivestreams/Subscriber;Lorg/reactivestreams/Publisher;)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-interface {p1, v1}, Lorg/reactivestreams/Publisher;->subscribe(Lorg/reactivestreams/Subscriber;)V
+
+    .line 33
+    .line 34
+    .line 35
+    :goto_0
+    return-void
+.end method

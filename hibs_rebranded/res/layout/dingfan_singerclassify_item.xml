@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/i5_listview_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" skin:enable="true" />
+    <TextView android:textSize="@dimen/item_primary_textsize" android:textColor="@color/skin_primary_text" android:gravity="center_vertical" android:id="@id/singerclassify_tv" android:layout_width="wrap_content" android:layout_height="@dimen/i5_listview_item_height" android:layout_marginLeft="@dimen/listview_album_margin" android:layout_centerVertical="true" skin:enable="true" />
+    <ImageView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/singerclassify_iv" android:layout_width="wrap_content" android:layout_height="84.0px" android:layout_marginRight="@dimen/listview_items_padding_left_top" android:src="@drawable/right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" skin:enable="true" />
+    <View android:background="@color/skin_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" skin:enable="true" />
+</RelativeLayout>

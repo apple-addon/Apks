@@ -1,0 +1,2 @@
+create table if not exists nativedb_audiostatistical (_id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,totalcounts INTEGER,format INTEGER,rate INTEGER,bits INTEGER,channels INTEGER,style TEXT,lastlistentime LONG,uuid TEXT,email TEXT,path TEXT,duration TEXT,last_commit_time LONG);
+create table if not exists nativedb_devices (_id INTEGER PRIMARY KEY AUTOINCREMENT,Type INTEGER,Json TEXT,Uuid TEXT);

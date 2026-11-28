@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/skin_background" android:layout_width="match_parent" android:layout_height="match_parent" skin:enable="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:skin="http://schemas.android.com/android/skin">
+    <LinearLayout android:orientation="vertical" android:id="@id/guide_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/guide_img" android:layout_width="120.0dp" android:layout_height="wrap_content" android:adjustViewBounds="true" />
+        <TextView android:textSize="22.0sp" android:textColor="@color/skin_primary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/guide_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:text="新增个性换肤功能" skin:enable="true" />
+        <TextView android:textSize="17.0sp" android:textColor="@color/skin_primary_text" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/guide_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginBottom="25.0dp" android:text="自由选择 经典重现" android:alpha="0.9" skin:enable="true" />
+    </LinearLayout>
+    <Button android:textSize="16.0sp" android:textColor="@color/skin_primary_text" android:id="@id/start_app" android:background="@drawable/skin_selector_slidingmenu_exit" android:visibility="invisible" android:layout_width="160.0dp" android:layout_height="40.0dp" android:text="@string/start_app" android:layout_below="@id/guide_layout" android:layout_centerInParent="true" skin:enable="true" />
+</RelativeLayout>
