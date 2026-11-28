@@ -1,0 +1,1776 @@
+.class public final Lokio/NioFileSystemWrappingFileSystem;
+.super Lokio/NioSystemFileSystem;
+.source "_"
+
+
+# instance fields
+.field public final B:Ljava/nio/file/FileSystem;
+
+
+# direct methods
+.method public constructor <init>(Ljava/nio/file/FileSystem;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "nioFileSystem"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, Lokio/NioSystemFileSystem;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, Lokio/NioFileSystemWrappingFileSystem;->B:Ljava/nio/file/FileSystem;
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+
+# virtual methods
+.method public final A(Lokio/Path;Z)Ljava/util/ArrayList;
+    .locals 6
+
+    .line 1
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    const/4 v1, 0x0
+
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    :try_start_0
+    const-string v3, "*"
+
+    .line 8
+    .line 9
+    invoke-static {v0, v3}, Ljava/nio/file/Files;->newDirectoryStream(Ljava/nio/file/Path;Ljava/lang/String;)Ljava/nio/file/DirectoryStream;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v3
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 13
+    :try_start_1
+    invoke-static {v3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {v3}, Lkotlin/collections/CollectionsKt;->e(Ljava/lang/Iterable;)Ljava/util/List;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v4
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 20
+    :try_start_2
+    invoke-interface {v3}, Ljava/io/Closeable;->close()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+
+    .line 21
+    .line 22
+    .line 23
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 24
+    .line 25
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p2
+
+    .line 32
+    :goto_0
+    invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    if-eqz v0, :cond_0
+
+    .line 37
+    .line 38
+    invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v0
+
+    .line 42
+    check-cast v0, Ljava/nio/file/Path;
+
+    .line 43
+    .line 44
+    sget-object v3, Lokio/Path;->Companion:Lokio/Path$Companion;
+
+    .line 45
+    .line 46
+    const/4 v4, 0x1
+
+    .line 47
+    invoke-static {v3, v0, v1, v4, v2}, Lokio/Path$Companion;->get$default(Lokio/Path$Companion;Ljava/nio/file/Path;ZILjava/lang/Object;)Lokio/Path;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v0
+
+    .line 51
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 52
+    .line 53
+    .line 54
+    goto :goto_0
+
+    .line 55
+    :cond_0
+    invoke-static {p1}, Lkotlin/collections/CollectionsKt;->c(Ljava/util/ArrayList;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-object p1
+
+    .line 59
+    :catchall_0
+    move-exception v4
+
+    .line 60
+    :try_start_3
+    throw v4
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    .line 61
+    :catchall_1
+    move-exception v5
+
+    .line 62
+    :try_start_4
+    invoke-static {v3, v4}, Lkotlin/io/CloseableKt;->closeFinally(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+
+    .line 63
+    .line 64
+    .line 65
+    throw v5
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+
+    .line 66
+    :catch_0
+    nop
+
+    .line 67
+    if-eqz p2, :cond_2
+
+    .line 68
+    .line 69
+    new-array p2, v1, [Ljava/nio/file/LinkOption;
+
+    .line 70
+    .line 71
+    invoke-static {p2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object p2
+
+    .line 75
+    check-cast p2, [Ljava/nio/file/LinkOption;
+
+    .line 76
+    .line 77
+    invoke-static {v0, p2}, Ljava/nio/file/Files;->exists(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+
+    .line 78
+    .line 79
+    .line 80
+    move-result p2
+
+    .line 81
+    if-nez p2, :cond_1
+
+    .line 82
+    .line 83
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    .line 84
+    .line 85
+    const-string v0, "no such file: "
+
+    .line 86
+    .line 87
+    invoke-static {p1, v0}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p1
+
+    .line 91
+    invoke-direct {p2, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 92
+    .line 93
+    .line 94
+    throw p2
+
+    .line 95
+    :cond_1
+    new-instance p2, Ljava/io/IOException;
+
+    .line 96
+    .line 97
+    const-string v0, "failed to list "
+
+    .line 98
+    .line 99
+    invoke-static {p1, v0}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object p1
+
+    .line 103
+    invoke-direct {p2, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 104
+    .line 105
+    .line 106
+    throw p2
+
+    .line 107
+    :cond_2
+    return-object v2
+.end method
+
+.method public appendingSink(Lokio/Path;Z)Lokio/Sink;
+    .locals 2
+
+    .line 1
+    const-string v0, "file"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Lkotlin/collections/CollectionsKt;->у()Lkotlin/collections/builders/ListBuilder;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    sget-object v1, Ljava/nio/file/StandardOpenOption;->APPEND:Ljava/nio/file/StandardOpenOption;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 13
+    .line 14
+    .line 15
+    if-nez p2, :cond_0
+
+    .line 16
+    .line 17
+    invoke-static {}, Lׅ/kw0;->у()Ljava/nio/file/StandardOpenOption;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p2
+
+    .line 21
+    invoke-virtual {v0, p2}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_0
+    invoke-virtual {v0}, Lkotlin/collections/builders/ListBuilder;->build()Lkotlin/collections/builders/ListBuilder;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p2
+
+    .line 28
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object p1
+
+    .line 32
+    const/4 v0, 0x0
+
+    .line 33
+    new-array v0, v0, [Ljava/nio/file/StandardOpenOption;
+
+    .line 34
+    .line 35
+    invoke-virtual {p2, v0}, Lkotlin/collections/builders/ListBuilder;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object p2
+
+    .line 39
+    check-cast p2, [Ljava/nio/file/StandardOpenOption;
+
+    .line 40
+    .line 41
+    array-length v0, p2
+
+    .line 42
+    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p2
+
+    .line 46
+    check-cast p2, [Ljava/nio/file/OpenOption;
+
+    .line 47
+    .line 48
+    array-length v0, p2
+
+    .line 49
+    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p2
+
+    .line 53
+    check-cast p2, [Ljava/nio/file/OpenOption;
+
+    .line 54
+    .line 55
+    invoke-static {p1, p2}, Ljava/nio/file/Files;->newOutputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/OutputStream;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    invoke-static {p1}, Lokio/Okio;->sink(Ljava/io/OutputStream;)Lokio/Sink;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p1
+
+    .line 63
+    return-object p1
+.end method
+
+.method public atomicMove(Lokio/Path;Lokio/Path;)V
+    .locals 4
+
+    .line 1
+    const-string v0, "source"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "target"
+
+    .line 7
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    invoke-virtual {p0, p2}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p2
+
+    .line 19
+    const/4 v0, 0x2
+
+    .line 20
+    new-array v1, v0, [Ljava/nio/file/CopyOption;
+
+    .line 21
+    .line 22
+    invoke-static {}, Lׅ/jc;->y()Ljava/nio/file/StandardCopyOption;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v2
+
+    .line 26
+    const/4 v3, 0x0
+
+    .line 27
+    aput-object v2, v1, v3
+
+    .line 28
+    .line 29
+    invoke-static {}, Lׅ/jc;->К()Ljava/nio/file/StandardCopyOption;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v2
+
+    .line 33
+    const/4 v3, 0x1
+
+    .line 34
+    aput-object v2, v1, v3
+
+    .line 35
+    .line 36
+    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    check-cast v0, [Ljava/nio/file/CopyOption;
+
+    .line 41
+    .line 42
+    invoke-static {p1, p2, v0}, Ljava/nio/file/Files;->move(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_1
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
+
+    .line 46
+    :catch_0
+    move-exception p1
+
+    .line 47
+    goto :goto_0
+
+    .line 48
+    :catch_1
+    new-instance p1, Ljava/io/IOException;
+
+    .line 49
+    .line 50
+    const-string p2, "atomic move not supported"
+
+    .line 51
+    .line 52
+    invoke-direct {p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 53
+    .line 54
+    .line 55
+    throw p1
+
+    .line 56
+    :goto_0
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    .line 57
+    .line 58
+    invoke-virtual {p1}, Ljava/nio/file/NoSuchFileException;->getMessage()Ljava/lang/String;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p1
+
+    .line 62
+    invoke-direct {p2, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 63
+    .line 64
+    .line 65
+    throw p2
+.end method
+
+.method public canonicalize(Lokio/Path;)Lokio/Path;
+    .locals 5
+
+    .line 1
+    const-string v0, "path"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    :try_start_0
+    sget-object v0, Lokio/Path;->Companion:Lokio/Path$Companion;
+
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    const/4 v2, 0x0
+
+    .line 13
+    new-array v3, v2, [Ljava/nio/file/LinkOption;
+
+    .line 14
+    .line 15
+    invoke-interface {v1, v3}, Ljava/nio/file/Path;->toRealPath([Ljava/nio/file/LinkOption;)Ljava/nio/file/Path;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    const/4 v3, 0x1
+
+    .line 20
+    const/4 v4, 0x0
+
+    .line 21
+    invoke-static {v0, v1, v2, v3, v4}, Lokio/Path$Companion;->get$default(Lokio/Path$Companion;Ljava/nio/file/Path;ZILjava/lang/Object;)Lokio/Path;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 25
+    return-object p1
+
+    .line 26
+    :catch_0
+    new-instance v0, Ljava/io/FileNotFoundException;
+
+    .line 27
+    .line 28
+    const-string v1, "no such file: "
+
+    .line 29
+    .line 30
+    invoke-static {p1, v1}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p1
+
+    .line 34
+    invoke-direct {v0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    throw v0
+.end method
+
+.method public close()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lokio/NioFileSystemWrappingFileSystem;->B:Ljava/nio/file/FileSystem;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/nio/file/FileSystem;->close()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public createDirectory(Lokio/Path;Z)V
+    .locals 3
+
+    .line 1
+    const-string v0, "dir"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->metadataOrNull(Lokio/Path;)Lokio/FileMetadata;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    if-eqz v0, :cond_0
+
+    .line 12
+    .line 13
+    invoke-virtual {v0}, Lokio/FileMetadata;->isDirectory()Z
+
+    .line 14
+    .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    const/4 v2, 0x1
+
+    .line 18
+    if-ne v0, v2, :cond_0
+
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    const/4 v2, 0x0
+
+    .line 22
+    :goto_0
+    if-eqz v2, :cond_2
+
+    .line 23
+    .line 24
+    if-nez p2, :cond_1
+
+    .line 25
+    .line 26
+    goto :goto_1
+
+    .line 27
+    :cond_1
+    new-instance p2, Ljava/io/IOException;
+
+    .line 28
+    .line 29
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    const-string p1, " already exists."
+
+    .line 38
+    .line 39
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 40
+    .line 41
+    .line 42
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p1
+
+    .line 46
+    invoke-direct {p2, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 47
+    .line 48
+    .line 49
+    throw p2
+
+    .line 50
+    :cond_2
+    :goto_1
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p2
+
+    .line 54
+    new-array v0, v1, [Ljava/nio/file/attribute/FileAttribute;
+
+    .line 55
+    .line 56
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v0
+
+    .line 60
+    check-cast v0, [Ljava/nio/file/attribute/FileAttribute;
+
+    .line 61
+    .line 62
+    invoke-static {p2, v0}, Ljava/nio/file/Files;->createDirectory(Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 63
+    .line 64
+    .line 65
+    return-void
+
+    .line 66
+    :catch_0
+    move-exception p2
+
+    .line 67
+    if-eqz v2, :cond_3
+
+    .line 68
+    .line 69
+    return-void
+
+    .line 70
+    :cond_3
+    new-instance v0, Ljava/io/IOException;
+
+    .line 71
+    .line 72
+    const-string v1, "failed to create directory: "
+
+    .line 73
+    .line 74
+    invoke-static {p1, v1}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p1
+
+    .line 78
+    invoke-direct {v0, p1, p2}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 79
+    .line 80
+    .line 81
+    throw v0
+.end method
+
+.method public createSymlink(Lokio/Path;Lokio/Path;)V
+    .locals 2
+
+    .line 1
+    const-string v0, "source"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "target"
+
+    .line 7
+    .line 8
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    invoke-virtual {p0, p2}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object p2
+
+    .line 19
+    const/4 v0, 0x0
+
+    .line 20
+    new-array v1, v0, [Ljava/nio/file/attribute/FileAttribute;
+
+    .line 21
+    .line 22
+    invoke-static {v1, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    check-cast v0, [Ljava/nio/file/attribute/FileAttribute;
+
+    .line 27
+    .line 28
+    invoke-static {p1, p2, v0}, Ljava/nio/file/Files;->createSymbolicLink(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/attribute/FileAttribute;)Ljava/nio/file/Path;
+
+    .line 29
+    .line 30
+    .line 31
+    return-void
+.end method
+
+.method public delete(Lokio/Path;Z)V
+    .locals 2
+
+    .line 1
+    const-string v0, "path"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Ljava/lang/Thread;->interrupted()Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    if-nez v0, :cond_2
+
+    .line 11
+    .line 12
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v0
+
+    .line 16
+    :try_start_0
+    invoke-static {v0}, Ljava/nio/file/Files;->delete(Ljava/nio/file/Path;)V
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 17
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :catch_0
+    const/4 p2, 0x0
+
+    .line 21
+    new-array v1, p2, [Ljava/nio/file/LinkOption;
+
+    .line 22
+    .line 23
+    invoke-static {v1, p2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p2
+
+    .line 27
+    check-cast p2, [Ljava/nio/file/LinkOption;
+
+    .line 28
+    .line 29
+    invoke-static {v0, p2}, Ljava/nio/file/Files;->exists(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p2
+
+    .line 33
+    if-nez p2, :cond_0
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    new-instance p2, Ljava/io/IOException;
+
+    .line 37
+    .line 38
+    const-string v0, "failed to delete "
+
+    .line 39
+    .line 40
+    invoke-static {p1, v0}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object p1
+
+    .line 44
+    invoke-direct {p2, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    throw p2
+
+    .line 48
+    :catch_1
+    if-nez p2, :cond_1
+
+    .line 49
+    .line 50
+    :goto_0
+    return-void
+
+    .line 51
+    :cond_1
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    .line 52
+    .line 53
+    const-string v0, "no such file: "
+
+    .line 54
+    .line 55
+    invoke-static {p1, v0}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object p1
+
+    .line 59
+    invoke-direct {p2, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
+    throw p2
+
+    .line 63
+    :cond_2
+    new-instance p1, Ljava/io/InterruptedIOException;
+
+    .line 64
+    .line 65
+    const-string p2, "interrupted"
+
+    .line 66
+    .line 67
+    invoke-direct {p1, p2}, Ljava/io/InterruptedIOException;-><init>(Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    throw p1
+.end method
+
+.method public list(Lokio/Path;)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    const-string v0, "dir"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v0, 0x1
+
+    .line 7
+    invoke-virtual {p0, p1, v0}, Lokio/NioFileSystemWrappingFileSystem;->A(Lokio/Path;Z)Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object p1
+.end method
+
+.method public listOrNull(Lokio/Path;)Ljava/util/List;
+    .locals 1
+
+    .line 1
+    const-string v0, "dir"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 v0, 0x0
+
+    .line 7
+    invoke-virtual {p0, p1, v0}, Lokio/NioFileSystemWrappingFileSystem;->A(Lokio/Path;Z)Ljava/util/ArrayList;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object p1
+
+    .line 11
+    return-object p1
+.end method
+
+.method public metadataOrNull(Lokio/Path;)Lokio/FileMetadata;
+    .locals 1
+
+    .line 1
+    const-string v0, "path"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object p1
+
+    .line 10
+    invoke-static {p1}, Lokio/NioSystemFileSystem;->B(Ljava/nio/file/Path;)Lokio/FileMetadata;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    return-object p1
+.end method
+
+.method public openReadOnly(Lokio/Path;)Lokio/FileHandle;
+    .locals 4
+
+    .line 1
+    const-string v0, "file"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    const/4 v1, 0x1
+
+    .line 11
+    new-array v1, v1, [Ljava/nio/file/OpenOption;
+
+    .line 12
+    .line 13
+    invoke-static {}, Lׅ/kw0;->х()Ljava/nio/file/StandardOpenOption;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v2
+
+    .line 17
+    const/4 v3, 0x0
+
+    .line 18
+    aput-object v2, v1, v3
+
+    .line 19
+    .line 20
+    invoke-static {v0, v1}, Ljava/nio/channels/FileChannel;->open(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/nio/channels/FileChannel;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 24
+    new-instance v0, Lokio/NioFileSystemFileHandle;
+
+    .line 25
+    .line 26
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-direct {v0, v3, p1}, Lokio/NioFileSystemFileHandle;-><init>(ZLjava/nio/channels/FileChannel;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object v0
+
+    .line 33
+    :catch_0
+    new-instance v0, Ljava/io/FileNotFoundException;
+
+    .line 34
+    .line 35
+    const-string v1, "no such file: "
+
+    .line 36
+    .line 37
+    invoke-static {p1, v1}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p1
+
+    .line 41
+    invoke-direct {v0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 42
+    .line 43
+    .line 44
+    throw v0
+.end method
+
+.method public openReadWrite(Lokio/Path;ZZ)Lokio/FileHandle;
+    .locals 2
+
+    .line 1
+    const-string v0, "file"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p2, :cond_1
+
+    .line 7
+    .line 8
+    if-nez p3, :cond_0
+
+    .line 9
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 12
+    .line 13
+    const-string p2, "Cannot require mustCreate and mustExist at the same time."
+
+    .line 14
+    .line 15
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    throw p1
+
+    .line 19
+    :cond_1
+    :goto_0
+    invoke-static {}, Lkotlin/collections/CollectionsKt;->у()Lkotlin/collections/builders/ListBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    invoke-static {}, Lׅ/kw0;->х()Ljava/nio/file/StandardOpenOption;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v1
+
+    .line 27
+    invoke-virtual {v0, v1}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 28
+    .line 29
+    .line 30
+    sget-object v1, Ljava/nio/file/StandardOpenOption;->WRITE:Ljava/nio/file/StandardOpenOption;
+
+    .line 31
+    .line 32
+    invoke-virtual {v0, v1}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 33
+    .line 34
+    .line 35
+    if-eqz p2, :cond_2
+
+    .line 36
+    .line 37
+    invoke-static {}, Lׅ/kw0;->y()Ljava/nio/file/StandardOpenOption;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p2
+
+    .line 41
+    invoke-virtual {v0, p2}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 42
+    .line 43
+    .line 44
+    goto :goto_1
+
+    .line 45
+    :cond_2
+    if-nez p3, :cond_3
+
+    .line 46
+    .line 47
+    invoke-static {}, Lׅ/kw0;->у()Ljava/nio/file/StandardOpenOption;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object p2
+
+    .line 51
+    invoke-virtual {v0, p2}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 52
+    .line 53
+    .line 54
+    :cond_3
+    :goto_1
+    invoke-virtual {v0}, Lkotlin/collections/builders/ListBuilder;->build()Lkotlin/collections/builders/ListBuilder;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p2
+
+    .line 58
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 59
+    .line 60
+    .line 61
+    move-result-object p3
+
+    .line 62
+    const/4 v0, 0x0
+
+    .line 63
+    new-array v0, v0, [Ljava/nio/file/StandardOpenOption;
+
+    .line 64
+    .line 65
+    invoke-virtual {p2, v0}, Lkotlin/collections/builders/ListBuilder;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object p2
+
+    .line 69
+    check-cast p2, [Ljava/nio/file/StandardOpenOption;
+
+    .line 70
+    .line 71
+    array-length v0, p2
+
+    .line 72
+    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p2
+
+    .line 76
+    check-cast p2, [Ljava/nio/file/OpenOption;
+
+    .line 77
+    .line 78
+    invoke-static {p3, p2}, Ljava/nio/channels/FileChannel;->open(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/nio/channels/FileChannel;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 82
+    new-instance p2, Lokio/NioFileSystemFileHandle;
+
+    .line 83
+    .line 84
+    invoke-static {p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 85
+    .line 86
+    .line 87
+    const/4 p3, 0x1
+
+    .line 88
+    invoke-direct {p2, p3, p1}, Lokio/NioFileSystemFileHandle;-><init>(ZLjava/nio/channels/FileChannel;)V
+
+    .line 89
+    .line 90
+    .line 91
+    return-object p2
+
+    .line 92
+    :catch_0
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    .line 93
+    .line 94
+    const-string p3, "no such file: "
+
+    .line 95
+    .line 96
+    invoke-static {p1, p3}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object p1
+
+    .line 100
+    invoke-direct {p2, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 101
+    .line 102
+    .line 103
+    throw p2
+.end method
+
+.method public sink(Lokio/Path;Z)Lokio/Sink;
+    .locals 2
+
+    .line 1
+    const-string v0, "file"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Lkotlin/collections/CollectionsKt;->у()Lkotlin/collections/builders/ListBuilder;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    if-eqz p2, :cond_0
+
+    .line 11
+    .line 12
+    invoke-static {}, Lׅ/kw0;->y()Ljava/nio/file/StandardOpenOption;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p2
+
+    .line 16
+    invoke-virtual {v0, p2}, Lkotlin/collections/builders/ListBuilder;->add(Ljava/lang/Object;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    :cond_0
+    invoke-virtual {v0}, Lkotlin/collections/builders/ListBuilder;->build()Lkotlin/collections/builders/ListBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object p2
+
+    .line 23
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    const/4 v1, 0x0
+
+    .line 28
+    new-array v1, v1, [Ljava/nio/file/StandardOpenOption;
+
+    .line 29
+    .line 30
+    invoke-virtual {p2, v1}, Lkotlin/collections/builders/ListBuilder;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p2
+
+    .line 34
+    check-cast p2, [Ljava/nio/file/StandardOpenOption;
+
+    .line 35
+    .line 36
+    array-length v1, p2
+
+    .line 37
+    invoke-static {p2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object p2
+
+    .line 41
+    check-cast p2, [Ljava/nio/file/OpenOption;
+
+    .line 42
+    .line 43
+    array-length v1, p2
+
+    .line 44
+    invoke-static {p2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p2
+
+    .line 48
+    check-cast p2, [Ljava/nio/file/OpenOption;
+
+    .line 49
+    .line 50
+    invoke-static {v0, p2}, Ljava/nio/file/Files;->newOutputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/OutputStream;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p2
+
+    .line 54
+    invoke-static {p2}, Lokio/Okio;->sink(Ljava/io/OutputStream;)Lokio/Sink;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 58
+    return-object p1
+
+    .line 59
+    :catch_0
+    new-instance p2, Ljava/io/FileNotFoundException;
+
+    .line 60
+    .line 61
+    const-string v0, "no such file: "
+
+    .line 62
+    .line 63
+    invoke-static {p1, v0}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p1
+
+    .line 67
+    invoke-direct {p2, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 68
+    .line 69
+    .line 70
+    throw p2
+.end method
+
+.method public source(Lokio/Path;)Lokio/Source;
+    .locals 3
+
+    .line 1
+    const-string v0, "file"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    :try_start_0
+    invoke-virtual {p0, p1}, Lokio/NioFileSystemWrappingFileSystem;->х(Lokio/Path;)Ljava/nio/file/Path;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    const/4 v1, 0x0
+
+    .line 11
+    new-array v2, v1, [Ljava/nio/file/OpenOption;
+
+    .line 12
+    .line 13
+    invoke-static {v2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    check-cast v1, [Ljava/nio/file/OpenOption;
+
+    .line 18
+    .line 19
+    invoke-static {v0, v1}, Ljava/nio/file/Files;->newInputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    invoke-static {v0}, Lokio/Okio;->source(Ljava/io/InputStream;)Lokio/Source;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 27
+    return-object p1
+
+    .line 28
+    :catch_0
+    new-instance v0, Ljava/io/FileNotFoundException;
+
+    .line 29
+    .line 30
+    const-string v1, "no such file: "
+
+    .line 31
+    .line 32
+    invoke-static {p1, v1}, Lׅ/hw1;->о(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object p1
+
+    .line 36
+    invoke-direct {v0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    .line 37
+    .line 38
+    .line 39
+    throw v0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lokio/NioFileSystemWrappingFileSystem;->B:Ljava/nio/file/FileSystem;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-static {v0}, Lkotlin/jvm/internal/Reflection;->getOrCreateKotlinClass(Ljava/lang/Class;)Lkotlin/jvm/internal/ClassReference;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    invoke-virtual {v0}, Lkotlin/jvm/internal/ClassReference;->getSimpleName()Ljava/lang/String;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v0
+.end method
+
+.method public final х(Lokio/Path;)Ljava/nio/file/Path;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lokio/NioFileSystemWrappingFileSystem;->B:Ljava/nio/file/FileSystem;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Lokio/Path;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v1, 0x0
+
+    .line 8
+    new-array v1, v1, [Ljava/lang/String;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p1, v1}, Ljava/nio/file/FileSystem;->getPath(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    return-object p1
+.end method

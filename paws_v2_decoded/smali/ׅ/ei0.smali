@@ -1,0 +1,8 @@
+.class public interface abstract Lׅ/ei0;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# virtual methods
+.method public abstract getKey()Ljava/lang/String;
+.end method

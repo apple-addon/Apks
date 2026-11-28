@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.maxmpz.widget.base.FastLayout style="@style/TagPreferenceContainer"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <include android:layout="@layout/merge_edit_text_with_label" />
+</com.maxmpz.widget.base.FastLayout>

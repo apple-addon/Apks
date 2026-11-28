@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scale android:drawable="@drawable/widget_play_big" android:scaleWidth="100%" android:scaleHeight="100%" android:scaleGravity="left|top"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

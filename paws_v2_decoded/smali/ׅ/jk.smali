@@ -1,0 +1,8 @@
+.class public abstract Lׅ/jk;
+.super Ljava/lang/Object;
+.source "_"
+
+
+# virtual methods
+.method public abstract В(Ljava/lang/String;Ljava/util/List;)Ljava/util/List;
+.end method

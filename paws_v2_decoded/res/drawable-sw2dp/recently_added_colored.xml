@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/recently_added_alt" android:tint="#ff4e5d44"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

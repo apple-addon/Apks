@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.maxmpz.widget.base.FastLayout style="@style/AnalysisRow"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:w="http://schemas.android.com/apk/res-auto">
+    <TextView android:text="@string/codec" style="@style/AnalysisRowLabel" />
+    <ImageView android:id="@id/analysis_codec_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" w:layout_consumeSpace="horizontal" />
+    <TextView android:textAppearance="?Text" android:gravity="center_vertical" android:id="@id/analysis_value1" android:layout_width="wrap_content" android:layout_height="wrap_content" w:layout_consumeSpace="vertical|reset_horizontal" w:layout_minHeight="24.0dip" />
+</com.maxmpz.widget.base.FastLayout>
